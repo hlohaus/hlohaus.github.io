@@ -172,7 +172,7 @@
                         </span>
                     </div>
                     <div class="info" role="region" aria-label="GitHub仓库">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
                         <span class="convo-title">
                             github ~ 
                             <a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener noreferrer">@xtekky/gpt4free</a>
@@ -234,7 +234,7 @@
                   <div class="field">
                       <span class="label">统计字数和令牌</span>
                       <input type="checkbox" id="countTokens" checked aria-checked="true" />
-                      <label for="countTokens" class="toogle" title="启用字数和令牌统计"></label>
+                      <label for="countTokens" class="toogle" title="Enable word and estimated token counting"></label>
                   </div>
                   <div class="field">
                       <span class="label">自动方向（16:9 或 9:16）</span>
@@ -358,6 +358,11 @@
                         <button id="search" aria-label="启用网络搜索">
                             <small class="sr-only">启用网络搜索</small>
                             <i class="fa-solid fa-search" aria-hidden="true"></i>
+                        </button>
+
+                        <button id="coding-mode" aria-label="Enable coding mode" aria-pressed="false" title="Code-first answers with complete snippets">
+                            <small class="sr-only">Enable coding mode</small>
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
                         </button>
                     </div>
                 </section>
