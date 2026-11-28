@@ -770,6 +770,7 @@ interface for the sandbox:</p>
 <pre><code class="language-text">sandbox-cli &lt;tool&gt;          install &lt;tool&gt; if missing, then run it here
 sandbox-cli install &lt;tool&gt;  install only
 sandbox-cli list            list the known tools
+sandbox-cli ladybird        install and launch Ladybird (GUI, Linux AppImage)
 sandbox-cli nodejs          install the newest Node.js (Current) release + npm
 sandbox-cli settings        model, API key, HOME, provider and proxy
 sandbox-cli reset           clear the saved settings
@@ -781,6 +782,9 @@ sandbox-cli urls            print the public URLs served by the API
 sandbox-cli hosts           print the /etc/hosts entries for the app domains
 sandbox-cli harness         pick a coding agent and a model from the g4f API
 sandbox-cli polli-sandbox   create/connect/manage hosted Polli sandboxes</code></pre>
+<p>Ladybird's DevMode can be enabled with F12 (Fn+F12 on some keyboards) or
+<code>--devtools=6000</code>. Its port 6000 uses <strong>Firefox DevTools</strong>, not CDP; it cannot
+serve as a Puppeteer or <code>g4f.cdp</code> endpoint. Use Lightpanda or Chrome for CDP.</p>
 <p>When <code>/g4f-bin</code> exists (Android container), <code>list</code> also appends a
 <code>g4f-bin commands</code> group with every bundled command and a short description.</p>
 <p>Tools install on first click (vendor installer, npm package,
