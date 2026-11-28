@@ -589,6 +589,19 @@ searchable catalog of every sandbox tool, and runs
 <code>/g4f-bin</code>, using each script's first comment or docstring line as its
 description; <strong>Terminal</strong> opens one in a shell with its name at the prompt.
 New tools and commands appear without an APK update.</p></li></ol>
+<h2>Mobile MCP endpoint</h2>
+<p>Independently of the container, <code>MobileMcpApplication</code> starts a Java MCP server
+on <code>127.0.0.1:1338</code> with a single JSON-RPC endpoint at <code>/mcp</code> (plus <code>/health</code>).
+It exposes the seven MobileActions tools from Google AI Edge Gallery: flashlight
+on/off, create contact, send email, show location on a map, open WiFi settings and
+create calendar event. Only the torch uses a device API directly; the rest start
+Android intents so the user reviews and confirms the action in the native app.</p>
+<p>The container API launcher, shell profile and PRoot environment export
+<code>G4F_MOBILE_MCP=1</code> in <code>G4F_MOBILE_MCP_URL=http://127.0.0.1:1338/mcp</code>. The bundled
+<code>g4f/mcp/mobile.py</code> then registers matching proxies in the regular MCP registry,
+making the actions available to chat/<code>agent-tools</code> as well as direct MCP clients.
+The source tree refresh marker was bumped to <code>.container-src-v3</code> so existing
+installs pick up the bridge module after an app update.</p>
 <h2>Terminal implementation</h2>
 <p><code>app/src/main/cpp/pty.cpp</code> allocates a pseudo-terminal with <code>posix_openpt()</code>,
 <code>grantpt()</code> in <code>unlockpt()</code>, forks a child that calls <code>setsid()</code> in <code>execve()</code>s

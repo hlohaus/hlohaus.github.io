@@ -443,8 +443,8 @@ pass <code>--no-compose</code> to use a direct <code>docker run</code> instead.<
 <h2>Sandbox launcher (<code>g4f-go sandbox</code>)</h2>
 <p>The <code>g4f-go</code> release binary includes the sandbox launcher. Download <code>g4f-go</code>
 for Windows, Linux, macOS or Termux (amd64/arm64); the <code>sandbox</code> subcommand
-requires only Docker, Podman or, on Termux/Android, udocker. It does not embed
-the image, so the download is a few MB and the image is pulled on demand.</p>
+requires only Docker, Podman, Kiri or, on Termux/Android, udocker. It does not
+embed the image, so the download is a few MB and the image is pulled on demand.</p>
 <pre><code class="language-bash">g4f-go sandbox                    # small API-only sandbox (latest-slim)
 g4f-go sandbox --desktop          # full Xfce/VNC desktop, pulled on first use
 g4f-go sandbox --desktop install chrome
@@ -466,7 +466,12 @@ daemon. udocker is installed with pip and set up with <code>udocker install</cod
 first use. The older native Termux Python backend remains available with
 <code>--backend termux</code> (API only). <code>G4F_SANDBOX_UDOCKER_DIR</code> moves the udocker
 root (default <code>~/.udocker</code>) and <code>G4F_SANDBOX_UDOCKER_EXECMODE</code> selects the
-execution mode (<code>P1</code>, <code>P2</code>, <code>F1</code>-<code>F4</code>, <code>R1</code>-<code>R3</code>, <code>S1</code>).</p></li></ul>
+execution mode (<code>P1</code>, <code>P2</code>, <code>F1</code>-<code>F4</code>, <code>R1</code>-<code>R3</code>, <code>S1</code>).</p></li><li><p><strong>Kiri</strong> (<a href="https://github.com/libracoder/kiri">libracoder/kiri</a>) is offered
+automatically when no container engine is found: the launcher prompts to
+install it and falls back to Podman if the offer is declined or fails. Set
+<code>G4F_SANDBOX_INSTALL_KIRI=0</code> to skip the offer, or pass <code>--engine kiri</code> to
+use Kiri explicitly. Kiri speaks the Docker Engine API, so the same sandbox
+images run under it on macOS, Windows and Linux.</p></li></ul>
 <h3>Hosted Polli sandbox</h3>
 <p><code>g4f-go polli-sandbox --desktop</code> installs the Pollinations CLI locally, creates
 a hosted Polli (E2B) sandbox, and installs <code>g4f-go</code>, <code>sandbox-cli</code>, Xfce,
