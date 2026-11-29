@@ -7,8 +7,8 @@
     },
     "android-container.md": {
       "html": "android-container.html",
-      "html_sha256": "fefa3914fd199f875130e3eb4e93f0f2be884f523f4659901edba77d783a0cc5",
-      "markdown_sha256": "fe5b5cd113fe620010d1826a7fa583a41bb208e6198b80aecd4f311f2a686cbb"
+      "html_sha256": "1ad26f9a8a120d1512660d992e4c03de7c39b3bfb8b7e7df5b04e7a833cbe175",
+      "markdown_sha256": "7b882c83b902ffd9335cd83b80af78ed2c4ebe6e569c5c3f142dd296e2655cc3"
     },
     "anondrop.md": {
       "html": "anondrop.html",
@@ -57,8 +57,8 @@
     },
     "sandbox-desktop.md": {
       "html": "sandbox-desktop.html",
-      "html_sha256": "be05ff85ecf3e4c59f8031ca2ae2125db77c1667713bdcd17ba786e2f94b3996",
-      "markdown_sha256": "5baba89bb1d92a01ffffd8dc39fba80e5508655b8180734dfb0f0ef2479ad711"
+      "html_sha256": "900aa1818c47ae247f8dc5b323a80c49a8e79ab706ddf2d4bd7f447841603abc",
+      "markdown_sha256": "3a848eae7cbb0755eaa3ce9028d7bebd683664e08d8a6d747f86015a59528f6f"
     }
   },
   "schema": 1,
