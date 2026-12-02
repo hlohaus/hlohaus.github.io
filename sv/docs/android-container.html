@@ -576,7 +576,10 @@ not just an overlay. The full tree replaces <code>/usr/share/novnc</code>, inclu
 the <code>vnc.html</code> and icon logos; no stock noVNC mark is left.</p></li><li><p>Once the filesystem is ready, <strong>API</strong> is started automatically with
 <code>g4f-go api --debug</code>, which mounts the bundled GUI from the installed g4f
 package. With <code>G4F_VNC_PORT</code> exported by the launcher, the same server serves
-the noVNC client at <code>/desktop/</code>.</p></li><li><p>Home, Chat, API, Desktop and Store are pinned before the shell tabs. <strong>Hem</strong> opens
+the noVNC client at <code>/desktop/</code>. Both app modes refresh the PA provider
+workspace from <code>gpt4free/pa-providers</code> on startup (set
+<code>G4F_DISABLE_PA_AUTO_DOWNLOAD=1</code> to opt out). Classic mode runs that download
+on a daemon thread so an offline phone still paints the chat UI immediately.</p></li><li><p>Home, Chat, API, Desktop and Store are pinned before the shell tabs. <strong>Hem</strong> opens
 the locally served site home page at <code>http://127.0.0.1:1337/</code>; <strong>Chatt</strong>
 starts the API session if needed and opens its bundled GUI at
 <code>http://127.0.0.1:1337/chat/</code>; <strong>Desktop</strong> opens
