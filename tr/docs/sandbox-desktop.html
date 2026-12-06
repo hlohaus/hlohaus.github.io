@@ -780,6 +780,7 @@ sandbox-cli openhuman       install and open the OpenHuman agent harness
 sandbox-cli nectarlink      install and open the NectarLink Android/PC bridge
 sandbox-cli devtoys         install and open DevToys
 sandbox-cli openscreen      install and open OpenScreen
+sandbox-cli tubehaus        install and serve the TubeHaus YouTube client on port 8604
 sandbox-cli settings        model, API key, HOME, provider and proxy
 sandbox-cli reset           clear the saved settings
 sandbox-cli package         show, update or pin the g4f package
@@ -794,7 +795,11 @@ sandbox-cli polli-sandbox   create/connect/manage hosted Polli sandboxes</code><
 CC Switch, OpenHuman, NectarLink, DevToys and OpenScreen are GUI apps that
 detach from it after the first-click install. Odysseus installs Docker and
 Compose on demand, keeps its checkout and data under <code>~/.odysseus</code>, and serves
-the workspace on <code>127.0.0.1:7011</code> (<code>ODYSSEUS_PORT</code> overrides the port).</p>
+the workspace on <code>127.0.0.1:7011</code> (<code>ODYSSEUS_PORT</code> overrides the port).
+TubeHaus also installs Docker and Compose on demand, keeps its checkout under
+<code>~/.tubehaus</code> (library data stays in the <code>tubehaus</code> Docker volume), and serves
+the private YouTube client on <code>127.0.0.1:8604</code> (<code>TUBEHAUS_PORT</code> overrides the
+port).</p>
 <p>Ladybird's DevMode can be enabled with F12 (Fn+F12 on some keyboards) or
 <code>--devtools=6000</code>. Its port 6000 uses <strong>Firefox DevTools</strong>, not CDP; it cannot
 serve as a Puppeteer or <code>g4f.cdp</code> endpoint. Use Lightpanda or Chrome for CDP.</p>
