@@ -456,6 +456,17 @@
                       <input type="checkbox" id="aiFeatures" />
                       <label for="aiFeatures" class="toogle" title="เปิดใช้งานการให้คำตอบตามลำดับและการสร้างหัวข้อ"></label>
                   </div>
+                  <div class="field row box">
+                      <label for="reasoningEffort" class="label">ระดับความพยายามในการใช้เหตุผล</label>
+                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="How much the model reasons before answering">
+                          <option value="">ค่าเริ่มต้น</option>
+                          <option value="none">ไม่มี</option>
+                          <option value="low">ต่ำ</option>
+                          <option value="medium">ปานกลาง</option>
+                          <option value="high">สูง</option>
+                          <option value="x-high">Extra high</option>
+                      </select>
+                  </div>
                   <div class="field">
                       <span class="label">ปิดการบันทึกประวัติการสนทนา</span>
                       <input type="checkbox" id="history" />
@@ -898,6 +909,21 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                                 </span>
                                 <span class="chat-tools-item-state">Off</span>
                             </button>
+                            <div class="chat-tools-row">
+                                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                                <span class="chat-tools-item-body">
+                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">Reasoning effort</label>
+                                    <small class="chat-tools-item-desc" data-translate="true">How hard the model thinks</small>
+                                </span>
+                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="Reasoning effort" title="How much the model reasons before answering">
+                                    <option value="" data-translate="true">ค่าเริ่มต้น</option>
+                                    <option value="none" data-translate="true">ไม่มี</option>
+                                    <option value="low" data-translate="true">ต่ำ</option>
+                                    <option value="medium" data-translate="true">ปานกลาง</option>
+                                    <option value="high" data-translate="true">สูง</option>
+                                    <option value="x-high" data-translate="true">Extra high</option>
+                                </select>
+                            </div>
                             <button id="chat-tools-manage" class="chat-tools-item" type="button" role="menuitem"
                                 title="Choose the MCP tools the model may call">
                                 <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>

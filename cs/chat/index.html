@@ -456,6 +456,17 @@
                       <input type="checkbox" id="aiFeatures" />
                       <label for="aiFeatures" class="toogle" title="Povolit poskytování následných kroků a generování názvů"></label>
                   </div>
+                  <div class="field row box">
+                      <label for="reasoningEffort" class="label">Úsilí o rozmyslení</label>
+                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="How much the model reasons before answering">
+                          <option value="">Výchozí</option>
+                          <option value="none">Žádné</option>
+                          <option value="low">Nízká</option>
+                          <option value="medium">Střední</option>
+                          <option value="high">Vysoká</option>
+                          <option value="x-high">Extra high</option>
+                      </select>
+                  </div>
                   <div class="field">
                       <span class="label">Zakázat historii konverzace</span>
                       <input type="checkbox" id="history" />
@@ -898,6 +909,21 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                                 </span>
                                 <span class="chat-tools-item-state">Off</span>
                             </button>
+                            <div class="chat-tools-row">
+                                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                                <span class="chat-tools-item-body">
+                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">Reasoning effort</label>
+                                    <small class="chat-tools-item-desc" data-translate="true">How hard the model thinks</small>
+                                </span>
+                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="Reasoning effort" title="How much the model reasons before answering">
+                                    <option value="" data-translate="true">Výchozí</option>
+                                    <option value="none" data-translate="true">Žádné</option>
+                                    <option value="low" data-translate="true">Nízká</option>
+                                    <option value="medium" data-translate="true">Střední</option>
+                                    <option value="high" data-translate="true">Vysoká</option>
+                                    <option value="x-high" data-translate="true">Extra high</option>
+                                </select>
+                            </div>
                             <button id="chat-tools-manage" class="chat-tools-item" type="button" role="menuitem"
                                 title="Choose the MCP tools the model may call">
                                 <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
