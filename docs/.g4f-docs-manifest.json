@@ -45,6 +45,11 @@
       "html_sha256": "a6b24bb8702ae592c154c5d6b32e149d62b4f4bd7d91fb5a0ff8527951d1a7cf",
       "markdown_sha256": "6198ad711b3a30ceda4cff1827edc347968227abfea4917e748351f4a7e35178"
     },
+    "harnesses.md": {
+      "html": "harnesses.html",
+      "html_sha256": "33115929ea86a15fec5b4e1522960e55c83abf0ad86e4122124f6f47ef30b293",
+      "markdown_sha256": "2c1897e950304ded8a2e8f74a52f24e8857825474d95b81744b50fe9e370b711"
+    },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",
       "html_sha256": "1d487218f59728569a3bb88cc094201afc3f469579f710298ba5bb4a8d7aeb59",
