@@ -202,7 +202,7 @@ HAR alone does not renew credentials or reset the server's guest quota.</p>
 request. An access token without a refresh credential expires and requires login.
 Use credentials from the same account:</p>
 <pre><code class="language-python">import os
-from g4f.Provider.Qwen import Qwen, QwenAuth
+from g4f.Provider.free.Qwen import Qwen, QwenAuth
 
 auth = QwenAuth(
     token=os.environ.get(&quot;QWEN_ACCESS_TOKEN&quot;),
