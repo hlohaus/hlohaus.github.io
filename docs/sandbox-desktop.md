@@ -29,14 +29,15 @@ pass `--no-compose` to use a direct `docker run` instead.
 
 The `g4f-go` release binary includes the sandbox launcher. Download `g4f-go`
 for Windows, Linux, macOS or Termux (amd64/arm64); the `sandbox` subcommand
-requires only Docker, Podman or, on Termux/Android, udocker. It does not embed
-the image, so the download is a few MB and the image is pulled on demand.
+requires only Docker, Podman, Kiri or, on Termux/Android, udocker. It does not
+embed the image, so the download is a few MB and the image is pulled on demand.
 
 ```bash
 g4f-go sandbox                    # small API-only sandbox (latest-slim)
 g4f-go sandbox --desktop          # full Xfce/VNC desktop, pulled on first use
 g4f-go sandbox --desktop install chrome
-g4f-go sandbox-cli list           # shorthand for `g4f-go sandbox --desktop cli`
+g4f-go sandbox cli list           # sandbox-cli in the desktop container
+g4f-go sandbox-cli harness list   # sandbox-cli on this machine
 g4f-go sandbox status
 g4f-go sandbox down
 ```
@@ -62,6 +63,12 @@ g4f-go sandbox down
   `--backend termux` (API only). `G4F_SANDBOX_UDOCKER_DIR` moves the udocker
   root (default `~/.udocker`) and `G4F_SANDBOX_UDOCKER_EXECMODE` selects the
   execution mode (`P1`, `P2`, `F1`-`F4`, `R1`-`R3`, `S1`).
+- **Kiri** ([libracoder/kiri](https://github.com/libracoder/kiri)) is offered
+  automatically when no container engine is found: the launcher prompts to
+  install it and falls back to Podman if the offer is declined or fails. Set
+  `G4F_SANDBOX_INSTALL_KIRI=0` to skip the offer, or pass `--engine kiri` to
+  use Kiri explicitly. Kiri speaks the Docker Engine API, so the same sandbox
+  images run under it on macOS, Windows and Linux.
 
 ### Hosted Polli sandbox
 
@@ -324,6 +331,18 @@ interface for the sandbox:
 sandbox-cli <tool>          install <tool> if missing, then run it here
 sandbox-cli install <tool>  install only
 sandbox-cli list            list the known tools
+sandbox-cli ladybird        install and launch Ladybird (GUI, Linux AppImage)
+sandbox-cli nodejs          install the newest Node.js (Current) release + npm
+sandbox-cli ensure_nodejs   install Node.js >=22.19 + npm for freeflow
+sandbox-cli deepagents      install and launch Deep Agents Code (dcode)
+sandbox-cli aimux           install and launch the Aimux agent multiplexer
+sandbox-cli odysseus        install and serve the Odysseus workspace on port 7011
+sandbox-cli cc-switch       install and open the CC Switch provider manager
+sandbox-cli openhuman       install and open the OpenHuman agent harness
+sandbox-cli nectarlink      install and open the NectarLink Android/PC bridge
+sandbox-cli devtoys         install and open DevToys
+sandbox-cli openscreen      install and open OpenScreen
+sandbox-cli tubehaus        install and serve the TubeHaus YouTube client on port 8604
 sandbox-cli settings        model, API key, HOME, provider and proxy
 sandbox-cli reset           clear the saved settings
 sandbox-cli package         show, update or pin the g4f package
@@ -336,9 +355,33 @@ sandbox-cli harness         pick a coding agent and a model from the g4f API
 sandbox-cli polli-sandbox   create/connect/manage hosted Polli sandboxes
 ```
 
+Deep Agents Code and Aimux keep the launcher terminal as their console;
+CC Switch, OpenHuman, NectarLink, DevToys and OpenScreen are GUI apps that
+detach from it after the first-click install. Odysseus installs Docker and
+Compose on demand, keeps its checkout and data under `~/.odysseus`, and serves
+the workspace on `127.0.0.1:7011` (`ODYSSEUS_PORT` overrides the port).
+TubeHaus also installs Docker and Compose on demand, keeps its checkout under
+`~/.tubehaus` (library data stays in the `tubehaus` Docker volume), and serves
+the private YouTube client on `127.0.0.1:8604` (`TUBEHAUS_PORT` overrides the
+port).
+
+Ladybird's DevMode can be enabled with F12 (Fn+F12 on some keyboards) or
+`--devtools=6000`. Its port 6000 uses **Firefox DevTools**, not CDP; it cannot
+serve as a Puppeteer or `g4f.cdp` endpoint. Use Lightpanda or Chrome for CDP.
+
+When `/g4f-bin` exists (Android container), `list` also appends a
+`g4f-bin commands` group with every bundled command and a short description.
+
 Tools install on first click (vendor installer, npm package,
 `pip install --user`, or Chrome's `.deb`), so the image stays small. The
-settings commands accept flags for scripting, for example
+`nodejs` entry installs the newest Node.js "Current" release and npm from
+NodeSource instead of Debian's older package; the same path is used when a
+bare container needs Node for its first npm-based tool. The
+installers write their launchers into per-user directories such as
+`~/.local/bin` and `~/.opencode/bin`; `sandbox-cli` links every installed
+launcher into `/usr/local/bin`, so tools like `opencode` also work from a plain
+terminal and not only from the menu. The settings commands accept flags for
+scripting, for example
 `sandbox-cli settings --api-key 'key' --model gpt-4o`,
 `sandbox-cli settings --show` and `sandbox-cli settings --json`.
 

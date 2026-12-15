@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta property="og:locale" content="th">
+    <meta property="og:url" content="https://g4f.dev/th/docs/">
+    <link rel="canonical" href="https://g4f.dev/th/docs/">
+    <link rel="alternate" hreflang="en" href="https://g4f.dev/docs/">
+    <link rel="alternate" hreflang="ar" href="https://g4f.dev/ar/docs/">
+    <link rel="alternate" hreflang="bg" href="https://g4f.dev/bg/docs/">
+    <link rel="alternate" hreflang="cs" href="https://g4f.dev/cs/docs/">
+    <link rel="alternate" hreflang="da" href="https://g4f.dev/da/docs/">
+    <link rel="alternate" hreflang="de" href="https://g4f.dev/de/docs/">
+    <link rel="alternate" hreflang="el" href="https://g4f.dev/el/docs/">
+    <link rel="alternate" hreflang="es" href="https://g4f.dev/es/docs/">
+    <link rel="alternate" hreflang="et" href="https://g4f.dev/et/docs/">
+    <link rel="alternate" hreflang="fa" href="https://g4f.dev/fa/docs/">
+    <link rel="alternate" hreflang="fi" href="https://g4f.dev/fi/docs/">
+    <link rel="alternate" hreflang="fr" href="https://g4f.dev/fr/docs/">
+    <link rel="alternate" hreflang="he" href="https://g4f.dev/he/docs/">
+    <link rel="alternate" hreflang="hi" href="https://g4f.dev/hi/docs/">
+    <link rel="alternate" hreflang="hr" href="https://g4f.dev/hr/docs/">
+    <link rel="alternate" hreflang="hu" href="https://g4f.dev/hu/docs/">
+    <link rel="alternate" hreflang="id" href="https://g4f.dev/id/docs/">
+    <link rel="alternate" hreflang="it" href="https://g4f.dev/it/docs/">
+    <link rel="alternate" hreflang="ja" href="https://g4f.dev/ja/docs/">
+    <link rel="alternate" hreflang="kk" href="https://g4f.dev/kk/docs/">
+    <link rel="alternate" hreflang="ko" href="https://g4f.dev/ko/docs/">
+    <link rel="alternate" hreflang="nb" href="https://g4f.dev/nb/docs/">
+    <link rel="alternate" hreflang="nl" href="https://g4f.dev/nl/docs/">
+    <link rel="alternate" hreflang="pl" href="https://g4f.dev/pl/docs/">
+    <link rel="alternate" hreflang="pt" href="https://g4f.dev/pt/docs/">
+    <link rel="alternate" hreflang="ro" href="https://g4f.dev/ro/docs/">
+    <link rel="alternate" hreflang="ru" href="https://g4f.dev/ru/docs/">
+    <link rel="alternate" hreflang="sk" href="https://g4f.dev/sk/docs/">
+    <link rel="alternate" hreflang="sl" href="https://g4f.dev/sl/docs/">
+    <link rel="alternate" hreflang="sq" href="https://g4f.dev/sq/docs/">
+    <link rel="alternate" hreflang="sr" href="https://g4f.dev/sr/docs/">
+    <link rel="alternate" hreflang="sv" href="https://g4f.dev/sv/docs/">
+    <link rel="alternate" hreflang="th" href="https://g4f.dev/th/docs/">
+    <link rel="alternate" hreflang="tr" href="https://g4f.dev/tr/docs/">
+    <link rel="alternate" hreflang="uk" href="https://g4f.dev/uk/docs/">
+    <link rel="alternate" hreflang="ur" href="https://g4f.dev/ur/docs/">
+    <link rel="alternate" hreflang="uz" href="https://g4f.dev/uz/docs/">
+    <link rel="alternate" hreflang="vi" href="https://g4f.dev/vi/docs/">
+    <link rel="alternate" hreflang="zh" href="https://g4f.dev/zh/docs/">
+    <link rel="alternate" hreflang="x-default" href="https://g4f.dev/docs/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentation · GPT4Free Docs</title>
+  <meta name="description" content="GPT4Free documentation: Python and JavaScript clients, hosted endpoints, self-hosting, media, MCP and provider guides.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="GPT4Free Docs">
+  <meta property="og:title" content="Documentation · GPT4Free Docs">
+  <meta property="og:description" content="GPT4Free documentation: Python and JavaScript clients, hosted endpoints, self-hosting, media, MCP and provider guides.">
+  <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="/dist/img/g4f.svg" type="image/svg+xml">
+  <link rel="icon" href="/dist/img/g4f-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/dist/img/g4f-180x180.png">
+  <link rel="manifest" href="/dist/img/site.webmanifest">
+  <link rel="preload" href="/dist/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/dist/css/site.css">
+  <link rel="stylesheet" href="/dist/css/docs.css">
+  <script>try{var t=localStorage.getItem("g4f-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script src="/dist/js/site.js" defer></script>
+  <script src="/dist/js/docs.js" defer></script>
+  <script src="/dist/js/framework.js" defer></script>
+<style>
+.docs-hub .docs-article > h1 { margin-bottom: 8px; }
+.docs-hub .code-window { margin: 28px 0 8px; }
+.docs-hub .code-window pre { margin: 0; border: 0; border-radius: 0; background: transparent; }
+.docs-hub .cells { margin-top: 14px; }
+.docs-hub .hub-section { margin-top: 48px; }
+.docs-hub .hub-section h2 { border-top: 0; padding-top: 0; }
+.docs-hub .cell h3 { margin: 0; color: var(--text); }
+.docs-hub .cell p { margin: 0; }
+.docs-hub .cell { text-decoration: none; }
+.docs-hub .prose a.cell { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body class="translate docs docs-hub">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header is-solid">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GPT4Free home"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/chat/">แชท</a>
+      <a href="/docs/">เอกสาร</a>
+      <a href="/docs/ready_to_use.html">API</a>
+      <a href="/home.html">Tools</a>
+      <a href="/apps/">แอปพลิเคชัน</a>
+      <a href="/community.html">ชุมชน</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener" aria-label="GPT4Free on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg></a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme"><svg class="i-moon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15 10.6A6.3 6.3 0 0 1 7.4 3a6.3 6.3 0 1 0 7.6 7.6Z"/></svg><svg class="i-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 1.8v1.6M9 14.6v1.6M1.8 9h1.6M14.6 9h1.6M3.9 3.9 5 5M13 13l1.1 1.1M3.9 14.1 5 13M13 5l1.1-1.1"/></svg></button>
+      <a class="btn btn-ghost btn-sm" href="/members.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="/chat/">Open chat</a>
+      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="docs-shell wrap">
+  <aside class="docs-sidebar" aria-label="เอกสาร">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false" aria-controls="docs-nav"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg><span>Documentation menu</span></button>
+    <nav class="docs-nav" id="docs-nav" aria-label="Documentation pages">
+        <div class="docs-nav-group">
+          <h2>Get started</h2>
+          <ul>
+            <li><a href="/docs/">Overview</a></li>
+            <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
+            <li><a href="/docs/requirements.html">Requirements</a></li>
+            <li><a href="/docs/git.html">Install from Git</a></li>
+            <li><a href="/docs/docker.html">Docker</a></li>
+            <li><a href="/docs/local.html">Run locally</a></li>
+            <li><a href="/docs/selecting_a_provider.html">Selecting a provider</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Clients</h2>
+          <ul>
+            <li><a href="/docs/client.html">Python client</a></li>
+            <li><a href="/docs/async_client.html">Async client</a></li>
+            <li><a href="/docs/client_js.html">JavaScript client</a></li>
+            <li><a href="/docs/client_cli.html">Command line</a></li>
+            <li><a href="/docs/requests.html">HTTP requests</a></li>
+            <li><a href="/docs/interference-api.html">Inference API</a></li>
+            <li><a href="/docs/pydantic_ai.html">Pydantic AI</a></li>
+            <li><a href="/docs/legacy.html">Legacy API</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Features</h2>
+          <ul>
+            <li><a href="/docs/file.html">Files</a></li>
+            <li><a href="/docs/media.html">Media</a></li>
+            <li><a href="/docs/vision.html">Vision</a></li>
+            <li><a href="/docs/image_editing.html">Image editing</a></li>
+            <li><a href="/docs/authentication.html">Authentication</a></li>
+            <li><a href="/docs/mcp-integration.html">MCP integration</a></li>
+            <li><a href="/docs/mcp-usage-guide.html">MCP usage guide</a></li>
+            <li><a href="/docs/reasoning-standardization.html">Reasoning fields</a></li>
+            <li><a href="/docs/challenge-cakes.html">Challenge cakes</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Configure & deploy</h2>
+          <ul>
+            <li><a href="/docs/config.html">Configuration</a></li>
+            <li><a href="/docs/config-yaml-routing.html">config.yaml routing</a></li>
+            <li><a href="/docs/proxy.html">Proxy server</a></li>
+            <li><a href="/docs/gui.html">GUI</a></li>
+            <li><a href="/docs/gui-locales.html">GUI locales</a></li>
+            <li><a href="/docs/webview.html">Webview</a></li>
+            <li><a href="/docs/sandbox-desktop.html">Sandbox desktop</a></li>
+            <li><a href="/docs/build-workflow.html">Build workflow</a></li>
+            <li><a href="/docs/aarch64-compatibility.html">ARM64 compatibility</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>ผู้ให้บริการ</h2>
+          <ul>
+            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
+            <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
+            <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Reference</h2>
+          <ul>
+            <li><a href="/docs/backend_api_documentation.html">Backend API</a></li>
+            <li><a href="/docs/api-route.html">API route</a></li>
+            <li><a href="/api-docs.html">REST reference</a></li>
+            <li><a href="/docs/guides/help_me.html">Help and FAQ</a></li>
+            <li><a href="/docs/guides/phone.html">Run on a phone</a></li>
+            <li><a href="/docs/guides/openclaw.html">OpenClaw</a></li>
+            <li><a href="/docs/review/">Integration reviews</a></li>
+            <li><a href="/docs/powered-by.html">Powered by G4F</a></li>
+          </ul>
+        </div>
+    </nav>
+  </aside>
+  <main id="main" class="docs-main">
+    <article class="prose docs-article" id="docs-article">
+<h1>เอกสาร</h1>
+<p>Everything you need to use GPT4Free from Python, JavaScript or plain HTTP, run it yourself, and add new providers.</p>
+<div class="code-window" data-copy-scope>
+  <div class="code-bar" role="tablist" aria-label="Quickstart" data-tabs>
+    <button class="code-tab" role="tab" id="qs-tab-py" aria-controls="qs-py" aria-selected="true">Python</button>
+    <button class="code-tab" role="tab" id="qs-tab-img" aria-controls="qs-img" aria-selected="false" tabindex="-1">Images</button>
+    <button class="code-tab" role="tab" id="qs-tab-js" aria-controls="qs-js" aria-selected="false" tabindex="-1">JavaScript</button>
+    <button class="code-tab" role="tab" id="qs-tab-sh" aria-controls="qs-sh" aria-selected="false" tabindex="-1">Install</button>
+    <button class="copy-btn" type="button" data-copy aria-label="Copy code"><svg class="i-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5V3.5a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2"/></svg><svg class="i-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg><span data-copy-label>คัดลอก</span></button>
+  </div>
+  <div id="qs-py" role="tabpanel" aria-labelledby="qs-tab-py"><pre class="notranslate"><code><span class="tok-k">from</span> g4f.client <span class="tok-k">import</span> Client
+
+client = Client()
+response = client.chat.completions.create(
+    model=<span class="tok-s">"gpt-4o-mini"</span>,
+    messages=[{<span class="tok-s">"role"</span>: <span class="tok-s">"user"</span>, <span class="tok-s">"content"</span>: <span class="tok-s">"Hello"</span>}],
+    web_search=<span class="tok-k">False</span>,
+)
+<span class="tok-f">print</span>(response.choices[<span class="tok-n">0</span>].message.content)</code></pre></div>
+  <div id="qs-img" role="tabpanel" aria-labelledby="qs-tab-img" hidden><pre class="notranslate"><code><span class="tok-k">from</span> g4f.client <span class="tok-k">import</span> Client
+
+client = Client()
+response = client.images.generate(
+    model=<span class="tok-s">"flux"</span>,
+    prompt=<span class="tok-s">"a white siamese cat"</span>,
+    response_format=<span class="tok-s">"url"</span>,
+)
+<span class="tok-f">print</span>(response.data[<span class="tok-n">0</span>].url)</code></pre></div>
+  <div id="qs-js" role="tabpanel" aria-labelledby="qs-tab-js" hidden><pre class="notranslate"><code><span class="tok-k">import</span> { Client } <span class="tok-k">from</span> <span class="tok-s">"https://g4f.dev/dist/js/client.js"</span>;
+
+<span class="tok-k">const</span> client = <span class="tok-k">new</span> <span class="tok-f">Client</span>();
+<span class="tok-k">const</span> result = <span class="tok-k">await</span> client.chat.completions.<span class="tok-f">create</span>({
+  model: <span class="tok-s">"gpt-4.1"</span>,
+  messages: [{ role: <span class="tok-s">"user"</span>, content: <span class="tok-s">"Hello"</span> }],
+});
+console.<span class="tok-f">log</span>(result.choices[<span class="tok-n">0</span>].message.content);</code></pre></div>
+  <div id="qs-sh" role="tabpanel" aria-labelledby="qs-tab-sh" hidden><pre class="notranslate"><code><span class="tok-c"># Python package: client, API server and GUI</span>
+pip install -U g4f
+
+<span class="tok-c"># Start the OpenAI-compatible API and the web GUI</span>
+python -m g4f --port 8080
+
+<span class="tok-c"># Or run everything in Docker</span>
+docker run -p 8080:8080 hlohaus789/g4f</code></pre></div>
+</div>
+<p class="faint" style="font-size:14px">Prefer a binary? The <a href="/#download">g4f-go launcher and the Android app</a> install everything on first run.</p>
+<section class="hub-section">
+<h2>Get started</h2>
+<div class="cells grid-3">
+<a class="cell" href="/docs/requirements.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="1.5"/><path d="m4.5 6 2 2-2 2M8.5 10.5h3"/></svg></span><h3>Install</h3><p>Requirements, pip, Git and Docker setups for every platform.</p></a>
+<a class="cell" href="/docs/ready_to_use.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="10.5" r="3"/><path d="m7.6 8.4 5.9-5.9M11.5 4.5l1.75 1.75M10 6l1.25 1.25"/></svg></span><h3>Hosted endpoints</h3><p>Base URLs you can use right now from any OpenAI SDK.</p></a>
+<a class="cell" href="/docs/selecting_a_provider.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="m10.5 5.5-1.5 3.5-3.5 1.5 1.5-3.5Z"/></svg></span><h3>Selecting a provider</h3><p>How models are matched to providers and how to pin one.</p></a>
+</div>
+</section>
+<section class="hub-section">
+<h2>Clients</h2>
+<div class="cells grid-3">
+<a class="cell" href="/docs/client.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 2.5H5A1.5 1.5 0 0 0 3.5 4v2.2c0 .7-.6 1.3-1.3 1.3h0c.7 0 1.3.6 1.3 1.3V11A1.5 1.5 0 0 0 5 12.5h.5M10.5 2.5h.5A1.5 1.5 0 0 1 12.5 4v2.2c0 .7.6 1.3 1.3 1.3h0c-.7 0-1.3.6-1.3 1.3V11a1.5 1.5 0 0 1-1.5 1.5h-.5"/></svg></span><h3>Python client</h3><p>Chat, streaming, images and vision with the g4f client.</p></a>
+<a class="cell" href="/docs/client_js.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4.5-3.5 3.5L5 11.5M11 4.5l3.5 3.5-3.5 3.5M9.25 2.5l-2.5 11"/></svg></span><h3>JavaScript client</h3><p>Use GPT4Free.js in the browser or Node, no backend needed.</p></a>
+<a class="cell" href="/docs/client_cli.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="1.5"/><path d="m4.5 6 2 2-2 2M8.5 10.5h3"/></svg></span><h3>Command line</h3><p>Chat and scripting from the terminal with the g4f CLI.</p></a>
+</div>
+</section>
+<section class="hub-section">
+<h2>Build</h2>
+<div class="cells grid-3">
+<a class="cell" href="/docs/media.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><circle cx="5.75" cy="6.25" r="1.25"/><path d="m2.5 12 3.5-3.5 2.5 2.5 2-2 3 3"/></svg></span><h3>Media and vision</h3><p>Generate images, audio and video; send images to vision models.</p></a>
+<a class="cell" href="/docs/mcp-integration.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="m8 1.75 5.75 3.1v6.3L8 14.25l-5.75-3.1v-6.3Z"/><path d="M2.25 4.85 8 8l5.75-3.15M8 8v6.25"/></svg></span><h3>MCP servers</h3><p>Expose tools to models with the Model Context Protocol.</p></a>
+<a class="cell" href="/docs/config.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><rect x="2" y="2.5" width="12" height="4.5" rx="1"/><rect x="2" y="9" width="12" height="4.5" rx="1"/><path d="M4.5 4.75h.01M4.5 11.25h.01"/></svg></span><h3>Configuration</h3><p>Environment variables, cookies, proxies and config.yaml routing.</p></a>
+</div>
+</section>
+<section class="hub-section">
+<h2>ผู้ให้บริการ</h2>
+<div class="cells grid-3">
+<a class="cell" href="/docs/providers/"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg></span><h3>All providers</h3><p>Setup guides for Pollinations, Gemini, Groq, Ollama and more.</p></a>
+<a class="cell" href="/docs/providers-and-models.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 13.5h12M4.5 11V8M8 11V4.5M11.5 11V6.5"/></svg></span><h3>Providers and models</h3><p>An interactive table of providers, models and capabilities.</p></a>
+<a class="cell" href="/docs/guides/create_provider.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="5.5" r="2.5"/><path d="M1.75 13.5c.4-2.3 2.1-3.75 4.25-3.75s3.85 1.45 4.25 3.75M10.5 3.2a2.5 2.5 0 0 1 0 4.6M12.25 9.9c1.1.5 1.8 1.9 2 3.6"/></svg></span><h3>Create a provider</h3><p>Add a new backend to GPT4Free and send it upstream.</p></a>
+</div>
+</section>
+    </article>
+    <footer class="docs-foot">
+      <a class="arrow-link" href="https://github.com/xtekky/gpt4free/tree/main/docs" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg> Edit on GitHub</a>
+      <a class="arrow-link" href="https://github.com/xtekky/gpt4free/issues/new" target="_blank" rel="noopener">Report a problem <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </footer>
+  </main>
+  <aside class="docs-toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ol id="docs-toc-list"></ol>
+  </aside>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img src="/dist/img/g4f.svg" alt="" width="24" height="24" loading="lazy"><span>GPT4Free</span></a>
+        <p class="footer-note">An open-source project that makes AI models reachable through one free, OpenAI-compatible interface. Not affiliated with OpenAI.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/chat/">แชท</a></li>
+          <li><a href="/playground/">พื้นที่ทดลอง</a></li>
+          <li><a href="/search.html">Search</a></li>
+          <li><a href="/home.html">Tools</a></li>
+          <li><a href="/apps/">แอปพลิเคชัน</a></li>
+          <li><a href="/#download">การดาวน์โหลด</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developers</h2>
+        <ul>
+          <li><a href="/docs/">เอกสาร</a></li>
+          <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
+          <li><a href="/api-docs.html">API reference</a></li>
+          <li><a href="/docs/providers/">ผู้ให้บริการ</a></li>
+          <li><a href="/status.html">Status</a></li>
+          <li><a href="/stats.html">Usage stats</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/manifesto.html">แถลงการณ์</a></li>
+          <li><a href="/community.html">ชุมชน</a></li>
+          <li><a href="/members.html">สมาชิก</a></li>
+          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">ความเป็นส่วนตัว</a><a href="/terms.html">ข้อกำหนด</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+    </div>
+  </div>
+</footer>
+
+<script data-g4f-locale-runtime="1">
+(function () {
+    "use strict";
+    const locale = "th";
+    const supported = ["en","ar","bg","cs","da","de","el","es","et","fa","fi","fr","he","hi","hr","hu","id","it","ja","kk","ko","nb","nl","pl","pt","ro","ru","sk","sl","sq","sr","sv","th","tr","uk","ur","uz","vi","zh"];
+    const match = location.pathname.match(/^\/([a-z]{2})(?:\/|$)/i);
+    const opened = match && supported.includes(match[1].toLowerCase())
+        ? match[1].toLowerCase()
+        : String(document.documentElement.lang || locale || "en")
+            .split(/[-_]/)[0].toLowerCase();
+    const base = supported.includes(opened) ? opened : "en";
+    const apply = () => {
+        if (!window.framework) return false;
+        try {
+            if (framework.setSelectedLanguage) framework.setSelectedLanguage(base);
+        } catch (e) { /* private mode */ }
+        const cached = framework.globalTranslations && framework.globalTranslations[base];
+        if (cached && cached.translations) {
+            framework.translations = Object.assign({}, framework.translations, cached.translations);
+            if (framework.translateElements) framework.translateElements();
+        }
+        if (base !== "en" && typeof framework.loadGlobalTranslations === "function") {
+            framework.loadGlobalTranslations(base).then((entry) => {
+                if (entry && entry.translations) {
+                    framework.translations = Object.assign(
+                        {}, framework.translations, entry.translations
+                    );
+                }
+                if (framework.translateElements) framework.translateElements();
+                if (typeof framework.translateAll === "function") framework.translateAll();
+            }).catch(() => {});
+        } else if (typeof framework.translateAll === "function") {
+            framework.translateAll();
+        }
+        return true;
+    };
+    if (!apply()) {
+        document.addEventListener("DOMContentLoaded", apply, { once: true });
+        window.addEventListener("load", apply, { once: true });
+    }
+})();
+</script>
+</body>
+</html>
