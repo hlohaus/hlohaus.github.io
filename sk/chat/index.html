@@ -82,8 +82,11 @@
          HTML parsing instead of after the stylesheet is parsed. -->
     <link rel="preload" href="/dist/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-    <link rel="stylesheet" href="/dist/css/style.css?v=2026.12.13" />
-    <link rel="stylesheet" href="/dist/css/chat-modern.css?v=2026.12.13" />
+    <!-- The starter is cloned from a template. Discover its artwork during parsing. -->
+    <link rel="preload" as="image" href="/dist/img/g4f.svg" fetchpriority="high" />
+    <link rel="preload" as="image" href="/dist/img/signal.svg" media="(min-height: 601px)" fetchpriority="high" />
+    <link rel="stylesheet" href="/dist/css/style.css?v=2026.12.15" />
+    <link rel="stylesheet" href="/dist/css/chat-modern.css?v=2026.12.15" />
     <link rel="stylesheet" href="/dist/css/brand-icons.css?v=2026.12.09" />
     <link rel="stylesheet" href="/dist/css/social-links.css?v=2026.12.09" media="print" onload="this.media='all'" />
     <script src="/dist/js/social-links.js?v=2026.12.09" defer></script>
@@ -103,9 +106,6 @@
     <link rel="stylesheet" href="/dist/css/all.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photoswipe/dist/photoswipe.css" media="print" onload="this.media='all'" />
 
-    <!-- The empty-state logo is the LCP image on a fresh visit; its markup is
-         cloned from a template, so preload it to make the request discoverable. -->
-    <link rel="preload" as="image" href="/dist/img/g4f.svg" fetchpriority="high" />
     <link rel="icon" href="/dist/img/g4f.svg" type="image/svg+xml">
     <link rel="shortcut icon" href="/dist/img/g4f.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" sizes="180x180" href="/dist/img/g4f-180x180.png">
@@ -137,18 +137,20 @@
           });
           renderLibsPromise = Promise.all([
             load("/dist/js/sanitize-html.js"),
-            load("/dist/js/highlight.min.js").then(() => load("/dist/js/highlightjs-copy.min.js")),
+            // async=false preserves execution order while downloading in parallel.
+            load("/dist/js/highlight.min.js"),
+            load("/dist/js/highlightjs-copy.min.js"),
           ]);
         }
         return renderLibsPromise;
       };
     </script>
     <script src="./markdown.js?v=2026.12.12" defer></script>
-    <script src="/dist/js/v2.js?v=2026.12.12.3" type="module" defer></script>
+    <script src="/dist/js/v2.js?v=2026.12.15" type="module" defer></script>
     <!-- Load the select menu explicitly as well as through v2.js so the
          provider/model controls upgrade even while an older cached v2.js
          bundle is still being served by the chat service worker. -->
-    <script src="/dist/js/addons/addon-select-menu.js?v=2026.12.09" type="module" defer></script>
+    <script src="/dist/js/addons/addon-select-menu.js?v=2026.12.15" type="module" defer></script>
     <script>
       // Credit baking (proof-of-work + local challenge solving) is background
       // work that is not needed for first paint. Its two scripts are ~107 KiB
@@ -360,26 +362,24 @@
                 <section class="bottom_buttons" aria-label="Support and links">
                     <button onclick="open_settings();" aria-label="Open settings">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
-                        <span>Otvoriť nastavenia</span>
+                        <span>Nastavenia</span>
                     </button>
                     <div class="info" role="region" aria-label="Support Discord">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
                         <span class="convo-title">
-                            podpora ~ 
-                            <a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer" class="notranslate">discord.gg/qXA4Wf4Fsm</a>
+                            <a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer" class="notranslate">Discord support</a>
                         </span>
                     </div>
                     <div class="info" role="region" aria-label="GitHub repozitár">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#github"></use></svg>
                         <span class="convo-title">
-                            <span id="version_text" aria-live="polite" class="notranslate">github</span> ~
-                            <a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener noreferrer" class="notranslate">gpt4free/g4f.dev</a>
+                            <span id="version_text" aria-live="polite" class="notranslate"></span>
+                            <a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener noreferrer" class="notranslate">GitHub repository</a>
                         </span>
                     </div>
                     <div class="info" role="region" aria-label="Legal information">
                         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.75 13.25 3.5v4.25c0 3.1-2.2 5.45-5.25 6.5-3.05-1.05-5.25-3.4-5.25-6.5V3.5Z"/></svg>
                         <span class="convo-title">
-                            právne ~
                             <a href="/privacy.html" target="_blank" rel="noopener noreferrer" data-translate="true">Ochrana súkromia</a> ·
                             <a href="/terms.html" target="_blank" rel="noopener noreferrer" data-translate="true">Podmienky</a>
                         </span>
@@ -755,7 +755,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <div class="media-select hidden" aria-label="Media input options" role="group">
+                <div id="media-select" class="media-select hidden" aria-label="Media input options" role="group">
                     <label class="image-select" for="image" title="Vyberte obrázkový súbor">
                         <input
                           type="file"
@@ -779,13 +779,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         />
                         <i class="fa-solid fa-camera" aria-hidden="true"></i>
                     </label>
-                    <label class="capture-audio" for="audio" title="Nahrať audio">
+                    <button class="capture-audio" type="button" title="Nahrať audio">
                         <small class="sr-only">Nahrať audio správu</small>
                         <i class="fa-solid fa-microphone" aria-hidden="true"></i>
-                    </label>
-                    <label class="add-link" for="link" title="Pridať odkaz">
+                    </button>
+                    <button class="add-link" type="button" title="Pridať odkaz" aria-label="Pridať odkaz">
                         <i class="fa-solid fa-link" aria-hidden="true"></i>
-                    </label>
+                    </button>
                     <button class="close" type="button" aria-label="Close media selector">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
@@ -799,18 +799,18 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <textarea
                           id="userInput"
                           class="box"
-                          placeholder="Zadajte správu..."
+                          placeholder="Type a message…"
                           cols="30"
                           rows="1"
                           style="white-space: pre-wrap;resize: none;overflow-y: hidden;"
                           autocomplete="off"
                         ></textarea>
 
-                        <label class="file-label image-label" aria-label="Upload files">
+                        <button type="button" class="file-label image-label" aria-controls="media-select" aria-expanded="false" aria-label="Add media or a link">
                             <i class="fa-solid fa-upload" aria-hidden="true"></i>
-                        </label>
+                        </button>
 
-                        <label class="file-label" for="file" aria-label="Attach one or multiple files">
+                        <label class="file-label" for="file">
                             <input
                               type="file"
                               id="file"
@@ -818,16 +818,17 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                               accept="*/*"
                               multiple
                               required
+                              aria-label="Attach files"
                               aria-describedby="fileHelp"
                             />
                             <i class="fa-solid fa-paperclip" aria-hidden="true"></i>
                         </label>
                         <small id="fileHelp" class="sr-only">Nahrajte súbory na odoslanie so správou.</small>
 
-                        <label class="micro-label" for="micro" aria-label="Microphone toggle">
+                        <button type="button" class="micro-label" aria-label="Toggle microphone">
                             <small class="sr-only">Prepnúť mikrofón pre zvukový vstup.</small>
                             <i class="fa-solid fa-microphone-slash" aria-hidden="true"></i>
-                        </label>
+                        </button>
 
                         <button class="code" title="Vložiť blok kódu" type="button" aria-label="Vložiť blok kódu">
                             <i class="fa-solid fa-code" aria-hidden="true"></i>
@@ -907,8 +908,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <div class="field">
                         <label for="model" class="sr-only">Vybrať AI model</label>
                         <select name="model" id="model" aria-describedby="modelHelp">
-                            <option value="" selected>Model: Predvolený</option>
+                            <option value="" selected>Model</option>
                         </select>
+                        <span class="model-placeholder" data-translate="true" aria-hidden="true" hidden>Model</span>
                         <small id="modelHelp" class="sr-only">Vyberte AI model na použitie v konverzáciách.</small>
                     </div>
                     <div class="field">
@@ -919,7 +921,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <div class="field">
                         <label for="provider" class="sr-only">Vybrať poskytovateľa</label>
                         <select name="provider" id="provider" aria-describedby="providerHelp">
-                            <option value="AnyProvider">Poskytovateľ: Auto</option>
+                            <option value="AnyProvider">Auto</option>
                         </select>
                         <small id="providerHelp" class="sr-only">Vyberte poskytovateľa AI pre konverzácie.</small>
                     </div>
@@ -1058,8 +1060,8 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                 <div class="empty-state-icon">
                     <img src="/dist/img/g4f.svg" alt="" aria-hidden="true" fetchpriority="high" />
                 </div>
-                <h2 class="empty-state-title" data-translate="true">Ako vám dnes môžem pomôcť?</h2>
-                <p class="empty-state-subtitle" data-translate="true">Zadajte akúkoľvek otázku — generujte nápady, písať, kódovať alebo preskúmať. Vyberte si nápad, aby ste začali.</p>
+                <h2 class="empty-state-title" data-translate="true">What’s on your mind?</h2>
+                <p class="empty-state-subtitle" data-translate="true">Choose a prompt to send it, or write your own.</p>
                 <div class="empty-state-suggestions">
                     <button type="button" class="suggestion-card" data-prompt="Explain quantum computing in simple terms">
                         <i class="fa-solid fa-atom" aria-hidden="true"></i>
