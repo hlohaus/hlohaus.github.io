@@ -504,7 +504,7 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 </tr>
 <tr>
 <td><code>G4F_BROWSER_IDLE_TIMEOUT</code></td>
-<td>Seconds to keep the shared browser open with zero tabs (<code>0</code> closes immediately)</td>
+<td>Seconds to keep the shared browser open with zero tabs (<code>0</code> closes immediately; a configured <code>G4F_BROWSER_PORT</code> browser is external and never closed)</td>
 <td><code>60</code></td>
 <td><code>g4f/requests/cdp.py</code></td>
 </tr>
@@ -522,7 +522,7 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 </tr>
 <tr>
 <td><code>G4F_LOGIN_TIMEOUT</code></td>
-<td>Seconds to wait for a browser login (OpenAI account)</td>
+<td>Seconds to wait for a browser login (OpenAI account; <code>0</code> gives up immediately, invalid/negative/<code>nan</code>/<code>inf</code> fall back to the default)</td>
 <td><code>300</code></td>
 <td><code>g4f/Provider/needs_auth/OpenaiChat.py</code></td>
 </tr>
@@ -601,7 +601,7 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 </tr>
 <tr>
 <td><code>G4F_MCP_BROWSER_IDLE_TIMEOUT</code></td>
-<td>Seconds the MCP browser tools keep their shared CDP tab open (<code>0</code> disables auto-close)</td>
+<td>Seconds the MCP browser tools keep their shared CDP tab open (<code>0</code> disables auto-close; invalid/negative/<code>nan</code>/<code>inf</code> fall back to the default)</td>
 <td><code>300</code></td>
 <td><code>g4f/mcp/tools.py</code></td>
 </tr>
@@ -734,6 +734,7 @@ has auth-gated models, or has a <code>login_url</code>. <code>&lt;PARENT&gt;</co
 <code>OPENROUTER_API_KEY</code>, <code>NVIDIA_API_KEY</code>, <code>HUGGINGFACE_API_KEY</code>,
 <code>POLLINATIONS_API_KEY</code>, <code>DEEPINFRA_API_KEY</code>, <code>TOGETHER_API_KEY</code>,
 <code>CHEAPERINFERENCE_API_KEY</code>, <code>APIROUTE_API_KEY</code>, <code>ORCAROUTER_API_KEY</code>,
+<code>REQUESTY_API_KEY</code>, <code>BLAZEAPI_API_KEY</code>, <code>AIHUBMIX_API_KEY</code>,
 <code>OLLAMA_API_KEY</code> 및 <code>OPENROUTERFREE_API_KEY</code> all work without being named
 in code. Two aliases are special-cased: <code>GeminiPro</code> falls back to
 <code>GEMINI_API_KEY</code>, and <code>OpenaiAPI</code> falls back to <code>OPENAI_API_KEY</code>. A key
