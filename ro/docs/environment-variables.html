@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+<meta property="og:locale" content="ro">
+    <meta property="og:url" content="https://g4f.dev/ro/docs/environment-variables.html">
+    <link rel="canonical" href="https://g4f.dev/ro/docs/environment-variables.html">
+    <link rel="alternate" hreflang="en" href="https://g4f.dev/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ar" href="https://g4f.dev/ar/docs/environment-variables.html">
+    <link rel="alternate" hreflang="bg" href="https://g4f.dev/bg/docs/environment-variables.html">
+    <link rel="alternate" hreflang="cs" href="https://g4f.dev/cs/docs/environment-variables.html">
+    <link rel="alternate" hreflang="da" href="https://g4f.dev/da/docs/environment-variables.html">
+    <link rel="alternate" hreflang="de" href="https://g4f.dev/de/docs/environment-variables.html">
+    <link rel="alternate" hreflang="el" href="https://g4f.dev/el/docs/environment-variables.html">
+    <link rel="alternate" hreflang="es" href="https://g4f.dev/es/docs/environment-variables.html">
+    <link rel="alternate" hreflang="et" href="https://g4f.dev/et/docs/environment-variables.html">
+    <link rel="alternate" hreflang="fa" href="https://g4f.dev/fa/docs/environment-variables.html">
+    <link rel="alternate" hreflang="fi" href="https://g4f.dev/fi/docs/environment-variables.html">
+    <link rel="alternate" hreflang="fr" href="https://g4f.dev/fr/docs/environment-variables.html">
+    <link rel="alternate" hreflang="he" href="https://g4f.dev/he/docs/environment-variables.html">
+    <link rel="alternate" hreflang="hi" href="https://g4f.dev/hi/docs/environment-variables.html">
+    <link rel="alternate" hreflang="hr" href="https://g4f.dev/hr/docs/environment-variables.html">
+    <link rel="alternate" hreflang="hu" href="https://g4f.dev/hu/docs/environment-variables.html">
+    <link rel="alternate" hreflang="id" href="https://g4f.dev/id/docs/environment-variables.html">
+    <link rel="alternate" hreflang="it" href="https://g4f.dev/it/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ja" href="https://g4f.dev/ja/docs/environment-variables.html">
+    <link rel="alternate" hreflang="kk" href="https://g4f.dev/kk/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ko" href="https://g4f.dev/ko/docs/environment-variables.html">
+    <link rel="alternate" hreflang="nb" href="https://g4f.dev/nb/docs/environment-variables.html">
+    <link rel="alternate" hreflang="nl" href="https://g4f.dev/nl/docs/environment-variables.html">
+    <link rel="alternate" hreflang="pl" href="https://g4f.dev/pl/docs/environment-variables.html">
+    <link rel="alternate" hreflang="pt" href="https://g4f.dev/pt/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ro" href="https://g4f.dev/ro/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ru" href="https://g4f.dev/ru/docs/environment-variables.html">
+    <link rel="alternate" hreflang="sk" href="https://g4f.dev/sk/docs/environment-variables.html">
+    <link rel="alternate" hreflang="sl" href="https://g4f.dev/sl/docs/environment-variables.html">
+    <link rel="alternate" hreflang="sq" href="https://g4f.dev/sq/docs/environment-variables.html">
+    <link rel="alternate" hreflang="sr" href="https://g4f.dev/sr/docs/environment-variables.html">
+    <link rel="alternate" hreflang="sv" href="https://g4f.dev/sv/docs/environment-variables.html">
+    <link rel="alternate" hreflang="th" href="https://g4f.dev/th/docs/environment-variables.html">
+    <link rel="alternate" hreflang="tr" href="https://g4f.dev/tr/docs/environment-variables.html">
+    <link rel="alternate" hreflang="uk" href="https://g4f.dev/uk/docs/environment-variables.html">
+    <link rel="alternate" hreflang="ur" href="https://g4f.dev/ur/docs/environment-variables.html">
+    <link rel="alternate" hreflang="uz" href="https://g4f.dev/uz/docs/environment-variables.html">
+    <link rel="alternate" hreflang="vi" href="https://g4f.dev/vi/docs/environment-variables.html">
+    <link rel="alternate" hreflang="zh" href="https://g4f.dev/zh/docs/environment-variables.html">
+    <link rel="alternate" hreflang="x-default" href="https://g4f.dev/docs/environment-variables.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environment variables · GPT4Free Docs</title>
+  <meta name="description" content="Environment variables — GPT4Free documentation: guides, examples and API reference.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="GPT4Free Docs">
+  <meta property="og:title" content="Environment variables · GPT4Free Docs">
+  <meta property="og:description" content="Environment variables — GPT4Free documentation: guides, examples and API reference.">
+  <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="/dist/img/g4f.svg" type="image/svg+xml">
+  <link rel="icon" href="/dist/img/g4f-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/dist/img/g4f-180x180.png">
+  <link rel="manifest" href="/dist/img/site.webmanifest">
+  <link rel="preload" href="/dist/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/dist/css/site.css">
+  <link rel="stylesheet" href="/dist/css/docs.css">
+  <script>try{var t=localStorage.getItem("g4f-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script src="/dist/js/site.js" defer></script>
+  <script src="/dist/js/docs.js" defer></script>
+  <script src="/dist/js/framework.js" defer></script>
+</head>
+<body class="translate docs">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header is-solid">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="GPT4Free home"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/chat/">Chat</a>
+      <a href="/docs/">Documentație</a>
+      <a href="/docs/ready_to_use.html">API</a>
+      <a href="/home.html">Tools</a>
+      <a href="/apps/">Aplicații</a>
+      <a href="/community.html">Comunitate</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener" aria-label="GPT4Free on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg></a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme"><svg class="i-moon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15 10.6A6.3 6.3 0 0 1 7.4 3a6.3 6.3 0 1 0 7.6 7.6Z"/></svg><svg class="i-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 1.8v1.6M9 14.6v1.6M1.8 9h1.6M14.6 9h1.6M3.9 3.9 5 5M13 13l1.1 1.1M3.9 14.1 5 13M13 5l1.1-1.1"/></svg></button>
+      <a class="btn btn-ghost btn-sm" href="/members.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="/chat/">Open chat</a>
+      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="docs-shell wrap">
+  <aside class="docs-sidebar" aria-label="Documentație">
+    <button class="docs-nav-toggle" type="button" aria-expanded="false" aria-controls="docs-nav"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg><span>Documentation menu</span></button>
+    <nav class="docs-nav" id="docs-nav" aria-label="Documentation pages">
+        <div class="docs-nav-group">
+          <h2>Get started</h2>
+          <ul>
+            <li><a href="/docs/">Overview</a></li>
+            <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
+            <li><a href="/docs/requirements.html">Requirements</a></li>
+            <li><a href="/docs/git.html">Install from Git</a></li>
+            <li><a href="/docs/docker.html">Docker</a></li>
+            <li><a href="/docs/local.html">Run locally</a></li>
+            <li><a href="/docs/selecting_a_provider.html">Selecting a provider</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Clients</h2>
+          <ul>
+            <li><a href="/docs/client.html">Python client</a></li>
+            <li><a href="/docs/async_client.html">Async client</a></li>
+            <li><a href="/docs/client_js.html">JavaScript client</a></li>
+            <li><a href="/docs/client_cli.html">Command line</a></li>
+            <li><a href="/docs/requests.html">HTTP requests</a></li>
+            <li><a href="/docs/interference-api.html">Inference API</a></li>
+            <li><a href="/docs/pydantic_ai.html">Pydantic AI</a></li>
+            <li><a href="/docs/legacy.html">Legacy API</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Features</h2>
+          <ul>
+            <li><a href="/docs/file.html">Files</a></li>
+            <li><a href="/docs/media.html">Media</a></li>
+            <li><a href="/docs/vision.html">Vision</a></li>
+            <li><a href="/docs/image_editing.html">Image editing</a></li>
+            <li><a href="/docs/authentication.html">Authentication</a></li>
+            <li><a href="/docs/mcp-integration.html">MCP integration</a></li>
+            <li><a href="/docs/mcp-usage-guide.html">MCP usage guide</a></li>
+            <li><a href="/docs/reasoning-standardization.html">Reasoning fields</a></li>
+            <li><a href="/docs/challenge-cakes.html">Challenge cakes</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Configure & deploy</h2>
+          <ul>
+            <li><a href="/docs/config.html">Configuration</a></li>
+            <li><a href="/docs/config-yaml-routing.html">config.yaml routing</a></li>
+            <li><a href="/docs/proxy.html">Proxy server</a></li>
+            <li><a href="/docs/gui.html">GUI</a></li>
+            <li><a href="/docs/gui-locales.html">GUI locales</a></li>
+            <li><a href="/docs/webview.html">Webview</a></li>
+            <li><a href="/docs/sandbox-desktop.html">Sandbox desktop</a></li>
+            <li><a href="/docs/build-workflow.html">Build workflow</a></li>
+            <li><a href="/docs/aarch64-compatibility.html">ARM64 compatibility</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Furnizori</h2>
+          <ul>
+            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
+            <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
+            <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
+          </ul>
+        </div>
+        <div class="docs-nav-group">
+          <h2>Reference</h2>
+          <ul>
+            <li><a href="/docs/backend_api_documentation.html">Backend API</a></li>
+            <li><a href="/docs/api-route.html">API route</a></li>
+            <li><a href="/api-docs.html">REST reference</a></li>
+            <li><a href="/docs/guides/help_me.html">Help and FAQ</a></li>
+            <li><a href="/docs/guides/phone.html">Run on a phone</a></li>
+            <li><a href="/docs/guides/openclaw.html">OpenClaw</a></li>
+            <li><a href="/docs/review/">Integration reviews</a></li>
+            <li><a href="/docs/powered-by.html">Powered by G4F</a></li>
+          </ul>
+        </div>
+    </nav>
+  </aside>
+  <main id="main" class="docs-main">
+    <article class="prose docs-article" id="docs-article">
+<h1>Environment variables</h1>
+<p>Every environment variable read by the Python package, the bundled projects
+and tools, the Rust launcher/CLI (<code>g4f-go</code>) and the shell scripts in <code>bin/</code>.
+Defaults below are the values used when the variable is unset; <code>—</code> means
+"unset / no default" (the feature stays off or falls back to another source).
+Boolean parsing is not uniform: most flags accept <code>1</code>/<code>true</code>/<code>yes</code> (some also
+<code>on</code>), and a few are opt-out flags where <code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables a
+default-on feature. The tables note which is which.</p>
+<h2>How variables are loaded</h2>
+<ul><li><p>Real environment variables always work.</p></li><li><p>A <code>.env</code> file in the cookies directory is loaded with <code>python-dotenv</code>
+(<code>override=False</code>, so the real environment wins) when cookie files are read
+(<code>g4f/cookies.py: read_cookie_files</code>). Copy <code>example.env</code> there as <code>.env</code>.
+That same step calls <code>AppConfig.load_from_env()</code> (<code>g4f/config.py</code>) and
+<code>BrowserConfig.load_from_env()</code> (<code>g4f/cookies.py</code>), which snapshot the
+<code>G4F_API_KEY</code>/<code>G4F_TIMEOUT</code>/<code>G4F_PROXY</code>/… and <code>G4F_BROWSER_*</code> values into
+config classes; changing those variables after startup has no effect.
+Most other variables are read at call time, but a few are read once at
+import time (the <code>G4F_AGENT_*</code> limits, <code>G4F_PROVIDER_MODELS_*</code>,
+<code>G4F_LATELY_USED_FILE</code>, the local-gateway base URLs, the Discord bot's
+whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot/bot.py</code>) and the ws-bridge
+(<code>projects/ws-bridge/</code>) load their own <code>.env</code> from the working directory.</p></li><li><p>Dynamic names exist and are documented where they occur:
+<code>&lt;PROVIDER&gt;_API_KEY</code> for provider keys, <code>G4F_CLAUDE_&lt;TIER&gt;_MODEL</code> /
+<code>G4F_CLAUDE_&lt;TIER&gt;_PROVIDER</code> for Claude tiers, and
+<code>&lt;APP&gt;_BASE_URL</code> / <code>&lt;APP&gt;_HOST</code> / <code>&lt;APP&gt;_PORT</code> for sandbox apps.</p></li></ul>
+<h2>API / server</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_API_KEY</code></td>
+<td>Key clients must present to the API (<code>Authorization: Bearer …</code>); empty disables auth. Also the default key for <code>g4f harness</code> and the Discord bot's log feed</td>
+<td>—</td>
+<td><code>g4f/config.py</code>, <code>g4f/harness.py</code>, <code>projects/discord-bot/bot.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SPACE_API_KEY</code></td>
+<td>Key used for the g4f.space backup endpoint of OpenAI-template providers</td>
+<td>—</td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DISABLE_CUSTOM_API_KEY</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: ignore client-supplied provider keys, use only server-configured ones</td>
+<td>off</td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MODEL</code></td>
+<td>Default model when a request names none (Discord bot: chat model)</td>
+<td>— (bot: <code>auto</code>)</td>
+<td><code>g4f/config.py</code>, <code>projects/discord-bot/bot.py</code>, <code>etc/tool/copilot.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_PROVIDER</code></td>
+<td>Default provider when a request names none</td>
+<td>—</td>
+<td><code>g4f/config.py</code>, <code>etc/tool/copilot.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MEDIA_PROVIDER</code></td>
+<td>Default provider for image/media generation (Discord bot)</td>
+<td><code>AnyProvider</code></td>
+<td><code>projects/discord-bot/bot.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_TIMEOUT</code></td>
+<td>Request timeout, seconds</td>
+<td><code>600</code></td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_STREAM_TIMEOUT</code></td>
+<td>Idle timeout between streamed chunks, seconds</td>
+<td><code>600</code></td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_PROXY</code></td>
+<td>Proxy URL for provider requests (also used by the PA downloader and the Discord bot)</td>
+<td>—</td>
+<td><code>g4f/config.py</code>, <code>g4f/__init__.py</code>, <code>g4f/gui/server/api.py</code>, <code>g4f/mcp/pa_downloader.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CA_BUNDLE</code></td>
+<td>Custom CA bundle path for outbound HTTPS; checked before <code>SSL_CERT_FILE</code> și <code>REQUESTS_CA_BUNDLE</code>, which are honoured too</td>
+<td>—</td>
+<td><code>g4f/config.py</code>, <code>g4f/requests/aiohttp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CONFIG_DIR</code></td>
+<td>Config directory (cookies, cache, secrets)</td>
+<td><code>~/.g4f</code> if it exists, else platform config dir (<code>%APPDATA%/g4f</code>, <code>~/Library/Application Support/g4f</code>, <code>~/.config/g4f</code>)</td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CACHE_DIR</code></td>
+<td>Central cache directory (model lists, scrape caches, usage logs)</td>
+<td><code>&lt;config dir&gt;/cache</code></td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_IGNORED_PROVIDERS</code></td>
+<td>Comma-separated providers <code>AnyProvider</code> must skip</td>
+<td>—</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CORS_ORIGINS</code></td>
+<td>Comma-separated CORS origins, replacing the built-in list (<code>https://g4f.dev</code>, <code>https://g4f.space</code>, sandbox <code>*.g4f.local</code>)</td>
+<td>built-in list</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BACKEND_URL</code></td>
+<td>Fallback backend that missing media files are fetched from (<code>&lt;url&gt;/media/&lt;file&gt;</code>)</td>
+<td>—</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_PROXY_ALLOWED_HOSTS</code></td>
+<td>Extra hosts (comma-separated) the API's media proxy may fetch from, on top of the built-in allowlist</td>
+<td>—</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_ENABLE_AUDIT_LOG</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: log request/response bodies. Set to <code>1</code> automatically in GUI+debug mode</td>
+<td>off</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HAR_LOG_DIR</code></td>
+<td>Directory for HAR request logs (debug mode)</td>
+<td><code>&lt;cache&gt;/request_logs</code></td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HAR_LOG_MIN_STATUS</code></td>
+<td>Minimum response status saved as HAR; overrides the debug default</td>
+<td><code>400</code>, or <code>0</code> (all) in debug mode</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_STORE_REQUESTS</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>/<code>on</code>: store every finished request+response as JSONL under <code>&lt;cookies&gt;/.requests/</code> (credentials are never written)</td>
+<td>off</td>
+<td><code>g4f/tools/request_store.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MODEL_ALIASES</code></td>
+<td>JSON object mapping incoming model names to <code>model</code>, <code>Provider:model</code> or <code>{&quot;provider&quot;: …, &quot;model&quot;: …}</code></td>
+<td>—</td>
+<td><code>g4f/api/model_routing.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CLAUDE_FABLE_MODEL</code>, <code>G4F_CLAUDE_OPUS_MODEL</code>, <code>G4F_CLAUDE_SONNET_MODEL</code>, <code>G4F_CLAUDE_HAIKU_MODEL</code></td>
+<td>Model a Claude-Code tier name (fable/opus/sonnet/haiku) is routed to</td>
+<td>— (config.yaml <code>claude_code:</code>)</td>
+<td><code>g4f/api/model_routing.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CLAUDE_FABLE_PROVIDER</code>, <code>G4F_CLAUDE_OPUS_PROVIDER</code>, <code>G4F_CLAUDE_SONNET_PROVIDER</code>, <code>G4F_CLAUDE_HAIKU_PROVIDER</code></td>
+<td>Provider for the matching tier model above</td>
+<td>—</td>
+<td><code>g4f/api/model_routing.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_PROVIDER_MODELS_TTL</code></td>
+<td>Seconds a discovered provider model list stays cached (read at import)</td>
+<td><code>300</code></td>
+<td><code>g4f/providers/provider_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_PROVIDER_MODELS_CACHE_FILE</code></td>
+<td>File the provider model-list cache is persisted to</td>
+<td><code>~/.g4f/cache/provider_models_cache.json</code></td>
+<td><code>g4f/providers/provider_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LATELY_USED_FILE</code></td>
+<td>File recording lately used provider/model pairs</td>
+<td><code>~/.g4f/cache/lately_used.json</code></td>
+<td><code>g4f/providers/provider_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DISABLE_CIRCUIT_BREAKER</code></td>
+<td><code>1</code>/<code>true</code>: never skip a provider for repeated failures</td>
+<td>off</td>
+<td><code>g4f/providers/retry_provider.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_RETRY_FAILED_REQUESTS</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: turn <strong>off</strong> the fail-fast memory of recently failed identical requests (Retry-After handling)</td>
+<td>memory on</td>
+<td><code>g4f/providers/retry_after.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_TOOL_EMULATION</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: emulate tool calls in text for providers without native tools</td>
+<td>off</td>
+<td><code>g4f/tools/run_tools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HEADROOM</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables the optional Headroom prompt compression (when the package is installed)</td>
+<td>on if installed</td>
+<td><code>g4f/tools/headroom.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_TOKEN_OPTIMIZER</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables the optional token-optimizer prompt compression (when installed)</td>
+<td>on if installed</td>
+<td><code>g4f/tools/token_optimizer.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LANGFUSE_TRACING</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> stops Langfuse tracing even when credentials are set</td>
+<td>on if credentials set</td>
+<td><code>g4f/tracing.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LANGFUSE_TAGS</code></td>
+<td>Extra comma-separated tags added to every Langfuse trace</td>
+<td>—</td>
+<td><code>g4f/tracing.py</code></td>
+</tr>
+<tr>
+<td><code>LANGFUSE_PUBLIC_KEY</code>, <code>LANGFUSE_SECRET_KEY</code></td>
+<td>Langfuse credentials; both required (plus the <code>langfuse</code> package) for tracing</td>
+<td>—</td>
+<td><code>g4f/tracing.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_RSA_KEY_SIZE</code></td>
+<td>RSA key size for the GUI server's proof-of-work keys</td>
+<td><code>1024</code></td>
+<td><code>g4f/gui/server/crypto.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_NO_VERSION_CHECK</code></td>
+<td>Any value except `<code>, </code>0<code>, </code>false<code>, </code>no`: skip the latest-version network lookup</td>
+<td>check on</td>
+<td><code>g4f/version.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_VERSION</code></td>
+<td>Version string reported instead of package metadata (Docker/Android builds set it)</td>
+<td>package metadata</td>
+<td><code>g4f/version.py</code>, <code>etc/native/build.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_API_HOST</code>, <code>G4F_API_PORT</code></td>
+<td><strong>Written by the server</strong> at startup with the actual bind address so in-process components (CDP extension relay) can find it; a preset value is overwritten by <code>run_api</code></td>
+<td><code>127.0.0.1</code> / <code>1337</code> when read</td>
+<td><code>g4f/api/__init__.py</code>, <code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_API_SSL</code></td>
+<td><strong>Written by the server</strong> (<code>1</code> when served with <code>--ssl-certfile</code>, removed otherwise); read to build <code>https://</code> origins</td>
+<td>—</td>
+<td><code>g4f/api/__init__.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Browser / CDP / login</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_BROWSER_PORT</code></td>
+<td>CDP port of an already-running Chrome to attach to; also disables Lightpanda auto-start</td>
+<td>— (start own browser)</td>
+<td><code>g4f/cookies.py</code>, <code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_HOST</code></td>
+<td>Host of that CDP endpoint</td>
+<td><code>127.0.0.1</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_HEADLESS</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: run the browser headless</td>
+<td><code>True</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_MODE</code></td>
+<td><code>cdp</code> (default transport), <code>extension</code> (CDP through the browser-extension relay) or <code>webview</code> (Android app WebView)</td>
+<td>— (<code>cdp</code>)</td>
+<td><code>g4f/cookies.py</code>, <code>g4f/requests/cdp.py</code>, <code>g4f/Provider/needs_auth/Gemini.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_EXECUTABLE_PATH</code></td>
+<td>Browser executable to launch</td>
+<td>auto-detected</td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_CONNECTION_TIMEOUT</code></td>
+<td>Seconds to wait when probing the CDP endpoint</td>
+<td><code>0.25</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_DISABLE_WEB_SECURITY</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: launch Chrome with web security disabled</td>
+<td><code>False</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_IMPERSONATE</code></td>
+<td>Browser profile to impersonate</td>
+<td><code>chrome</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_IDLE_TIMEOUT</code></td>
+<td>Seconds to keep the shared browser open with zero tabs (<code>0</code> closes immediately)</td>
+<td><code>60</code></td>
+<td><code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_LIGHTPANDA_PATH</code></td>
+<td>Path to a Lightpanda binary</td>
+<td><code>&lt;config dir&gt;/browser/lightpanda</code>, else <code>lightpanda</code> on <code>PATH</code></td>
+<td><code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LOGIN_URL</code></td>
+<td>Login URL handed to the client in <code>RequestLogin</code> chunks instead of the provider's own</td>
+<td><code>&quot;&quot;</code> (provider default)</td>
+<td>several providers, e.g. <code>g4f/Provider/free/CopilotLeagcy.py</code>, <code>g4f/Provider/needs_auth/Gemini.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LOGIN_TIMEOUT</code></td>
+<td>Seconds to wait for a browser login (OpenAI account)</td>
+<td><code>300</code></td>
+<td><code>g4f/Provider/needs_auth/OpenaiChat.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_GEMINI_LOGIN</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: ask for a Google login even on a first Gemini turn</td>
+<td>off</td>
+<td><code>g4f/Provider/needs_auth/Gemini.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_GEMINI_CDP_LOGIN</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: force "a visible CDP browser is available for Gemini login"</td>
+<td>auto-detected</td>
+<td><code>g4f/Provider/needs_auth/Gemini.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CONTAINER</code></td>
+<td><code>1</code>: running inside the Android app's container (set by the app)</td>
+<td>—</td>
+<td><code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_WEBVIEW_DEVTOOLS_SOCKET</code></td>
+<td>Android WebView DevTools socket name handed over by the app (set by the app)</td>
+<td>auto-detected</td>
+<td><code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_WEBVIEW_PID</code></td>
+<td>Android app pid, used to derive the WebView socket name (older launchers)</td>
+<td>own pid</td>
+<td><code>g4f/requests/cdp.py</code></td>
+</tr>
+<tr>
+<td><code>DBUS_SESSION_BUS_ADDRESS</code></td>
+<td>Presence check only: <code>/dev/null</code> (or unset) disables the Linux password-manager cookie backend</td>
+<td><code>/dev/null</code></td>
+<td><code>g4f/cookies.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Agent / MCP / harness</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_DIR</code></td>
+<td>Workspace directory of the MCP tools and the PA provider loader</td>
+<td><code>~/.g4f/workspace</code></td>
+<td><code>g4f/mcp/pa_provider.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX</code></td>
+<td><code>1</code>/<code>0</code> (also <code>true</code>/<code>yes</code>/<code>on</code>, <code>false</code>/<code>no</code>/<code>off</code>): force the sandbox/container detection result</td>
+<td>auto-detected</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MCP_SAFE_MODE</code></td>
+<td>Force MCP safe mode on/off with the same boolean values</td>
+<td>auto (off in a sandbox, on on a host)</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MCP_SHELL</code></td>
+<td>Force the MCP <code>shell_execute</code> tool on/off</td>
+<td>auto (on in a sandbox)</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MCP_BROWSER_IDLE_TIMEOUT</code></td>
+<td>Seconds the MCP browser tools keep their shared CDP tab open (<code>0</code> disables auto-close)</td>
+<td><code>300</code></td>
+<td><code>g4f/mcp/tools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MOBILE_MCP</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>/<code>on</code>: bridge the Android app's native MobileActions MCP server (set by the app)</td>
+<td>off</td>
+<td><code>g4f/mcp/mobile.py</code>, <code>g4f/gui/server/mobile_bootstrap.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MOBILE_MCP_URL</code></td>
+<td>Endpoint of that native MCP server</td>
+<td><code>http://127.0.0.1:1338/mcp</code></td>
+<td><code>g4f/mcp/mobile.py</code>, <code>g4f/gui/server/mobile_bootstrap.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DISABLE_PA_AUTO_DOWNLOAD</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: don't auto-download PA providers at startup</td>
+<td>download on</td>
+<td><code>g4f/mcp/pa_downloader.py</code></td>
+</tr>
+<tr>
+<td><code>HTTPS_PROXY</code>, <code>HTTP_PROXY</code></td>
+<td>Proxy fallback for the PA downloader when <code>G4F_PROXY</code> is unset (<code>HTTP_PROXY</code> is only set, via <code>setdefault</code>, for its urllib calls)</td>
+<td>—</td>
+<td><code>g4f/mcp/pa_downloader.py</code></td>
+</tr>
+<tr>
+<td><code>GITHUB_TOKEN</code></td>
+<td>Token for the MCP server's GitHub tools and for browsing-API GitHub requests</td>
+<td>—</td>
+<td><code>g4f/mcp/server.py</code>, <code>g4f/api/__init__.py</code>, <code>g4f/browsing/browse.py</code>, <code>etc/tool/copilot.py</code>, <code>etc/tool/md2html.py</code></td>
+</tr>
+<tr>
+<td><code>POLLI_BIN</code></td>
+<td>Path to the <code>polli</code> CLI used by the MCP publish tool</td>
+<td><code>polli</code> on <code>PATH</code></td>
+<td><code>g4f/mcp/tools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_MODEL</code></td>
+<td>Inner model of the AgentTools provider</td>
+<td><code>auto</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_API_KEY</code></td>
+<td>API key passed to the AgentTools inner model when the request carries none</td>
+<td>—</td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_TIMEOUT</code></td>
+<td>Time budget of one agent request, seconds (read at import)</td>
+<td><code>30</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_MAX_STEPS</code></td>
+<td>Max model↔tool round trips per agent request</td>
+<td><code>8</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_BACKGROUND</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> stops the agent at the time budget instead of continuing in the background</td>
+<td>on</td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_BACKGROUND_TIMEOUT</code></td>
+<td>Extra time budget of a background agent run, seconds (<code>0</code>/negative = no limit)</td>
+<td><code>0</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_BACKGROUND_MAX_STEPS</code></td>
+<td>Max model↔tool round trips of a background run</td>
+<td><code>32</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_TOOL_RESULT_CHARS</code></td>
+<td>Max chars of one tool result kept in the agent history</td>
+<td><code>20000</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_CONTEXT_BUDGET</code></td>
+<td>Soft context budget per agent step, chars</td>
+<td><code>600000</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_ACTIVITY_WINDOW</code></td>
+<td>Seconds a background session may stay quiet before consumers stop waiting</td>
+<td><code>300</code></td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_AGENT_ORIGIN</code></td>
+<td>Origin string recorded on background agent sessions</td>
+<td>—</td>
+<td><code>g4f/Provider/free/AgentTools.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SERVER</code></td>
+<td>g4f server URL for <code>g4f harness</code></td>
+<td><code>http://localhost:1337</code></td>
+<td><code>g4f/harness.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HARNESS_TOOLS</code></td>
+<td>Implicit <code>--tools</code> mode for <code>g4f harness</code> (<code>g4f</code>, <code>sandbox</code> or <code>native</code>)</td>
+<td><code>g4f</code></td>
+<td><code>g4f/harness.py</code></td>
+</tr>
+</tbody>
+</table>
+<p>Sandbox detection also treats the <em>presence</em> of <code>container</code>,
+<code>KUBERNETES_SERVICE_HOST</code>, <code>SNAP</code>, <code>SNAP_NAME</code> or <code>FLATPAK_ID</code> as a sandbox
+marker (<code>g4f/mcp/sandbox.py</code>); these are set by the container runtime, not by
+the user.</p>
+<h2>Providers and API keys</h2>
+<h3><code>&lt;PROVIDER&gt;_API_KEY</code> (dynamic)</h3>
+<p><code>AuthManager.load_api_key</code> (<code>g4f/tools/auth.py</code>) reads
+<code>&lt;PARENT&gt;_API_KEY</code> from the environment for every provider that needs auth,
+has auth-gated models, or has a <code>login_url</code>. <code>&lt;PARENT&gt;</code> is the provider's
+<code>parent</code> attribute (or class name) upper-cased, so e.g. <code>GROQ_API_KEY</code>,
+<code>OPENROUTER_API_KEY</code>, <code>NVIDIA_API_KEY</code>, <code>HUGGINGFACE_API_KEY</code>,
+<code>POLLINATIONS_API_KEY</code>, <code>DEEPINFRA_API_KEY</code>, <code>TOGETHER_API_KEY</code>,
+<code>CHEAPERINFERENCE_API_KEY</code>, <code>APIROUTE_API_KEY</code>, <code>ORCAROUTER_API_KEY</code>,
+<code>OLLAMA_API_KEY</code> și <code>OPENROUTERFREE_API_KEY</code> all work without being named
+in code. Two aliases are special-cased: <code>GeminiPro</code> falls back to
+<code>GEMINI_API_KEY</code>, and <code>OpenaiAPI</code> falls back to <code>OPENAI_API_KEY</code>. A key
+passed in the request wins over the environment; a stored key (provider
+login) is used when neither is present. <code>example.env</code> lists the common ones.</p>
+<h3>Provider-specific variables</h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AZURE_API_KEYS</code></td>
+<td>JSON object of Azure API keys</td>
+<td>—</td>
+<td><code>g4f/Provider/needs_auth/Azure.py</code></td>
+</tr>
+<tr>
+<td><code>AZURE_ROUTES</code></td>
+<td>JSON object mapping Azure model names to endpoints</td>
+<td>—</td>
+<td><code>g4f/Provider/needs_auth/Azure.py</code></td>
+</tr>
+<tr>
+<td><code>AZURE_API_ENDPOINT</code></td>
+<td>Azure endpoint when no route matches</td>
+<td>—</td>
+<td><code>g4f/Provider/needs_auth/Azure.py</code></td>
+</tr>
+<tr>
+<td><code>AZURE_DEFAULT_MODEL</code></td>
+<td>Azure model when the request names none</td>
+<td>provider default</td>
+<td><code>g4f/Provider/needs_auth/Azure.py</code></td>
+</tr>
+<tr>
+<td><code>CLAUDE_COOKIE</code></td>
+<td>Claude session cookie (used as the API key)</td>
+<td>cookie files</td>
+<td><code>g4f/Provider/needs_auth/Claude.py</code></td>
+</tr>
+<tr>
+<td><code>CLAUDE_ORGANIZATION_ID</code></td>
+<td>Claude organization id</td>
+<td><code>lastActiveOrg</code> cookie</td>
+<td><code>g4f/Provider/needs_auth/Claude.py</code></td>
+</tr>
+<tr>
+<td><code>CLAUDE_CLI_PATH</code></td>
+<td>Path to the <code>claude</code> CLI (ClaudePlan provider)</td>
+<td><code>claude</code> on <code>PATH</code></td>
+<td><code>g4f/Provider/needs_auth/ClaudePlan.py</code></td>
+</tr>
+<tr>
+<td><code>POLLINATIONS_ENV</code></td>
+<td><code>staging</code> reads the Pollinations CLI key from <code>~/.pollinations/credentials.staging.json</code> instead of <code>credentials.json</code></td>
+<td>production file</td>
+<td><code>g4f/Provider/free/Pollinations.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_SERVICE_ACCOUNT</code></td>
+<td>Antigravity credentials as JSON (object, list, or <code>{&quot;accounts&quot;: [...]}</code>)</td>
+<td>credential files</td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_ACCOUNTS_DIR</code></td>
+<td>Directory of per-account Antigravity credential JSON files</td>
+<td>platform default</td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_CLIENT_ID</code>, <code>ANTIGRAVITY_CLIENT_SECRET</code></td>
+<td>OAuth client credentials overriding the built-in ones</td>
+<td>built-in</td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_PROJECT_ID</code></td>
+<td>Google Cloud project id, skipping discovery/onboarding project selection</td>
+<td>discovered</td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_TIER_ID</code></td>
+<td>Onboarding tier id</td>
+<td><code>free-tier</code></td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_ONBOARD_ATTEMPTS</code></td>
+<td>Project-onboarding attempts</td>
+<td><code>10</code></td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_ONBOARD_DELAY_S</code></td>
+<td>Delay between onboarding attempts, seconds</td>
+<td><code>5</code></td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>ANTIGRAVITY_QUOTA_COOLDOWN</code></td>
+<td>Seconds an account is skipped after a quota error</td>
+<td><code>3600</code></td>
+<td><code>g4f/Provider/needs_auth/Antigravity.py</code></td>
+</tr>
+<tr>
+<td><code>GCP_SERVICE_ACCOUNT</code></td>
+<td>GeminiCLI OAuth credentials as JSON (<code>access_token</code>, <code>expiry_date</code>, <code>refresh_token</code>)</td>
+<td>credential files</td>
+<td><code>g4f/Provider/needs_auth/GeminiCLI.py</code></td>
+</tr>
+<tr>
+<td><code>GEMINICLI_CLIENT_ID</code>, <code>GEMINICLI_CLIENT_SECRET</code></td>
+<td>GeminiCLI OAuth client credentials; fall back to <code>GOOGLE_CLIENT_ID</code> / <code>GOOGLE_CLIENT_SECRET</code></td>
+<td><code>&quot;&quot;</code></td>
+<td><code>g4f/Provider/needs_auth/GeminiCLI.py</code></td>
+</tr>
+<tr>
+<td><code>GOOGLE_CLIENT_ID</code>, <code>GOOGLE_CLIENT_SECRET</code></td>
+<td>Fallback OAuth client credentials for GeminiCLI</td>
+<td><code>&quot;&quot;</code></td>
+<td><code>g4f/Provider/needs_auth/GeminiCLI.py</code></td>
+</tr>
+<tr>
+<td><code>GEMINI_PROJECT_ID</code></td>
+<td>Google Cloud project id for GeminiCLI, skipping discovery</td>
+<td>discovered</td>
+<td><code>g4f/Provider/needs_auth/GeminiCLI.py</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Browsing / search APIs</h3>
+<p>Keys for the web-search/browse APIs (<code>g4f/browsing/</code>). A keyed API is only
+offered when its variable is set; keyless APIs need nothing.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_SEARCH_APIS</code></td>
+<td>Comma-separated search API ids to prefer, e.g. <code>exa,wikipedia</code></td>
+<td>built-in preference order</td>
+<td><code>g4f/browsing/catalog.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SEARXNG_URL</code></td>
+<td>Base URL of a SearXNG instance for browsing search</td>
+<td>— (API unavailable)</td>
+<td><code>g4f/browsing/browse.py</code>, <code>g4f/browsing/catalog.py</code></td>
+</tr>
+<tr>
+<td><code>SEARXNG_URL</code></td>
+<td>Base URL of the SearXNG search provider</td>
+<td><code>http://searxng:8080</code></td>
+<td><code>g4f/Provider/search/SearXNG.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSING_USER_AGENT</code></td>
+<td>User-Agent for browsing/feed requests</td>
+<td><code>g4f-browsing/1.0 (+https://g4f.dev)</code></td>
+<td><code>g4f/browsing/browse.py</code>, <code>g4f/browsing/feeds.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSING_ALLOW_LOCAL</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: allow feed URLs on local addresses</td>
+<td>off</td>
+<td><code>g4f/browsing/feeds.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSING_STORE</code></td>
+<td>Path of the browsing-triggers store file</td>
+<td><code>&lt;cache&gt;/browsing/triggers.json</code></td>
+<td><code>g4f/browsing/triggers.py</code></td>
+</tr>
+<tr>
+<td><code>BRAVE_API_KEY</code></td>
+<td>Brave Search API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>TAVILY_API_KEY</code></td>
+<td>Tavily API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>EXA_API_KEY</code></td>
+<td>Exa API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>SERPER_API_KEY</code></td>
+<td>Serper API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>PARALLEL_API_KEY</code></td>
+<td>Parallel API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>FIRECRAWL_API_KEY</code></td>
+<td>Firecrawl API key (search and fetch)</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>TINYFISH_API_KEY</code></td>
+<td>TinyFish API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>KEENABLE_API_KEY</code></td>
+<td>Keenable API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>SPECSTREAM_API_KEY</code></td>
+<td>SpecStream API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>JINA_API_KEY</code></td>
+<td>Jina API key (availability check in the catalog)</td>
+<td>—</td>
+<td><code>g4f/browsing/catalog.py</code></td>
+</tr>
+<tr>
+<td><code>NEWSAPI_KEY</code></td>
+<td>NewsAPI key; <code>NEWS_API_KEY</code> is accepted as an alias</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
+<td><code>NEWS_API_KEY</code></td>
+<td>Alias of <code>NEWSAPI_KEY</code></td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Local models and gateways</h2>
+<p>Each local gateway takes a full base URL, or host+port; the base URL wins.
+These are read at import time by the provider classes, and again at call
+time by the domain router (see sandbox section).</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OLLAMA_BASE_URL</code></td>
+<td>Ollama base URL (domain-router target)</td>
+<td><code>http://localhost:11434</code></td>
+<td><code>g4f/api/domain_router.py</code></td>
+</tr>
+<tr>
+<td><code>OLLAMA_HOST</code></td>
+<td>Ollama host; may be a bare host or a full URL (Ollama convention)</td>
+<td><code>localhost</code></td>
+<td><code>g4f/Provider/local/Ollama.py</code>, <code>g4f/api/domain_router.py</code></td>
+</tr>
+<tr>
+<td><code>OLLAMA_PORT</code></td>
+<td>Ollama port</td>
+<td><code>11434</code></td>
+<td><code>g4f/Provider/local/Ollama.py</code>, <code>g4f/api/domain_router.py</code></td>
+</tr>
+<tr>
+<td><code>OMNIROUTE_BASE_URL</code></td>
+<td>OmniRoute gateway base URL</td>
+<td><code>http://localhost:20128/v1</code></td>
+<td><code>g4f/Provider/local/OmniRoute.py</code></td>
+</tr>
+<tr>
+<td><code>OMNIROUTE_HOST</code></td>
+<td>OmniRoute host</td>
+<td><code>localhost</code></td>
+<td><code>g4f/Provider/local/OmniRoute.py</code></td>
+</tr>
+<tr>
+<td><code>OMNIROUTE_PORT</code></td>
+<td>OmniRoute port</td>
+<td><code>20128</code></td>
+<td><code>g4f/Provider/local/OmniRoute.py</code></td>
+</tr>
+<tr>
+<td><code>LLAMACPP_BASE_URL</code></td>
+<td>llama.cpp <code>llama-server</code> base URL</td>
+<td><code>http://127.0.0.1:11435/v1</code></td>
+<td><code>g4f/Provider/local/LlamaCpp.py</code></td>
+</tr>
+<tr>
+<td><code>LLAMACPP_HOST</code></td>
+<td>llama.cpp host</td>
+<td><code>127.0.0.1</code></td>
+<td><code>g4f/Provider/local/LlamaCpp.py</code></td>
+</tr>
+<tr>
+<td><code>LLAMACPP_PORT</code></td>
+<td>llama.cpp port</td>
+<td><code>11435</code></td>
+<td><code>g4f/Provider/local/LlamaCpp.py</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_BASE_URL</code></td>
+<td>pi-freeflow proxy base URL; <code>FREEFLOW_BASE_URL</code> is accepted as an alias</td>
+<td><code>http://127.0.0.1:28180/v1</code></td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>FREEFLOW_BASE_URL</code></td>
+<td>Alias of <code>PI_FREEFLOW_BASE_URL</code></td>
+<td>—</td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_HOST</code></td>
+<td>pi-freeflow host</td>
+<td><code>127.0.0.1</code></td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_PORT</code></td>
+<td>pi-freeflow port</td>
+<td><code>28180</code></td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_TOKEN_FILE</code></td>
+<td>File holding the pi-freeflow bearer token</td>
+<td><code>~/.pi/agent/token</code></td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>FREEFLOW_TOKEN</code>, <code>FREEFLOW_API_KEY</code>, <code>G4F_FREEFLOW_TOKEN</code>, <code>PI_FREEFLOW_API_KEY</code></td>
+<td>pi-freeflow bearer token, checked in this order before the token file</td>
+<td>token file</td>
+<td><code>g4f/Provider/local/PiFreeflow.py</code></td>
+</tr>
+<tr>
+<td><code>OPENCODE_CLI_PATH</code></td>
+<td>Path to the <code>opencode</code> CLI (OpenCodeFree provider)</td>
+<td><code>opencode</code> on <code>PATH</code>, else <code>~/.opencode/bin/opencode</code></td>
+<td><code>g4f/Provider/local/OpenCodeFree.py</code></td>
+</tr>
+<tr>
+<td><code>OPENCODE_CONFIG_CONTENT</code></td>
+<td>JSON merged into the opencode CLI config passed to the subprocess</td>
+<td>built-in config</td>
+<td><code>g4f/Provider/local/OpenCodeFree.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LLAMA</code></td>
+<td><code>0</code> skips building llama-server in the Android prepare script</td>
+<td>build</td>
+<td><code>projects/android/prepare_llama.py</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Sandbox / domain routing / desktop</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_DOMAIN_ROUTER</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables <code>&lt;app&gt;.g4f.local</code> host routing</td>
+<td>on</td>
+<td><code>g4f/api/domain_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DOMAIN_SUFFIX</code></td>
+<td>Host-routing suffix</td>
+<td><code>g4f.local</code></td>
+<td><code>g4f/api/domain_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DOMAIN_AUTOSTART</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables installing/starting a routed app on demand via <code>sandbox-cli</code></td>
+<td>on</td>
+<td><code>g4f/api/sandbox_apps.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_VNC_PORT</code></td>
+<td>VNC server TCP port; setting it enables the <code>/desktop</code> noVNC relay</td>
+<td>— (relay off)</td>
+<td><code>g4f/api/vnc_relay.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_VNC_HOST</code></td>
+<td>VNC server host</td>
+<td><code>127.0.0.1</code></td>
+<td><code>g4f/api/vnc_relay.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_NOVNC_DIR</code></td>
+<td>Directory with the noVNC web client</td>
+<td><code>/usr/share/novnc</code></td>
+<td><code>g4f/api/vnc_relay.py</code></td>
+</tr>
+<tr>
+<td><code>DISPLAY</code></td>
+<td>Presence check: auto-started GUI apps open in a desktop terminal only when an X display exists</td>
+<td>—</td>
+<td><code>g4f/api/sandbox_apps.py</code></td>
+</tr>
+<tr>
+<td><code>SANDBOX_BIND_ADDR</code></td>
+<td>Interface the sandbox desktop/API ports are published on</td>
+<td><code>127.0.0.1</code></td>
+<td><code>bin/start-sandbox-desktop.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>SANDBOX_BLOCK_LOCAL_NETWORK</code></td>
+<td><code>0</code> disables the sandbox egress filter for local networks</td>
+<td><code>1</code> (filter on)</td>
+<td><code>bin/sandbox-entrypoint.sh</code>, <code>bin/sandbox-firewall.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>SANDBOX_FIREWALL_STRICT</code></td>
+<td><code>1</code> stops startup when the egress filter cannot be applied</td>
+<td><code>0</code> (warn and continue)</td>
+<td><code>bin/sandbox-entrypoint.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>SANDBOX_NO_FIREWALL</code></td>
+<td>Skip the sandbox firewall entirely</td>
+<td>off</td>
+<td>Rust launcher (<code>rust/crates/g4f-launcher/src/sandbox.rs</code>)</td>
+</tr>
+<tr>
+<td><code>PORT</code>, <code>VNC_PORT</code></td>
+<td>Sandbox API / VNC ports in the Rust launcher</td>
+<td>launcher defaults</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_USER_ID</code></td>
+<td>User id inside the sandbox container</td>
+<td><code>1000</code></td>
+<td><code>bin/start-sandbox-desktop.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_APP_DIR</code></td>
+<td>App directory mounted into the sandbox</td>
+<td>repo root</td>
+<td><code>bin/start-sandbox-desktop.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_INSTALL_LOCAL</code></td>
+<td><code>1</code> installs the local checkout into the sandbox instead of the published build</td>
+<td><code>0</code></td>
+<td><code>bin/start-sandbox-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_APP</code></td>
+<td>App the sandbox entrypoint opens on the desktop at startup</td>
+<td>—</td>
+<td><code>bin/sandbox-entrypoint.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_WALLPAPER</code></td>
+<td><code>0</code> skips setting the desktop wallpaper</td>
+<td><code>1</code></td>
+<td><code>bin/sandbox-entrypoint.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_PACKAGES</code></td>
+<td>Packages <code>bin/install-desktop.sh</code> installs</td>
+<td>built-in list</td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_REPAIR</code></td>
+<td><code>1</code> repairs an existing desktop install</td>
+<td><code>0</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_NOVNC_ASSETS</code></td>
+<td>Directory with noVNC assets for the desktop install</td>
+<td>—</td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_UPDATE_ATTEMPTS</code></td>
+<td>apt update attempts during desktop install</td>
+<td><code>3</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_INSTALL_ATTEMPTS</code></td>
+<td>apt install attempts during desktop install</td>
+<td><code>2</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_LOG_PREFIX</code></td>
+<td>Log line prefix of the desktop installer</td>
+<td><code>[g4f-desktop]</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_DISPLAY</code></td>
+<td>X display of the Polli sandbox bootstrap</td>
+<td><code>:1</code></td>
+<td><code>bin/polli-sandbox-bootstrap.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_VNC_PORT</code></td>
+<td>VNC port of the Polli sandbox bootstrap</td>
+<td><code>5900</code></td>
+<td><code>bin/polli-sandbox-bootstrap.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_API_PORT</code></td>
+<td>API port of the Polli sandbox bootstrap</td>
+<td><code>8080</code></td>
+<td><code>bin/polli-sandbox-bootstrap.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_GEOMETRY</code></td>
+<td>Desktop geometry of the Polli sandbox bootstrap</td>
+<td><code>1280x800</code></td>
+<td><code>bin/polli-sandbox-bootstrap.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_SVG</code></td>
+<td>Path to the g4f SVG logo <code>bin/novnc-brand.sh</code> brands noVNC with (required)</td>
+<td>—</td>
+<td><code>bin/novnc-brand.sh</code></td>
+</tr>
+</tbody>
+</table>
+<p>Routed sandbox apps each take <code>&lt;APP&gt;_BASE_URL</code> / <code>&lt;APP&gt;_HOST</code> /
+<code>&lt;APP&gt;_PORT</code> (base URL wins; host defaults to <code>127.0.0.1</code>), read through
+<code>env_root_url</code> in <code>g4f/api/local_gateway_proxy.py</code> with the registry in
+<code>g4f/api/domain_router.py</code>:</p>
+<table>
+<thead>
+<tr>
+<th>App</th>
+<th>Variables</th>
+<th>Default port</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LiteLLM</td>
+<td><code>LITELLM_BASE_URL</code>, <code>LITELLM_HOST</code>, <code>LITELLM_PORT</code></td>
+<td><code>4000</code></td>
+</tr>
+<tr>
+<td>LibreChat</td>
+<td><code>LIBRECHAT_BASE_URL</code>, <code>LIBRECHAT_HOST</code>, <code>LIBRECHAT_PORT</code></td>
+<td><code>3080</code></td>
+</tr>
+<tr>
+<td>SillyTavern</td>
+<td><code>SILLYTAVERN_BASE_URL</code>, <code>SILLYTAVERN_HOST</code>, <code>SILLYTAVERN_PORT</code></td>
+<td><code>8601</code></td>
+</tr>
+<tr>
+<td>Open WebUI Computer</td>
+<td><code>CPTR_BASE_URL</code>, <code>CPTR_HOST</code>, <code>CPTR_PORT</code></td>
+<td><code>8000</code></td>
+</tr>
+<tr>
+<td>Open WebUI</td>
+<td><code>OPEN_WEBUI_BASE_URL</code>, <code>OPEN_WEBUI_HOST</code>, <code>OPEN_WEBUI_PORT</code></td>
+<td><code>8603</code></td>
+</tr>
+<tr>
+<td>TubeHaus</td>
+<td><code>TUBEHAUS_BASE_URL</code>, <code>TUBEHAUS_HOST</code>, <code>TUBEHAUS_PORT</code></td>
+<td><code>8604</code></td>
+</tr>
+<tr>
+<td>code-server</td>
+<td><code>CODE_SERVER_BASE_URL</code>, <code>CODE_SERVER_HOST</code>, <code>CODE_SERVER_PORT</code></td>
+<td><code>8602</code></td>
+</tr>
+<tr>
+<td>OpenCode server</td>
+<td><code>OPENCODE_BASE_URL</code>, <code>OPENCODE_HOST</code>, <code>OPENCODE_PORT</code></td>
+<td><code>4096</code></td>
+</tr>
+<tr>
+<td>assistant-ui</td>
+<td><code>ASSISTANT_UI_BASE_URL</code>, <code>ASSISTANT_UI_HOST</code>, <code>ASSISTANT_UI_PORT</code></td>
+<td><code>3000</code></td>
+</tr>
+<tr>
+<td>LM Studio</td>
+<td><code>LMSTUDIO_BASE_URL</code>, <code>LMSTUDIO_HOST</code>, <code>LMSTUDIO_PORT</code></td>
+<td><code>1234</code></td>
+</tr>
+<tr>
+<td>Remote desktop</td>
+<td><code>REMOTE_DESKTOP_BASE_URL</code>, <code>REMOTE_DESKTOP_HOST</code>, <code>REMOTE_DESKTOP_PORT</code></td>
+<td><code>8765</code></td>
+</tr>
+</tbody>
+</table>
+<p>(OmniRoute, Ollama, llama.cpp and pi-freeflow use the same pattern; see
+"Local models and gateways".)</p>
+<h2>Discord bot</h2>
+<p>All read once at import in <code>projects/discord-bot/bot.py</code> (its own <code>.env</code> is
+loaded from the working directory). <code>G4F_MODEL</code>, <code>G4F_PROXY</code>, <code>G4F_API_KEY</code>
+și <code>G4F_MEDIA_PROVIDER</code> are documented above.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DISCORD_TOKEN</code></td>
+<td>Bot token (required)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>G4F_IMAGE_MODEL</code></td>
+<td>Image model</td>
+<td><code>flux</code></td>
+</tr>
+<tr>
+<td><code>G4F_SYSTEM_PROMPT</code></td>
+<td>Prompt de sistem</td>
+<td>built-in Discord-assistant prompt</td>
+</tr>
+<tr>
+<td><code>G4F_MAX_HISTORY</code></td>
+<td>Messages of per-user history kept</td>
+<td><code>12</code></td>
+</tr>
+<tr>
+<td><code>G4F_MAX_TOOL_LOOPS</code></td>
+<td>Safety cap on tool loops per reply</td>
+<td><code>4</code></td>
+</tr>
+<tr>
+<td><code>G4F_ENABLED_TOOLS</code></td>
+<td>Comma-separated MCP tools to enable</td>
+<td>safe default set</td>
+</tr>
+<tr>
+<td><code>G4F_IMAGE_CHANNELS</code></td>
+<td>Comma-separated channel ids with auto image generation</td>
+<td>— (off)</td>
+</tr>
+<tr>
+<td><code>G4F_TRANSLATE_CHANNELS</code></td>
+<td>Comma-separated channel ids auto-translated to English</td>
+<td>— (off)</td>
+</tr>
+<tr>
+<td><code>G4F_HONEYPOT_CHANNELS</code></td>
+<td>Comma-separated honeypot channel ids (posters are ignored)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>G4F_ANNOUNCEMENTS_CHANNEL</code></td>
+<td>Announcements channel id(s) synced to Buffer; <code>G4F_ANNOUNCEMENTS_CHANNELS</code> is the fallback name</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>G4F_ANNOUNCEMENTS_CHANNELS</code></td>
+<td>Fallback for <code>G4F_ANNOUNCEMENTS_CHANNEL</code></td>
+<td><code>&quot;&quot;</code></td>
+</tr>
+<tr>
+<td><code>BUFFER_API_KEY</code></td>
+<td>Buffer.com API key; <code>BUFFER_ACCESS_TOKEN</code> is accepted as an alias</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>BUFFER_ACCESS_TOKEN</code></td>
+<td>Alias of <code>BUFFER_API_KEY</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>BUFFER_CHANNEL_IDS</code></td>
+<td>Comma-separated Buffer channel ids</td>
+<td>auto-discovered</td>
+</tr>
+<tr>
+<td><code>BUFFER_MODE</code></td>
+<td>Buffer queue mode (<code>addToQueue</code>, <code>shareNow</code>, <code>shareNext</code>)</td>
+<td><code>addToQueue</code></td>
+</tr>
+<tr>
+<td><code>G4F_LIVE_FEED_CHANNEL</code></td>
+<td>Channel id for the live activity feed (<code>0</code> = off)</td>
+<td><code>0</code></td>
+</tr>
+<tr>
+<td><code>G4F_API_BASE</code></td>
+<td>g4f API base URL for the feed</td>
+<td><code>http://localhost:8080</code></td>
+</tr>
+<tr>
+<td><code>G4F_PUBLIC_BASE</code></td>
+<td>Public base URL used in feed links</td>
+<td><code>G4F_API_BASE</code></td>
+</tr>
+<tr>
+<td><code>G4F_PUBLIC_API_KEY</code></td>
+<td>Backwards-compatible alias key for reading <code>/api/logs</code> (<code>G4F_API_KEY</code> preferred)</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>G4F_MEMBERS_BASE</code></td>
+<td>Members/auth service base URL for tier-upgrade feed events</td>
+<td><code>https://auth.g4f.space</code></td>
+</tr>
+<tr>
+<td><code>G4F_ERRORS_URL</code></td>
+<td>URL server errors are read from for the feed</td>
+<td><code>&quot;&quot;</code></td>
+</tr>
+<tr>
+<td><code>G4F_MODELS_URL</code></td>
+<td>Models endpoint polled for new-model feed events</td>
+<td><code>https://g4f.space/v1/models</code></td>
+</tr>
+<tr>
+<td><code>G4F_FEED_POLL_INTERVAL</code></td>
+<td>Feed poll interval, seconds</td>
+<td><code>30</code></td>
+</tr>
+<tr>
+<td><code>G4F_FEED_SUMMARY_INTERVAL</code></td>
+<td>Feed summary interval, seconds</td>
+<td><code>3600</code></td>
+</tr>
+<tr>
+<td><code>G4F_FEED_MAX_POSTS_PER_CYCLE</code></td>
+<td>Max feed posts per poll cycle</td>
+<td><code>2</code></td>
+</tr>
+<tr>
+<td><code>G4F_HEAVY_TOKEN_THRESHOLD</code></td>
+<td>Token count that counts as "heavy usage" in the feed</td>
+<td><code>10000</code></td>
+</tr>
+<tr>
+<td><code>G4F_POST_SERVER_ERRORS</code></td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: post server errors to the feed</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>G4F_MIN_MODEL_REQUESTS</code></td>
+<td>Minimum requests before a model appears in summaries</td>
+<td><code>5</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Tools, tests and misc</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ANONDROP_URL</code></td>
+<td>AnonDrop base URL</td>
+<td><code>https://anondrop.io</code></td>
+<td><code>tools/anondrop.py</code></td>
+</tr>
+<tr>
+<td><code>ANONDROP_KEY</code></td>
+<td>AnonDrop account key (explicit argument wins, then this, then the key file)</td>
+<td>key file</td>
+<td><code>tools/anondrop.py</code></td>
+</tr>
+<tr>
+<td><code>ANONDROP_KEY_FILE</code></td>
+<td>Path of the stored AnonDrop account key</td>
+<td><code>$XDG_CONFIG_HOME/anondrop/key</code> or <code>~/.config/anondrop/key</code></td>
+<td><code>tools/anondrop.py</code></td>
+</tr>
+<tr>
+<td><code>XDG_CONFIG_HOME</code></td>
+<td>Config home for the AnonDrop key file</td>
+<td><code>~/.config</code></td>
+<td><code>tools/anondrop.py</code></td>
+</tr>
+<tr>
+<td><code>APPDATA</code></td>
+<td>Windows config-dir base when <code>~/.g4f</code> does not exist</td>
+<td><code>~/AppData/Roaming</code></td>
+<td><code>g4f/config.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DEBUG</code></td>
+<td>Any value: debug output in the Rust bridge's Python worker</td>
+<td>off</td>
+<td><code>rust/crates/g4f-bridge/python/g4f_bridge_worker.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BRIDGE_BENCH</code></td>
+<td>Any value: enables the bridge worker's <code>bench_stream</code> op</td>
+<td>off</td>
+<td><code>rust/crates/g4f-bridge/python/g4f_bridge_worker.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_TEST_WORKERS</code></td>
+<td>pytest-xdist worker count for the unit-test runner</td>
+<td><code>auto</code></td>
+<td><code>etc/unittest/run.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LIVE</code></td>
+<td>Any value: enables the live update script (git fetch/reset/pull)</td>
+<td>off (exits)</td>
+<td><code>etc/tool/update.py</code></td>
+</tr>
+<tr>
+<td><code>EDITOR</code></td>
+<td>Editor for the commit helper</td>
+<td><code>vim</code></td>
+<td><code>etc/tool/commit.py</code></td>
+</tr>
+<tr>
+<td><code>GITHUB_REPOSITORY</code></td>
+<td>Repository for the copilot helper</td>
+<td>—</td>
+<td><code>etc/tool/copilot.py</code></td>
+</tr>
+<tr>
+<td><code>FOFA_TOKEN</code></td>
+<td>FOFA API token for the Ollama-parser tool</td>
+<td>—</td>
+<td><code>etc/tool/fofa_ollama_parser.py</code></td>
+</tr>
+<tr>
+<td><code>DEEPSEEK_API_KEY</code></td>
+<td>Key for the manual DeepSeek tools test script (also matches the dynamic <code>&lt;PROVIDER&gt;_API_KEY</code> pattern)</td>
+<td>—</td>
+<td><code>etc/testing/test_deepseek_tools_simple.py</code></td>
+</tr>
+<tr>
+<td><code>GOOGLE_API_KEYS</code></td>
+<td>Comma-separated Google keys for the manual key test script</td>
+<td>—</td>
+<td><code>etc/testing/test_google_keys.py</code></td>
+</tr>
+<tr>
+<td><code>PYAOT_DIR</code></td>
+<td>Path of the pyaot checkout for the native build</td>
+<td><code>../pyaot</code></td>
+<td><code>etc/native/build.py</code></td>
+</tr>
+<tr>
+<td><code>PYAOT_EXTRA_LDFLAGS</code></td>
+<td>Extra linker flags appended by the native build</td>
+<td><code>&quot;&quot;</code></td>
+<td><code>etc/native/build.py</code></td>
+</tr>
+<tr>
+<td><code>PYAOT_BUNDLE_CACHE</code></td>
+<td>Bundle cache directory for the native build (only defaulted, via <code>setdefault</code>, when unset)</td>
+<td><code>&lt;exe dir&gt;/.bundle-cache</code></td>
+<td><code>etc/native/build.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_KEYSTORE</code>, <code>G4F_KEYSTORE_PASSWORD</code>, <code>G4F_KEY_ALIAS</code>, <code>G4F_KEY_PASSWORD</code></td>
+<td>Android release signing keystore, its password, key alias and key password</td>
+<td>alias <code>g4f</code>, rest —</td>
+<td><code>bin/build-android.sh</code>, <code>projects/android/create-keystore.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_GO_VERSION</code></td>
+<td>Version <code>bin/install.sh</code> installs</td>
+<td>latest</td>
+<td><code>bin/install.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_WEB_DIR</code></td>
+<td>g4f.dev checkout used as web source by the Pake build</td>
+<td>auto-detected</td>
+<td><code>g4f-go/pake.sh</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Rust launcher / CLI (<code>g4f-go</code>)</h2>
+<p>Variables only the Rust binaries read (shared ones like <code>G4F_API_KEY</code>,
+<code>G4F_MODEL</code>, <code>G4F_PROVIDER</code>, <code>G4F_PROXY</code>, <code>G4F_MEDIA_PROVIDER</code>,
+<code>G4F_CONFIG_DIR</code>, <code>G4F_CACHE_DIR</code>, <code>G4F_BROWSER_*</code>, <code>G4F_DOMAIN_*</code> și
+<code>G4F_PROXY_ALLOWED_HOSTS</code> behave as documented above; CLI flags win over
+the environment).</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>Implicit</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_BIND</code></td>
+<td>API bind address (<code>host:port</code>)</td>
+<td><code>0.0.0.0:1337</code></td>
+<td><code>rust/crates/g4f-cli/src/main.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_BASE_URL</code></td>
+<td>Running server the Rust <code>chat</code> command talks to</td>
+<td>in-process server</td>
+<td><code>rust/crates/g4f-cli/src/main.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_LEGACY_UPSTREAM</code></td>
+<td>Python g4f API that not-yet-ported routes are forwarded to</td>
+<td>—</td>
+<td><code>rust/crates/g4f-cli/src/main.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_PYTHON</code></td>
+<td>Python interpreter for the bridge/launcher</td>
+<td>auto-detected</td>
+<td><code>rust/crates/g4f-bridge/src/lib.rs</code>, <code>rust/crates/g4f-launcher/src/python.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_PATH</code></td>
+<td>Path of the g4f Python package for the bridge</td>
+<td>auto-detected</td>
+<td><code>rust/crates/g4f-bridge/src/lib.rs</code>, <code>rust/crates/g4f-launcher/src/python.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_PYTHON_ONLY</code></td>
+<td><code>1</code>: dispatch straight to Python, skipping the Rust implementation</td>
+<td>off</td>
+<td><code>rust/crates/g4f-launcher/src/dispatch.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_PORTABLE</code>, <code>G4F_GO_PORTABLE</code></td>
+<td>Truthy (<code>1</code>/<code>true</code>/<code>yes</code>/<code>on</code>): portable mode, launcher data next to the executable (<code>G4FGO_PORTABLE</code> și <code>PORTABLE</code> are also accepted)</td>
+<td>off (or marker file)</td>
+<td><code>rust/crates/g4f-launcher/src/paths.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_GO_PREFIX</code></td>
+<td>Install prefix for <code>g4f-go</code></td>
+<td>platform default</td>
+<td><code>rust/crates/g4f-launcher/src/install.rs</code>, <code>bin/install.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_COLOR</code></td>
+<td>Non-empty and not <code>0</code>: force coloured logo output (<code>FORCE_COLOR</code> works too; <code>NO_COLOR</code> disables)</td>
+<td>TTY detection</td>
+<td><code>rust/crates/g4f-launcher/src/logo.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_FREEFLOW_HOME</code></td>
+<td>Where g4f keeps the standalone pi-freeflow npm install</td>
+<td>launcher data dir</td>
+<td><code>rust/crates/g4f-launcher/src/freeflow.rs</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_DATA_DIR</code>, <code>PI_CODING_AGENT_DIR</code></td>
+<td>pi-freeflow/Pi agent data directory (token and log), checked in this order</td>
+<td><code>~/.pi/agent</code></td>
+<td><code>rust/crates/g4f-launcher/src/freeflow.rs</code></td>
+</tr>
+<tr>
+<td><code>PI_FREEFLOW_DAEMON_GRACE_MS</code></td>
+<td>Grace period passed to the pi-freeflow daemon when not already set</td>
+<td>built-in</td>
+<td><code>rust/crates/g4f-launcher/src/freeflow.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_POLLI_ASSETS</code></td>
+<td>Directory with the Polli sandbox assets; must exist when set</td>
+<td>auto-detected</td>
+<td><code>rust/crates/g4f-launcher/src/polli.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_MODE</code></td>
+<td><code>desktop</code>/<code>gui</code> for the desktop sandbox, anything else is API mode</td>
+<td>API mode</td>
+<td><code>rust/crates/g4f-launcher/src/sandbox.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_ENGINE</code>, <code>G4F_SANDBOX_BACKEND</code></td>
+<td>Container engine/backend for the sandbox</td>
+<td>auto-detected</td>
+<td><code>rust/crates/g4f-launcher/src/sandbox.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_DATA_DIR</code></td>
+<td>Sandbox data directory</td>
+<td><code>~/.g4f-sandbox</code></td>
+<td><code>rust/crates/g4f-launcher/src/sandbox.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_IMAGE</code></td>
+<td>Sandbox container image</td>
+<td>built-in API/desktop image</td>
+<td><code>bin/start-sandbox-desktop.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_NAME</code></td>
+<td>Sandbox container name</td>
+<td>built-in name</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_NO_OPEN</code></td>
+<td>Truthy: don't open the browser after sandbox start</td>
+<td>open</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_TERMUX</code></td>
+<td><code>1</code>: force the Termux/udocker sandbox path</td>
+<td>auto-detected</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_INSTALL_PODMAN</code>, <code>G4F_SANDBOX_INSTALL_UDOCKER</code>, <code>G4F_SANDBOX_INSTALL_KIRI</code></td>
+<td>Opt-in switches for installing the respective sandbox runtime</td>
+<td>—</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_UDOCKER_DIR</code></td>
+<td>udocker directory for the sandbox</td>
+<td>implicit</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_UDOCKER_EXECMODE</code></td>
+<td>udocker execution mode</td>
+<td>implicit</td>
+<td>Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_TURN_PUBLIC_IP</code></td>
+<td>Public IP the embedded TURN server advertises</td>
+<td>auto-detected</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_BIND</code></td>
+<td>TURN bind IP</td>
+<td>all interfaces</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_PORT</code></td>
+<td>TURN/STUN port</td>
+<td><code>3478</code></td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_TLS_PORT</code></td>
+<td>TURN TLS port</td>
+<td><code>5349</code></td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_REALM</code></td>
+<td>TURN realm</td>
+<td>public IP</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_SECRET</code></td>
+<td>TURN shared secret</td>
+<td>persisted secret</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_MIN_PORT</code>, <code>G4F_TURN_MAX_PORT</code></td>
+<td>TURN relay port range</td>
+<td><code>49160</code>–<code>49200</code></td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_CERT</code>, <code>G4F_TURN_KEY</code></td>
+<td>TURN TLS certificate / private-key files</td>
+<td>—</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_TTL</code></td>
+<td>TURN credential lifetime (<code>1h</code>, <code>600s</code>, <code>600</code>)</td>
+<td><code>1h</code></td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TURN_AUTOSTART</code></td>
+<td><code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> disables auto-starting the embedded TURN server for remote desktop</td>
+<td>on</td>
+<td><code>rust/crates/g4f-launcher/src/turn.rs</code></td>
+</tr>
+</tbody>
+</table>
+<h2>ws-bridge (WhatsApp)</h2>
+<p><code>projects/ws-bridge/</code> is configured entirely through <code>WS_BRIDGE_*</code>
+variables (128 of them), read in <code>projects/ws-bridge/src/config.js</code>, which
+is the authoritative list with defaults and validation ranges; a <code>.env</code>
+next to <code>package.json</code> and/or in the working directory is loaded first and
+real environment variables win (<code>WS_BRIDGE_ENV_FILE</code> adds another file).
+A few fall back to the shared names: <code>WS_BRIDGE_G4F_BASE_URL</code> →
+<code>G4F_API_BASE</code>, <code>WS_BRIDGE_G4F_MODEL</code> → <code>G4F_MODEL</code>,
+<code>WS_BRIDGE_G4F_SYSTEM_PROMPT</code> → <code>G4F_SYSTEM_PROMPT</code>,
+<code>WS_BRIDGE_G4F_API_KEY</code> → <code>G4F_API_KEY</code>. The Android app itself reads no
+environment variables; it <em>sets</em> <code>G4F_CONTAINER</code>, <code>G4F_WEBVIEW_*</code>,
+<code>G4F_VERSION</code>, <code>G4F_NO_VERSION_CHECK</code>, <code>G4F_MOBILE_MCP(_URL)</code>,
+<code>G4F_VNC_PORT</code> și <code>G4F_NOVNC_DIR</code> for the Python process it hosts
+(<code>projects/android/.../ContainerManager.java</code>,
+<code>projects/android/app/src/main/python/bootstrap.py</code>).</p>
+<h2>Not user configuration</h2>
+<ul><li><p>Written by g4f itself: <code>G4F_API_HOST</code>, <code>G4F_API_PORT</code>, <code>G4F_API_SSL</code>
+(above), plus the variables the harness exports to the coding-agent
+processes it launches (<code>ANTHROPIC_BASE_URL</code>, <code>ANTHROPIC_MODEL</code>,
+<code>ANTHROPIC_DEFAULT_&lt;TIER&gt;_MODEL</code>, <code>ANTHROPIC_SMALL_FAST_MODEL</code>,
+<code>DEEPSEEK_MODEL</code>, <code>GROK_MODEL</code>, <code>MUSE_MODEL</code>, <code>GEMINI_MODEL</code>,
+<code>GEMINI_API_KEY</code>, <code>&lt;PREFIX&gt;_BASE_URL</code> / <code>&lt;PREFIX&gt;_API_KEY</code> in
+<code>g4f/harness.py</code>) — setting them in g4f's own environment has no effect.</p></li><li><p>Standard variables read as-is: <code>HOME</code>, <code>PATH</code>, <code>PYTHONPATH</code>, <code>DISPLAY</code>,
+<code>APPDATA</code>, <code>XDG_CONFIG_HOME</code>, <code>EDITOR</code>, <code>HTTP_PROXY</code>/<code>HTTPS_PROXY</code>.</p></li><li><p>Known dead ends: <code>G4F_TURN_QUOTA</code> is mentioned in the TURN server's
+<code>--help</code> text but never read (only the <code>--max-allocations</code> flag works).
+Every variable in <code>example.env</code> is live: the provider keys resolve
+through the dynamic <code>&lt;PROVIDER&gt;_API_KEY</code> lookup described above.</p></li></ul>
+    </article>
+    <footer class="docs-foot">
+      <a class="arrow-link" href="https://github.com/xtekky/gpt4free/tree/main/docs" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg> Edit on GitHub</a>
+      <a class="arrow-link" href="https://github.com/xtekky/gpt4free/issues/new" target="_blank" rel="noopener">Report a problem <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </footer>
+  </main>
+  <aside class="docs-toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ol id="docs-toc-list"></ol>
+  </aside>
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><img src="/dist/img/g4f.svg" alt="" width="24" height="24" loading="lazy"><span>GPT4Free</span></a>
+        <p class="footer-note">An open-source project that makes AI models reachable through one free, OpenAI-compatible interface. Not affiliated with OpenAI.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/chat/">Chat</a></li>
+          <li><a href="/playground/">Zonă de testare</a></li>
+          <li><a href="/search.html">Search</a></li>
+          <li><a href="/home.html">Tools</a></li>
+          <li><a href="/apps/">Aplicații</a></li>
+          <li><a href="/#download">Descărcări</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developers</h2>
+        <ul>
+          <li><a href="/docs/">Documentație</a></li>
+          <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
+          <li><a href="/api-docs.html">API reference</a></li>
+          <li><a href="/docs/providers/">Furnizori</a></li>
+          <li><a href="/status.html">Status</a></li>
+          <li><a href="/stats.html">Usage stats</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/manifesto.html">Manifest</a></li>
+          <li><a href="/community.html">Comunitate</a></li>
+          <li><a href="/members.html">Membri</a></li>
+          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidențialitate</a><a href="/terms.html">Termeni</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+    </div>
+  </div>
+</footer>
+
+<script data-g4f-locale-runtime="1">
+(function () {
+    "use strict";
+    const locale = "ro";
+    const supported = ["en","ar","bg","cs","da","de","el","es","et","fa","fi","fr","he","hi","hr","hu","id","it","ja","kk","ko","nb","nl","pl","pt","ro","ru","sk","sl","sq","sr","sv","th","tr","uk","ur","uz","vi","zh"];
+    const match = location.pathname.match(/^\/([a-z]{2})(?:\/|$)/i);
+    const opened = match && supported.includes(match[1].toLowerCase())
+        ? match[1].toLowerCase()
+        : String(document.documentElement.lang || locale || "en")
+            .split(/[-_]/)[0].toLowerCase();
+    const base = supported.includes(opened) ? opened : "en";
+    const apply = () => {
+        if (!window.framework) return false;
+        try {
+            if (framework.setSelectedLanguage) framework.setSelectedLanguage(base);
+        } catch (e) { /* private mode */ }
+        const cached = framework.globalTranslations && framework.globalTranslations[base];
+        if (cached && cached.translations) {
+            framework.translations = Object.assign({}, framework.translations, cached.translations);
+            if (framework.translateElements) framework.translateElements();
+        }
+        if (base !== "en" && typeof framework.loadGlobalTranslations === "function") {
+            framework.loadGlobalTranslations(base).then((entry) => {
+                if (entry && entry.translations) {
+                    framework.translations = Object.assign(
+                        {}, framework.translations, entry.translations
+                    );
+                }
+                if (framework.translateElements) framework.translateElements();
+                if (typeof framework.translateAll === "function") framework.translateAll();
+            }).catch(() => {});
+        } else if (typeof framework.translateAll === "function") {
+            framework.translateAll();
+        }
+        return true;
+    };
+    if (!apply()) {
+        document.addEventListener("DOMContentLoaded", apply, { once: true });
+        window.addEventListener("load", apply, { once: true });
+    }
+})();
+</script>
+</body>
+</html>

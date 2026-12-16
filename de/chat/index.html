@@ -926,7 +926,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small id="providerHelp" class="sr-only">AI-Anbieter für Gespräche auswählen.</small>
                     </div>
                     <div class="field">
-                        <button id="pin" type="button" aria-label="Pin conversation">
+                        <button id="pin" type="button" aria-label="Konversation anheften">
                             <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -977,9 +977,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         </script>
 
         <!-- Logs -->
-        <section class="log hidden" aria-label="Application logs" tabindex="-1">
+        <section class="log hidden" aria-label="Anwendungsprotokolle" tabindex="-1">
             <header class="log-top-bar">
-                <button class="log-back-button" onclick="window.hideLog();" aria-label="Back to settings">
+                <button class="log-back-button" onclick="window.hideLog();" aria-label="Zurück zu den Einstellungen">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                 </button>
                 <h2>Protokolle</h2>
@@ -998,13 +998,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             <header class="picker-header">
                 <h2 id="picker-title"><i class="fa-solid fa-table-list" aria-hidden="true"></i> Provider &amp; Modell</h2>
                 <div class="picker-header-actions">
-                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="Show hidden and disabled providers" aria-pressed="false" title="Versteckte &amp; deaktivierte Anbieter anzeigen">
+                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="Ausgeblendete und deaktivierte Anbieter anzeigen" aria-pressed="false" title="Versteckte &amp; deaktivierte Anbieter anzeigen">
                         <i class="fa-solid fa-eye" aria-hidden="true"></i> Versteckte anzeigen
                     </button>
                     <button id="picker_refresh" type="button" class="picker-icon-btn" aria-label="Modelle aktualisieren" title="Modelle aktualisieren">
                         <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                     </button>
-                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="Close panel" title="Schließen">
+                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="Panel schließen" title="Schließen">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
@@ -1016,14 +1016,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <input
                       type="text"
                       id="picker_search"
-                      placeholder="Search by model name (e.g. gpt-4, claude, gemini)..."
+                      placeholder="Nach Modellnamen suchen (z. B. gpt-4, claude, gemini)..."
                       autocomplete="off"
                       autocapitalize="off"
                       autocorrect="off"
                       spellcheck="false"
-                      aria-label="Search models"
+                      aria-label="Modelle suchen"
                     />
-                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="Clear search">
+                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="Suche löschen">
                         <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
                     </button>
                 </div>

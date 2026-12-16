@@ -228,7 +228,7 @@ g4f api --port 1337
 g4f harness list
 
 # 3. Print the setup for a harness (env vars, command, config files)
-g4f harness codex --model GeminiCLI:gemini-2.5-pro
+g4f harness codex --model GeminiCLI:gemini-3-pro-preview
 
 # 4. ...or launch it directly with everything wired up
 g4f harness claude --opus Pollinations:openai --haiku Ollama:qwen3 --run
@@ -328,7 +328,7 @@ your own in <code>OPENCODE_CONFIG_CONTENT</code> are kept after these and still 
 <p>Any model name a harness sends is resolved in this order:</p>
 <ol><li><p><strong>Aliases</strong> – <code>G4F_MODEL_ALIASES</code> (JSON object) or <code>model_aliases:</code> in <code>config.yaml</code>.</p></li><li><p><strong>Claude Code tiers</strong> – names containing <code>fable</code>, <code>opus</code>, <code>sonnet</code> or <code>haiku</code>
 use <code>G4F_CLAUDE_&lt;TIER&gt;_MODEL</code> (+ optional <code>G4F_CLAUDE_&lt;TIER&gt;_PROVIDER</code>) or
-the <code>claude_code:</code> section of <code>config.yaml</code>.</p></li><li><p><strong><code>Provider:model</code></strong> – e.g. <code>Pollinations:openai</code>, <code>GeminiCLI:gemini-2.5-pro</code>.
+the <code>claude_code:</code> section of <code>config.yaml</code>.</p></li><li><p><strong><code>Provider:model</code></strong> – e.g. <code>Pollinations:openai</code>, <code>GeminiCLI:gemini-3-pro-preview</code>.
 The prefix is only treated as a provider when it is a known g4f provider,
 so model ids such as <code>llama3:8b</code> pass through unchanged.</p></li><li><p>Anything else is routed by g4f's normal model resolution (<code>config.yaml</code>
 <code>models:</code> routes, <code>auto</code>, etc.).</p></li></ol>
@@ -338,21 +338,21 @@ or the <code>X-Provider</code> header always wins over a provider from a route.<
 <p>Client side (what Claude Code requests):</p>
 <pre><code class="language-bash">export ANTHROPIC_BASE_URL=http://localhost:1337
 export ANTHROPIC_AUTH_TOKEN=g4f
-export ANTHROPIC_DEFAULT_OPUS_MODEL=GeminiCLI:gemini-2.5-pro
+export ANTHROPIC_DEFAULT_OPUS_MODEL=GeminiCLI:gemini-3-pro-preview
 export ANTHROPIC_DEFAULT_SONNET_MODEL=Pollinations:openai
 export ANTHROPIC_DEFAULT_HAIKU_MODEL=Ollama:qwen3
 claude</code></pre>
 <p>Server side (Claude Code keeps sending its own model names):</p>
 <pre><code class="language-yaml"># ~/.config/g4f/cookies/config.yaml
 claude_code:
-  fable:  &quot;GeminiCLI:gemini-2.5-pro&quot;
+  fable:  &quot;GeminiCLI:gemini-3-pro-preview&quot;
   opus:   { provider: &quot;Antigravity&quot;, model: &quot;claude-opus-4-5&quot; }
   sonnet: &quot;Pollinations:openai&quot;
   haiku:  &quot;my-fast-route&quot;           # a route defined under models:
 
 model_aliases:
   gpt-5-codex: &quot;Ollama:qwen3-coder&quot;</code></pre>
-<p>or with environment variables: <code>G4F_CLAUDE_OPUS_MODEL=gemini-2.5-pro G4F_CLAUDE_OPUS_PROVIDER=GeminiCLI</code>.
+<p>or with environment variables: <code>G4F_CLAUDE_OPUS_MODEL=gemini-3-pro-preview G4F_CLAUDE_OPUS_PROVIDER=GeminiCLI</code>.
 Inspect the effective routes at <code>GET /v1/harness/routes</code>.</p>
 <h2>Use The API Directly</h2>
 <p>The same server exposes four APIs. Each one accepts models from any provider
@@ -397,7 +397,7 @@ are forwarded to the provider as its API key.</p>
 <h3>Anthropic Messages</h3>
 <pre><code class="language-bash">curl -N http://localhost:1337/v1/messages \\
   -H &#x27;content-type: application/json&#x27; \\
-  -d &#x27;{&quot;model&quot;: &quot;GeminiCLI:gemini-2.5-pro&quot;, &quot;max_tokens&quot;: 1024, &quot;stream&quot;: true,
+  -d &#x27;{&quot;model&quot;: &quot;GeminiCLI:gemini-3-pro-preview&quot;, &quot;max_tokens&quot;: 1024, &quot;stream&quot;: true,
        &quot;thinking&quot;: {&quot;type&quot;: &quot;enabled&quot;, &quot;budget_tokens&quot;: 4000},
        &quot;tools&quot;: [{&quot;name&quot;: &quot;get_weather&quot;, &quot;input_schema&quot;: {&quot;type&quot;: &quot;object&quot;,
                   &quot;properties&quot;: {&quot;city&quot;: {&quot;type&quot;: &quot;string&quot;}}}}],

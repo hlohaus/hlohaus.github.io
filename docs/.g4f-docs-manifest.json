@@ -40,6 +40,11 @@
       "html_sha256": "2be91557dffdb2fc11a8ec2b880b88662af464311f8d1d81ab3e73c433964172",
       "markdown_sha256": "6499ab815ee8dec8f607b6586440d321092d0b4f58524326db2b6a2a85689674"
     },
+    "environment-variables.md": {
+      "html": "environment-variables.html",
+      "html_sha256": "82647b45bc6be624dd246a93998f1366ad35f9a2f344bb79d229c64e445eefc6",
+      "markdown_sha256": "c1f73f8ce8fb4e11fcb634d0be6fbb910869c09655b2d1158ddeb87bab244011"
+    },
     "gui-locales.md": {
       "html": "gui-locales.html",
       "html_sha256": "a6b24bb8702ae592c154c5d6b32e149d62b4f4bd7d91fb5a0ff8527951d1a7cf",
@@ -47,8 +52,8 @@
     },
     "harnesses.md": {
       "html": "harnesses.html",
-      "html_sha256": "f36231cf2c7f96e1643e3406f6d0f934d0d2a4f181f98c256702c45046cc092c",
-      "markdown_sha256": "4287155bbdf5778714832446189032951b97799dcf86cc6b06006ab47fdc6e14"
+      "html_sha256": "37092f68f62c6dc4dddd7c5d2029f82cce850ab02d02057ea2c96b4a8d3f9e38",
+      "markdown_sha256": "8c9eb0918aa9c864d2ce967db3576001843bf3ea023489c298f5f11354afbf66"
     },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",
