@@ -1118,13 +1118,13 @@
             <div class="hero-eyebrow">
                 <span>استكشف الإنترنت المباشر مع مرشد بعثة بالذكاء الاصطناعي</span>
             </div>
-            <h1 class="hero-title">إلى أين نستكشف اليوم؟</h1>
+            <h1 class="hero-title">أين نستكشف اليوم؟</h1>
             <p class="hero-subtitle">
                 أدخل فضولاً، أو رحلة بحثية، أو أي رابط مباشر. التبديل بين الرحلات الاستكشافية الموجهة بالذكاء الاصطناعي والبحث التقليدي المباشر على الويب.
             </p>
 
             <form class="portal-card" id="adventure-form">
-                <div class="mode-tabs" role="tablist" aria-label="Exploration Mode">
+                <div class="mode-tabs" role="tablist" aria-label="وضع الاستكشاف">
                     <button type="button" class="mode-tab active" id="mode-adventure-btn" data-mode="adventure" role="tab" aria-selected="true">
                         مغامرة الذكاء الاصطناعي
                     </button>
@@ -1142,21 +1142,21 @@
 
                 <div class="portal-toolbar">
                     <div class="portal-controls">
-                        <select id="persona-select" class="select-chip" title="Expedition Guide Persona">
+                        <select id="persona-select" class="select-chip" title="شخصية دليل الاستكشاف">
                             <option value="cartographer">رسام خرائط الويب</option>
                             <option value="researcher">الباحث العميق</option>
                             <option value="storyteller">مؤرخ الخيال العلمي</option>
                             <option value="scout">مستكشف التقنية والكود</option>
                         </select>
 
-                        <select id="model-select" class="select-chip" title="AI Model">
+                        <select id="model-select" class="select-chip" title="نموذج الذكاء الاصطناعي">
                             <option value="auto">النموذج: تلقائي</option>
                             <option value="gpt-4o-mini">gpt-4o-mini</option>
                             <option value="deepseek-chat">deepseek-chat</option>
                             <option value="gemini-2.5-flash">gemini-2.5-flash</option>
                         </select>
 
-                        <select id="search-provider-select" class="select-chip" title="Web Search Provider">
+                        <select id="search-provider-select" class="select-chip" title="موفر بحث الويب">
                             <option value="">البحث: تلقائي (الكل)</option>
                             <option value="wikipedia">البحث: ويكيبيديا</option>
                             <option value="hackernews">البحث: Hacker News</option>
@@ -1173,7 +1173,7 @@
                             <option value="searxng">البحث: SearXNG</option>
                         </select>
 
-                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="Use Web Search API for live sources">
+                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="استخدام واجهة برمجة تطبيقات بحث الويب للمصادر المباشرة">
                             <span>الويب المباشر: مفعّل</span>
                         </button>
                     </div>
@@ -1223,7 +1223,7 @@
                         <span id="inspector-host" style="font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono);">خامل</span>
                     </div>
                     <div class="inspector-box" id="inspector-box">
-                        <div class="empty-hint">انقر <strong>افحص</strong> on any discovered web artifact to view extracted text &amp; outbound links.</div>
+                        <div class="empty-hint">انقر <strong>افحص</strong> على أي عنصر ويب تم اكتشافه لعرض النص المستخرج والروابط الصادرة.</div>
                     </div>
                 </div>
             </aside>
@@ -1234,19 +1234,19 @@
     <div class="modal-backdrop" id="settings-modal">
         <div class="modal-card">
             <div class="modal-header">
-                <h3>Expedition Configuration</h3>
+                <h3>تكوين البعثة</h3>
                 <button type="button" class="pill-btn" id="close-settings">✕</button>
             </div>
             <div class="field-group">
-                <label for="api-base-input">API Base URL (leave empty for same-origin)</label>
+                <label for="api-base-input">عنوان URL الأساسي لواجهة برمجة التطبيقات (اتركه فارغًا لنفس المنشأ)</label>
                 <input type="text" id="api-base-input" class="field-input" placeholder="e.g. https://g4f.dev or http://localhost:8080">
             </div>
             <div class="field-group">
-                <label for="api-key-input">Optional API Key (Bearer token)</label>
-                <input type="password" id="api-key-input" class="field-input" placeholder="g4f_... (optional)">
+                <label for="api-key-input">مفتاح واجهة برمجة التطبيقات اختياري (رمز حامل)</label>
+                <input type="password" id="api-key-input" class="field-input" placeholder="g4f_... (اختياري)">
             </div>
             <div style="display: flex; justify-content: flex-end; gap: 0.6rem;">
-                <button type="button" class="launch-btn" id="save-settings">Save Config</button>
+                <button type="button" class="launch-btn" id="save-settings">حفظ التكوين</button>
             </div>
         </div>
     </div>

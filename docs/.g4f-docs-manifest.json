@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "706390823a7a3842d961e4de93b5c2e2586c1ef11d429c4337e306573bde739d",
-      "markdown_sha256": "b54c5bd637f55e6760c4f116379cf5295e4799a71067a4250b075a4393f8bd49"
+      "html_sha256": "195b4fa00e0df90e4d31b0f4686447b5df807073935bd8a0a0dee0c5916263f6",
+      "markdown_sha256": "9b7969fdccdfcc41b217330412ef6e48bb443add4d0966b629ead7a1c564524c"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -57,8 +57,8 @@
     },
     "issue-3547-providers.md": {
       "html": "issue-3547-providers.html",
-      "html_sha256": "a20f2f4c3f5aa953b7a911b4da4a703776bcfcf840f70e2e5c809f920c9e6012",
-      "markdown_sha256": "8afe6071ea911002dbc8e45a20ca27dbc77a9ba726c3a5703e39ec8ea0f8a916"
+      "html_sha256": "1e7516900b43dfe2747fbf5f6ce4c3b8a783139bc869bb0f219ef77adeaef234",
+      "markdown_sha256": "efda4e32c7a237d6c7b9dc545dd18e75d3d5e7570752764ca4428bd7b67f7898"
     },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",

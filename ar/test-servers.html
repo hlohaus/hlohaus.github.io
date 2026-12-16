@@ -381,18 +381,18 @@
         <a href="/" class="logo">G4F</a>
         <div class="nav-links">
             <a href="/stats.html">الإحصائيات</a>
-            <a href="/test-servers.html">مختبر الخادم</a>
+            <a href="/test-servers.html">مختبر الخوادم</a>
             <a href="/chat/">دردشة</a>
             <a href="/docs/">المستندات</a>
         </div>
     </nav>
 
     <div class="main-container">
-        <h1>مختبر الخادم</h1>
+        <h1>مختبر الخوادم</h1>
         <p class="subtitle">اختبر جميع الخوادم المخصصة العامة لـ g4f.space وحدد المزودين العاملين.</p>
 
         <div class="controls">
-            <input type="password" id="apiKey" placeholder="G4F_SPACE_API_KEY (optional)" />
+            <input type="password" id="apiKey" placeholder="G4F_SPACE_API_KEY (اختياري)" />
             <label>التزامن
                 <input type="number" id="concurrency" value="5" min="1" max="20" />
             </label>
@@ -414,7 +414,7 @@
         </div>
 
         <div class="filter-row">
-            <button class="secondary active" data-filter="all">All</button>
+            <button class="secondary active" data-filter="all">الكل</button>
             <button class="secondary" data-filter="ok">يعمل</button>
             <button class="secondary" data-filter="fail">لا يعمل</button>
             <button class="secondary" data-filter="pending">قيد الانتظار</button>
@@ -426,17 +426,17 @@
                     <th>#</th>
                     <th>الحالة</th>
                     <th>التسمية</th>
-                    <th>Server ID</th>
+                    <th>معرف الخادم</th>
                     <th>URL</th>
                     <th>الموديلات</th>
-                    <th>Model Used</th>
-                    <th>Elapsed</th>
-                    <th>Response / Error</th>
+                    <th>النموذج المستخدم</th>
+                    <th>المدة المنقضية</th>
+                    <th>الاستجابة / خطأ</th>
                 </tr>
             </thead>
             <tbody id="resultsBody">
                 <tr><td colspan="9">
-                <tr><td colspan="9" class="empty">Click "Run Tests" to start.</td></tr>
+                <tr><td colspan="9" class="empty">انقر على "تشغيل الاختبارات" للبدء.</td></tr>
             </tbody>
         </table>
     </div>
