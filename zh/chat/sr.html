@@ -103,20 +103,20 @@
     <div class="gradient" aria-hidden="true"></div>
 
     <div class="container">
-        <aside class="sidebar" aria-label="Primary sidebar navigation">
+        <aside class="sidebar" aria-label="主侧边栏导航">
             <a href="/chat/">View Original Version</a>
             <div class="sidebar-container">
                 <header class="sidebar-header">
                     <h1 class="sidebar-logo" data-translate="true">G4F - Screen Reader Version</h1>
-                    <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                    <button class="mobile-sidebar-toggle" aria-label="切换侧边栏菜单">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
                 </header>
-                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="User tier and usage info">
+                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="用户等级与用量信息">
                     <div class="tier-row">
                         <div class="tier-badge">
                             <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span id="user-tier-text" class="notranslate">Guest</span>
+                            <span id="user-tier-text" class="notranslate">访客</span>
                         </div>
                         <a id="sidebar-login-btn" class="tier-auth-btn" href="#" onclick="event.preventDefault(); window.location.href='/members.html?redirect='+encodeURIComponent(location.href);" title="登录到会员区域">
                             <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
@@ -132,42 +132,42 @@
                         <span id="max-requests-text" title="剩余/限制请求"><i class="fa-solid fa-list" aria-hidden="true"></i> -</span>
                     </div>
                 </div>
-                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord free tier upgrade">
+                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord 免费套餐升级">
                     <div class="discord-upgrade-banner-header">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
-                        <span>Unlock Free tier</span>
+                        <span>解锁免费套餐</span>
                     </div>
-                    <p id="discord-upgrade-text">Connect Discord and join the G4F support server to upgrade instantly.</p>
+                    <p id="discord-upgrade-text">连接 Discord 并加入 G4F 支持服务器，立即升级。</p>
                     <div class="discord-upgrade-banner-actions">
                         <a id="discord-connect-link" class="discord-upgrade-link" href="#" rel="noopener">
-                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connect
+                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> 连接
                         </a>
                         <a id="discord-join-link" class="discord-upgrade-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Join
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> 加入
                         </a>
                         <button id="discord-verify-btn" class="discord-upgrade-link" type="button">
-                            <i class="fa-solid fa-check" aria-hidden="true"></i> Verify
+                            <i class="fa-solid fa-check" aria-hidden="true"></i> 验证
                         </button>
                     </div>
                 </div>
-                <nav class="top" aria-label="Conversation actions">
-                    <button class="new_convo" onclick="new_conversation()" aria-label="Start a new conversation" tabindex="0">
+                <nav class="top" aria-label="会话操作">
+                    <button class="new_convo" onclick="new_conversation()" aria-label="开始新对话" tabindex="0">
                         <i class="fa-regular fa-plus" aria-hidden="true"></i>
                         <span>新对话</span>
                     </button>
-                    <button class="new_convo" onclick="new_conversation(true)" aria-label="Start a private conversation" tabindex="0">
+                    <button class="new_convo" onclick="new_conversation(true)" aria-label="开始私人对话" tabindex="0">
                         <i class="fa-solid fa-user-secret" aria-hidden="true"></i>
                         <span>私人的对话</span>
                     </button>
                     <br><br>
-                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="List of conversations"></div>
+                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="对话列表"></div>
                 </nav>
-                <section class="bottom_buttons" aria-label="Support and links">
-                    <button onclick="open_settings();" aria-label="Open settings">
+                <section class="bottom_buttons" aria-label="支持与链接">
+                    <button onclick="open_settings();" aria-label="打开设置">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
                         <span>打开设置</span>
                     </button>
-                    <div class="info" role="region" aria-label="Support Discord">
+                    <div class="info" role="region" aria-label="Discord 支持">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
                         <span class="convo-title">
                             支持 ~ 
@@ -190,10 +190,10 @@
         </aside>
 
         <!-- Settings panel -->
-        <section class="settings hidden" aria-label="Application Settings" tabindex="-1">
+        <section class="settings hidden" aria-label="应用程序设置" tabindex="-1">
             <div class="paper">
                 <header class="settings-top-bar">
-                    <button class="settings-back-button" onclick="open_settings();" aria-label="Back to main interface">
+                    <button class="settings-back-button" onclick="open_settings();" aria-label="返回主界面">
                         <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                     </button>
                      <h2>设置</h2>
@@ -237,17 +237,17 @@
                   <div class="field">
                       <span class="label">统计字数和令牌</span>
                       <input type="checkbox" id="countTokens" checked aria-checked="true" />
-                      <label for="countTokens" class="toogle" title="Enable word and estimated token counting"></label>
+                      <label for="countTokens" class="toogle" title="启用字数和预估 Token 计数"></label>
                   </div>
                   <div class="field box">
                       <label for="reasoningEffort" class="label">推理努力程度</label>
-                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="How much the model reasons before answering">
+                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="模型在回答前进行推理的程度">
                           <option value="">默认</option>
                           <option value="none">无</option>
                           <option value="low">低</option>
                           <option value="medium">中</option>
                           <option value="high">高</option>
-                          <option value="xhigh">Extra high</option>
+                          <option value="xhigh">超高</option>
                       </select>
                   </div>
                   <div class="field">
@@ -275,15 +275,15 @@
                   </div>
 
                   <div class="bottom_buttons">
-                      <button type="button" onclick="delete_conversations()" aria-label="Clear all conversations">
+                      <button type="button" onclick="delete_conversations()" aria-label="清除所有对话">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>清除对话</span>
                       </button>
-                      <button type="button" onclick="save_storage()" aria-label="Export conversations">
+                      <button type="button" onclick="save_storage()" aria-label="导出对话">
                           <i class="fa-solid fa-download" aria-hidden="true"></i>
                           <span>导出对话</span>
                       </button>
-                      <button type="button" onclick="save_storage(true)" aria-label="Export settings">
+                      <button type="button" onclick="save_storage(true)" aria-label="导出设置">
                           <i class="fa-solid fa-pencil" aria-hidden="true"></i>
                           <span>导出设置</span>
                       </button>
@@ -292,7 +292,7 @@
                           <span>翻译界面</span>
                           <i class="fas fa-spinner fa-spin hidden" aria-hidden="true"></i>
                       </button>
-                      <button type="button" onclick="deleteTranslations() && window.location.reload()" aria-label="Delete translations">
+                      <button type="button" onclick="deleteTranslations() && window.location.reload()" aria-label="删除翻译">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>删除翻译</span>
                       </button>
@@ -302,9 +302,9 @@
         </section>
 
         <!-- Provider forms container -->
-        <section class="provider_forms hidden" aria-label="Provider forms">
+        <section class="provider_forms hidden" aria-label="提供商表单">
             <div class="bottom_buttons">
-                <button id="close_provider_forms" type="button" aria-label="Close provider forms">
+                <button id="close_provider_forms" type="button" aria-label="关闭提供商表单">
                     <i class="fa-regular fa-circle-xmark" aria-hidden="true"></i>
                     <span>关闭</span>
                 </button>
@@ -312,13 +312,13 @@
         </section>
 
         <!-- Main chat container -->
-        <main class="chat-container" role="main" aria-label="Chat conversation">
+        <main class="chat-container" role="main" aria-label="聊天对话">
             <header class="chat-top-panel">
-                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                <button class="mobile-sidebar-toggle" aria-label="切换侧边栏菜单">
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">新对话</h2>
-                <button class="new_convo_icon" onclick="new_conversation()" aria-label="Start new conversation">
+                <button class="new_convo_icon" onclick="new_conversation()" aria-label="开始新对话">
                     <i class="fa-regular fa-plus" aria-hidden="true"></i>
                 </button>
             </header>
@@ -330,14 +330,14 @@
                 <i class="fa-solid fa-angles-up" aria-hidden="true"></i>
             </button>
 
-            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Conversation content"></section>
+            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="对话内容"></section>
 
             <footer class="chat-footer">
                 <div class="media-player" aria-hidden="true">
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <section class="user-input" role="region" aria-label="User input area">
+                <section class="user-input" role="region" aria-label="用户输入区域">
                     <div class="input-area">
                         <a id="download" aria-hidden="true"></a><!-- Download Button -->
 
@@ -352,19 +352,19 @@
                           autocomplete="off"
                         ></textarea>
 
-                        <div class="send-buttons" role="group" aria-label="Send message buttons">
-                            <button id="addButton" aria-label="Add message" type="button">
+                        <div class="send-buttons" role="group" aria-label="发送消息按钮">
+                            <button id="addButton" aria-label="添加消息" type="button">
                                 <i class="fa-solid fa-square-plus" aria-hidden="true"></i>
                                 <span>添加</span>
                             </button>
 
-                            <button id="sendButton" aria-label="Send message" type="submit">
+                            <button id="sendButton" aria-label="发送消息" type="submit">
                                 <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
                                 <span>发送</span>
                             </button>
                         </div>
 
-                        <button class="micro-label" for="micro" aria-label="Microphone toggle">
+                        <button class="micro-label" for="micro" aria-label="麦克风开关">
                             <small class="sr-only">切换麦克风进行音频输入。</small>
                             <i class="fa-solid fa-microphone-slash" aria-hidden="true"></i>
                         </button>
@@ -381,30 +381,30 @@
                     </div>
                 </section>
 
-                <div class="chat-toolbar" role="region" aria-label="Chat controls">
+                <div class="chat-toolbar" role="region" aria-label="聊天控制">
                     <div id="input-count" class="">
-                        <button class="hide-input" aria-label="Hide input">
+                        <button class="hide-input" aria-label="隐藏输入">
                             <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
                         </button>
                         <label for="agree" class="text" onclick="this.innerText='';"></label>
                     </div>
                     <div class="stop_generating stop_generating-hidden" role="region" aria-live="assertive">
-                        <button id="cancelButton" aria-label="Stop generating response">
+                        <button id="cancelButton" aria-label="停止生成回复">
                             <span>停止生成</span>
                             <i class="fa-solid fa-stop" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="regenerate" role="region" aria-live="polite">
-                        <button id="regenerateButton" aria-label="Regenerate last response">
+                        <button id="regenerateButton" aria-label="重新生成上一条回复">
                             <span>重新生成</span>
                             <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                         </button>
                     </div>
                 </div>
 
-                <div class="media-select hidden" aria-label="Media input options" role="group">
+                <div class="media-select hidden" aria-label="媒体输入选项" role="group">
 
-                    <label class="file-label" for="file" aria-label="Attach one or multiple files">
+                    <label class="file-label" for="file" aria-label="附加一个或多个文件">
                         <small id="fileHelp" class="sr-only">Upload files to chat.</small>
                         <input
                             type="file"
@@ -427,7 +427,7 @@
                           name="image"
                           accept="image/*"
                           required
-                          aria-label="Select an image file"
+                          aria-label="选择图片文件"
                           aria-describedby="imageHelp"
                         />
                         <i class="fa-regular fa-image" aria-hidden="true"></i>
@@ -446,21 +446,21 @@
                             <span>添加链接</span>
                         </button>
                     </label>
-                    <button class="close" type="button" aria-label="Close media selector">
+                    <button class="close" type="button" aria-label="关闭媒体选择器">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                         <span>Remove media selection</span>
                     </button>
                     <br><br>
                 </div>
 
-                <nav class="chat-buttons" role="navigation" aria-label="Chat options">
+                <nav class="chat-buttons" role="navigation" aria-label="聊天选项">
                     <div class="field">
                         <label for="model" class="sr-only">选择AI模型</label>
                         <select name="model" id="model" aria-describedby="modelHelp"></select>
                         <small id="modelHelp" class="sr-only">选择用于对话的AI模型。</small>
                     </div>
                     <div class="field">
-                        <button id="open_picker" type="button" aria-label="Open provider and model picker" title="浏览所有提供商与模型">
+                        <button id="open_picker" type="button" aria-label="打开提供商和模型选择器" title="浏览所有提供商与模型">
                             <i class="fa-solid fa-table-list" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -472,7 +472,7 @@
                         <small id="providerHelp" class="sr-only">选择用于对话的AI提供商。</small>
                     </div>
                     <div class="field">
-                        <button id="pin" type="button" aria-label="Pin conversation">
+                        <button id="pin" type="button" aria-label="置顶对话">
                             <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -482,9 +482,9 @@
         </main>
 
         <!-- Logs -->
-        <section class="log hidden" aria-label="Application logs" tabindex="-1">
+        <section class="log hidden" aria-label="应用日志" tabindex="-1">
             <header class="log-top-bar">
-                <button class="log-back-button" onclick="open_settings();" aria-label="Back to settings">
+                <button class="log-back-button" onclick="open_settings();" aria-label="返回设置">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                 </button>
                 <h2>日志</h2>

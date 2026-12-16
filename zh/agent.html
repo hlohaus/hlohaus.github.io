@@ -791,10 +791,10 @@
             <span class="brand-badge">g4f MCP Agent</span>
         </div>
         <div class="nav-links">
-            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Toggle Sidebar Panel"><i class="fa-solid fa-bars-staggered"></i> Toggle Panel</button>
-            <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> Code IDE</a>
-            <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> Classic Chat</a>
-            <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> MCP Docs</a>
+            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="切换侧边栏面板"><i class="fa-solid fa-bars-staggered"></i> 切换面板</button>
+            <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> 代码 IDE</a>
+            <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> 经典聊天</a>
+            <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> MCP 文档</a>
         </div>
     </header>
 
@@ -805,28 +805,28 @@
         <aside class="sidebar">
             <div class="panel-card">
                 <div class="panel-title">
-                    <span><i class="fa-solid fa-sliders"></i> Agent Configuration</span>
+                    <span><i class="fa-solid fa-sliders"></i> 智能体配置</span>
                 </div>
                 
                 <div class="form-group">
-                    <label class="form-label">Model Presets</label>
+                    <label class="form-label">模型预设</label>
                     <select id="agent-model-preset" class="form-select" onchange="document.getElementById('agent-model').value = this.value">
-                        <option value="auto" selected>auto (Recommended)</option>
-                        <option value="Pollinations:auto">Pollinations:auto</option>
+                        <option value="auto" selected>自动（推荐）</option>
+                        <option value="Pollinations:auto">Pollinations:自动</option>
                         <option value="Copilot:gpt-4o">Copilot:gpt-4o</option>
-                        <option value="ChatGPT:auto">ChatGPT:auto</option>
-                        <option value="G4FSpace:auto">G4FSpace:auto</option>
+                        <option value="ChatGPT:auto">ChatGPT:自动</option>
+                        <option value="G4FSpace:auto">G4FSpace:自动</option>
                         <option value="Airforce:unmoderated-gpt">Airforce:unmoderated-gpt</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Model Identifier (Provider:Model or Model)</label>
-                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
+                    <label class="form-label">模型标识符（提供商:模型 或 模型）</label>
+                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="例如 Copilot:gpt-4o 或 gpt-4o">
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Max Tool Round-trips</label>
+                    <label class="form-label">最大工具往返次数</label>
                     <div class="slider-container">
                         <input type="range" id="max-steps" class="slider" min="1" max="16" value="8">
                         <span id="max-steps-val" class="slider-value">8</span>
@@ -834,14 +834,14 @@
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Timeout (seconds)</label>
+                    <label class="form-label">超时（秒）</label>
                     <input type="number" id="agent-timeout" class="form-input" value="45" min="10" max="120">
                 </div>
             </div>
 
             <div class="panel-card">
                 <div class="panel-title">
-                    <span><i class="fa-solid fa-screwdriver-wrench"></i> Active MCP Tools</span>
+                    <span><i class="fa-solid fa-screwdriver-wrench"></i> 已启用的 MCP 工具</span>
                     <button id="refresh-tools-btn" class="nav-btn" style="padding: 0.2rem 0.5rem; font-size: 0.75rem;">
                         <i class="fa-solid fa-rotate"></i>
                     </button>
@@ -851,44 +851,44 @@
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-globe tool-icon"></i>
-                            <span>web_search</span>
+                            <span>网页搜索</span>
                         </div>
                         <span class="tool-tag">活跃</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-code tool-icon"></i>
-                            <span>python_execute</span>
+                            <span>Python 执行</span>
                         </div>
-                        <span class="tool-tag">Sandbox</span>
+                        <span class="tool-tag">沙盒</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-image tool-icon"></i>
-                            <span>image_generation</span>
+                            <span>图像生成</span>
                         </div>
                         <span class="tool-tag">活跃</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-folder-open tool-icon"></i>
-                            <span>file_read / write</span>
+                            <span>文件读取 / 写入</span>
                         </div>
-                        <span class="tool-tag">Workspace</span>
+                        <span class="tool-tag">工作区</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-window-maximize tool-icon"></i>
-                            <span>browser_navigate</span>
+                            <span>浏览器导航</span>
                         </div>
                         <span class="tool-tag">CDP</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <svg class="brand-icon tool-icon" width="16" height="16" style="color:#10b981;" aria-hidden="true"><use href="/dist/img/brand-icons.svg#chrome"></use></svg>
-                            <span>WebMCP Browser Tools</span>
+                            <span>WebMCP 浏览器工具</span>
                         </div>
-                        <span class="tool-tag">Client</span>
+                        <span class="tool-tag">客户端</span>
                     </div>
                 </div>
             </div>
@@ -902,8 +902,7 @@
                 <div class="message-row agent">
                     <div class="avatar"><i class="fa-solid fa-robot"></i></div>
                     <div class="message-bubble">
-                        Hello! I am your <strong>AgentTools</strong> autonomous assistant.
-                        I can execute Python scripts, perform web searches, manage workspace files, and run browser automation. What task would you like me to tackle today?
+                        你好！我是你的 <strong>AgentTools</strong> 自主助手。我可以执行 Python 脚本、进行网页搜索、管理工作区文件并运行浏览器自动化。今天你希望我处理什么任务？
                     </div>
                 </div>
             </div>
@@ -911,21 +910,21 @@
             <!-- Prompt Suggestions -->
             <div class="prompt-chips">
                 <div class="chip" onclick="usePrompt('Search the web for the latest breakthrough in quantum computing.')">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search latest AI news
+                    <i class="fa-solid fa-magnifying-glass"></i> 搜索最新 AI 新闻
                 </div>
                 <div class="chip" onclick="usePrompt('Calculate the 40th Fibonacci number using Python execute.')">
-                    <i class="fa-solid fa-calculator"></i> Calculate Fibonacci(40) in Python
+                    <i class="fa-solid fa-calculator"></i> 在 Python 中计算 Fibonacci(40)
                 </div>
                 <div class="chip" onclick="usePrompt('List the files in the workspace and write a summary.')">
-                    <i class="fa-solid fa-folder"></i> Inspect workspace files
+                    <i class="fa-solid fa-folder"></i> 检查工作区文件
                 </div>
             </div>
 
             <!-- Input Box -->
             <div class="input-box">
                 <div class="input-box-wrapper">
-                    <textarea id="user-input" class="input-textarea" placeholder="Ask AgentTools to execute a task..." rows="1"></textarea>
-                    <button id="send-btn" class="send-btn" onclick="sendMessage()" title="Send prompt">
+                    <textarea id="user-input" class="input-textarea" placeholder="让 AgentTools 执行任务..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn" onclick="sendMessage()" title="发送提示">
                         <i class="fa-solid fa-paper-plane"></i>
                     </button>
                 </div>
@@ -951,7 +950,7 @@
             <textarea id="modal-code-body" class="modal-code-area" spellcheck="false"></textarea>
             <div class="modal-footer">
                 <button class="nav-btn" onclick="closeFileModal()">关闭</button>
-                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Code IDE</a>
+                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> 在代码 IDE 中打开</a>
             </div>
         </div>
     </div>
