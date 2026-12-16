@@ -791,7 +791,7 @@
             <span class="brand-badge">g4f MCP Agent</span>
         </div>
         <div class="nav-links">
-            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Toggle Sidebar Panel"><i class="fa-solid fa-bars-staggered"></i> Alternar panel</button>
+            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Alternar panel lateral"><i class="fa-solid fa-bars-staggered"></i> Alternar panel</button>
             <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> IDE de código</a>
             <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> Chat clásico</a>
             <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> Documentación de MCP</a>
@@ -822,7 +822,7 @@
 
                 <div class="form-group">
                     <label class="form-label">Identificador del modelo (Proveedor:Modelo o Modelo)</label>
-                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
+                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="p. ej. Copilot:gpt-4o o gpt-4o">
                 </div>
 
                 <div class="form-group">
@@ -902,8 +902,7 @@
                 <div class="message-row agent">
                     <div class="avatar"><i class="fa-solid fa-robot"></i></div>
                     <div class="message-bubble">
-                        ¡Hola! Soy tu <strong>Herramientas del agente</strong> autonomous assistant.
-                        I can execute Python scripts, perform web searches, manage workspace files, and run browser automation. What task would you like me to tackle today?
+                        ¡Hola! Soy tu <strong>Herramientas del agente</strong> asistente autónomo. Puedo ejecutar scripts de Python, realizar búsquedas web, gestionar archivos del espacio de trabajo y automatizar el navegador. ¿Qué tarea quieres que aborde hoy?
                     </div>
                 </div>
             </div>
@@ -911,13 +910,13 @@
             <!-- Prompt Suggestions -->
             <div class="prompt-chips">
                 <div class="chip" onclick="usePrompt('Search the web for the latest breakthrough in quantum computing.')">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search latest AI news
+                    <i class="fa-solid fa-magnifying-glass"></i> Buscar las últimas noticias sobre IA
                 </div>
                 <div class="chip" onclick="usePrompt('Calculate the 40th Fibonacci number using Python execute.')">
-                    <i class="fa-solid fa-calculator"></i> Calculate Fibonacci(40) in Python
+                    <i class="fa-solid fa-calculator"></i> Calcular Fibonacci(40) en Python
                 </div>
                 <div class="chip" onclick="usePrompt('List the files in the workspace and write a summary.')">
-                    <i class="fa-solid fa-folder"></i> Inspect workspace files
+                    <i class="fa-solid fa-folder"></i> Inspeccionar archivos del espacio de trabajo
                 </div>
             </div>
 
@@ -941,7 +940,7 @@
             <div class="modal-header">
                 <div style="display:flex;align-items:center;gap:0.6rem;">
                     <i class="fa-solid fa-file-code" style="color:var(--primary);"></i>
-                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">filename.txt</span>
+                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">nombrearchivo.txt</span>
                 </div>
                 <div style="display:flex;gap:0.5rem;align-items:center;">
                     <button class="tool-copy-btn" onclick="copyModalCode()"><i class="fa-solid fa-copy"></i> Copiar</button>
@@ -951,7 +950,7 @@
             <textarea id="modal-code-body" class="modal-code-area" spellcheck="false"></textarea>
             <div class="modal-footer">
                 <button class="nav-btn" onclick="closeFileModal()">Cerrar</button>
-                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Code IDE</a>
+                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir en el IDE de código</a>
             </div>
         </div>
     </div>
