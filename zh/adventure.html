@@ -46,8 +46,8 @@
     <link rel="alternate" hreflang="x-default" href="https://g4f.dev/adventure.html">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G4F 网页冒险 — AI 与实时网页探险</title>
-    <meta name="description" content="踏上一场由 AI 引导的互动式实时网页探险。从提示词或 URL 开始，检查真实页面，并绘制你的探索轨迹。">
+    <title>G4F Web Adventure — AI &amp; Live Web Expedition</title>
+    <meta name="description" content="Embark on an interactive AI-guided expedition across the live web. Start with a prompt or URL, inspect real pages, and chart your discovery trail.">
     <link rel="icon" href="/dist/img/g4f.svg" type="image/svg+xml">
     <script src="/dist/js/vendor/markdown-it.min.js"></script>
     <style>
@@ -1095,20 +1095,20 @@
             <div class="brand-orb">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
             </div>
-            <span class="brand-text">G4F 网络冒险</span>
-            <span class="brand-tag">AI + 实时网页</span>
+            <span class="brand-text">G4F Web Adventure</span>
+            <span class="brand-tag">AI + Live Web</span>
         </a>
         <div class="topbar-actions">
-            <a href="/browser.html" class="pill-btn">浏览器</a>
+            <a href="/browser.html" class="pill-btn">Browser</a>
             <a href="/agent.html" class="pill-btn">代理</a>
-            <button type="button" class="pill-btn" id="export-btn" title="将探险日志导出为 Markdown">
-                导出
+            <button type="button" class="pill-btn" id="export-btn" title="Export Expedition Log as Markdown">
+                Export
             </button>
-            <button type="button" class="pill-btn" id="reset-btn" title="开始新的探险">
-                ↺ 新任务
+            <button type="button" class="pill-btn" id="reset-btn" title="Start a fresh expedition">
+                ↺ New Quest
             </button>
             <button type="button" class="pill-btn" id="settings-btn">
-                配置
+                Config
             </button>
         </div>
     </header>
@@ -1116,20 +1116,20 @@
     <main class="app-shell">
         <section class="hero-stage" id="hero-stage">
             <div class="hero-eyebrow">
-                <span>用 AI 探险向导绘制实时互联网地图</span>
+                <span>Chart the live internet with an AI expedition guide</span>
             </div>
-            <h1 class="hero-title">今天我们要探索哪里？</h1>
+            <h1 class="hero-title">Where shall we explore today?</h1>
             <p class="hero-subtitle">
-                输入一个好奇心、研究任务或任意实时 URL。在 AI 引导的探险与经典实时网页搜索之间切换。
+                Enter a curiosity, a research quest, or any live URL. Switch between AI-guided expeditions and classic live web search.
             </p>
 
             <form class="portal-card" id="adventure-form">
-                <div class="mode-tabs" role="tablist" aria-label="探索模式">
+                <div class="mode-tabs" role="tablist" aria-label="Exploration Mode">
                     <button type="button" class="mode-tab active" id="mode-adventure-btn" data-mode="adventure" role="tab" aria-selected="true">
-                        AI 探险
+                        AI Adventure
                     </button>
                     <button type="button" class="mode-tab" id="mode-classic-btn" data-mode="classic" role="tab" aria-selected="false">
-                        经典网页搜索
+                        Classic Web Search
                     </button>
                 </div>
 
@@ -1142,46 +1142,46 @@
 
                 <div class="portal-toolbar">
                     <div class="portal-controls">
-                        <select id="persona-select" class="select-chip" title="探险向导人设">
-                            <option value="cartographer">Web 制图师</option>
-                            <option value="researcher">深度研究者</option>
-                            <option value="storyteller">科幻编年史家</option>
-                            <option value="scout">技术与代码侦察兵</option>
+                        <select id="persona-select" class="select-chip" title="Expedition Guide Persona">
+                            <option value="cartographer">Web Cartographer</option>
+                            <option value="researcher">Deep Researcher</option>
+                            <option value="storyteller">Sci-Fi Chronicler</option>
+                            <option value="scout">Tech &amp; Code Scout</option>
                         </select>
 
-                        <select id="model-select" class="select-chip" title="AI 模型">
-                            <option value="auto">模型：自动</option>
+                        <select id="model-select" class="select-chip" title="AI Model">
+                            <option value="auto">Model: auto</option>
                             <option value="gpt-4o-mini">gpt-4o-mini</option>
                             <option value="deepseek-chat">deepseek-chat</option>
                             <option value="gemini-2.5-flash">gemini-2.5-flash</option>
                         </select>
 
-                        <select id="search-provider-select" class="select-chip" title="网页搜索提供商">
-                            <option value="">搜索：自动（全部）</option>
-                            <option value="wikipedia">搜索：维基百科</option>
-                            <option value="hackernews">搜索：Hacker News</option>
-                            <option value="duckduckgo">搜索：DuckDuckGo</option>
-                            <option value="google">搜索：Google 搜索</option>
-                            <option value="google_ai">搜索：Google AI 模式</option>
-                            <option value="youtube">搜索：YouTube</option>
-                            <option value="reddit">搜索：Reddit</option>
-                            <option value="github">搜索：GitHub</option>
-                            <option value="arxiv">搜索：arXiv</option>
-                            <option value="exa">搜索：Exa</option>
-                            <option value="tavily">搜索：Tavily</option>
-                            <option value="brave">搜索：Brave</option>
-                            <option value="searxng">搜索：SearXNG</option>
+                        <select id="search-provider-select" class="select-chip" title="Web Search Provider">
+                            <option value="">Search: Auto (All)</option>
+                            <option value="wikipedia">Search: Wikipedia</option>
+                            <option value="hackernews">Search: Hacker News</option>
+                            <option value="duckduckgo">Search: DuckDuckGo</option>
+                            <option value="google">Search: Google Search</option>
+                            <option value="google_ai">Search: Google AI Mode</option>
+                            <option value="youtube">Search: YouTube</option>
+                            <option value="reddit">Search: Reddit</option>
+                            <option value="github">Search: GitHub</option>
+                            <option value="arxiv">Search: arXiv</option>
+                            <option value="exa">Search: Exa</option>
+                            <option value="tavily">Search: Tavily</option>
+                            <option value="brave">Search: Brave</option>
+                            <option value="searxng">Search: SearXNG</option>
                         </select>
 
-                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="使用网页搜索 API 获取实时来源">
-                            <span>实时网络：开启</span>
+                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="Use Web Search API for live sources">
+                            <span>Live Web: ON</span>
                         </button>
                     </div>
 
                     <div style="display: flex; align-items: center; gap: 0.75rem;">
                         <span class="shortcut-hint">Ctrl + Enter</span>
                         <button type="submit" id="launch-btn" class="launch-btn">
-                            <span id="launch-btn-label">启程</span>
+                            <span id="launch-btn-label">Embark</span>
                         </button>
                     </div>
                 </div>
@@ -1189,16 +1189,16 @@
 
             <div class="starter-quests" id="starter-quests">
                 <button type="button" class="quest-chip" data-prompt="Explore https://news.ycombinator.com and highlight the most intriguing tech &amp; AI discussions today.">
-                    探索 Hacker News
+                    Scout Hacker News
                 </button>
                 <button type="button" class="quest-chip" data-prompt="Investigate https://en.wikipedia.org/wiki/Bioluminescence and map out nature's strangest glowing creatures.">
-                    深海生物发光
+                    Deep-Sea Bioluminescence
                 </button>
                 <button type="button" class="quest-chip" data-prompt="Search the web for the latest open-source local LLM breakthroughs and compare the top contenders.">
-                    开源 LLM 前沿
+                    Open-Source LLM Frontier
                 </button>
                 <button type="button" class="quest-chip" data-prompt="Take me on a surprise expedition to an unusual corner of science or history on Wikipedia, and give me 3 wild rabbit holes to follow.">
-                    随机兔子洞
+                    Random Rabbit Hole
                 </button>
             </div>
         </section>
@@ -1209,21 +1209,21 @@
             <aside class="sidebar-panel">
                 <div class="side-card">
                     <div class="side-title">
-                        <span>探险小径</span>
-                        <span id="step-count" style="font-size: 0.78rem; color: var(--text-muted);">0 步</span>
+                        <span>Expedition Trail</span>
+                        <span id="step-count" style="font-size: 0.78rem; color: var(--text-muted);">0 steps</span>
                     </div>
                     <div class="trail-list" id="trail-list">
-                        <div class="empty-hint">您的旅程节点将显示在这里。</div>
+                        <div class="empty-hint">Your journey nodes will appear here.</div>
                     </div>
                 </div>
 
                 <div class="side-card">
                     <div class="side-title">
-                        <span>实时页面检查器</span>
-                        <span id="inspector-host" style="font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono);">空闲</span>
+                        <span>Live Page Inspector</span>
+                        <span id="inspector-host" style="font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono);">idle</span>
                     </div>
                     <div class="inspector-box" id="inspector-box">
-                        <div class="empty-hint">点击 <strong>检查</strong> 在任何已发现的网页构件上查看提取文本和外部链接。</div>
+                        <div class="empty-hint">Click <strong>Inspect</strong> on any discovered web artifact to view extracted text &amp; outbound links.</div>
                     </div>
                 </div>
             </aside>
@@ -1234,19 +1234,19 @@
     <div class="modal-backdrop" id="settings-modal">
         <div class="modal-card">
             <div class="modal-header">
-                <h3>远征配置</h3>
+                <h3>Expedition Configuration</h3>
                 <button type="button" class="pill-btn" id="close-settings">✕</button>
             </div>
             <div class="field-group">
-                <label for="api-base-input">API 基础 URL（留空表示同源）</label>
+                <label for="api-base-input">API Base URL (leave empty for same-origin)</label>
                 <input type="text" id="api-base-input" class="field-input" placeholder="e.g. https://g4f.dev or http://localhost:8080">
             </div>
             <div class="field-group">
-                <label for="api-key-input">可选 API 密钥（Bearer 令牌）</label>
-                <input type="password" id="api-key-input" class="field-input" placeholder="g4f_...（可选）">
+                <label for="api-key-input">Optional API Key (Bearer token)</label>
+                <input type="password" id="api-key-input" class="field-input" placeholder="g4f_... (optional)">
             </div>
             <div style="display: flex; justify-content: flex-end; gap: 0.6rem;">
-                <button type="button" class="launch-btn" id="save-settings">保存配置</button>
+                <button type="button" class="launch-btn" id="save-settings">Save Config</button>
             </div>
         </div>
     </div>

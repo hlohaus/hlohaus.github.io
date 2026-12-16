@@ -46,12 +46,12 @@
     <link rel="alternate" hreflang="x-default" href="https://g4f.dev/docs/client.html">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>G4F - 客户端 API 指南 · GPT4Free 文档</title>
-  <meta name="description" content="G4F - 客户端 API 指南 — GPT4Free 文档：指南、示例和 API 参考。">
+  <title>G4F - Client API Guide · GPT4Free Docs</title>
+  <meta name="description" content="G4F - Client API Guide — GPT4Free documentation: guides, examples and API reference.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="GPT4Free Docs">
-  <meta property="og:title" content="G4F - 客户端 API 指南 · GPT4Free 文档">
-  <meta property="og:description" content="G4F - 客户端 API 指南 — GPT4Free 文档：指南、示例和 API 参考。">
+  <meta property="og:title" content="G4F - Client API Guide · GPT4Free Docs">
+  <meta property="og:description" content="G4F - Client API Guide — GPT4Free documentation: guides, examples and API reference.">
   <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0a0a0b">
@@ -68,24 +68,24 @@
   <script src="/dist/js/framework.js" defer></script>
 </head>
 <body class="translate docs">
-<a class="skip-link" href="#main">跳转到内容</a>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header is-solid">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="GPT4Free 首页"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
-    <nav class="nav" id="site-nav" aria-label="主页">
+    <a class="brand" href="/" aria-label="GPT4Free home"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/chat/">聊天</a>
       <a href="/docs/">文档</a>
       <a href="/docs/ready_to_use.html">API</a>
-      <a href="/home.html">工具</a>
+      <a href="/home.html">Tools</a>
       <a href="/apps/">应用</a>
       <a href="/community.html">社区</a>
     </nav>
     <div class="header-actions">
-      <a class="icon-btn" href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener" aria-label="GitHub 上的 GPT4Free"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg></a>
-      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换颜色主题"><svg class="i-moon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15 10.6A6.3 6.3 0 0 1 7.4 3a6.3 6.3 0 1 0 7.6 7.6Z"/></svg><svg class="i-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 1.8v1.6M9 14.6v1.6M1.8 9h1.6M14.6 9h1.6M3.9 3.9 5 5M13 13l1.1 1.1M3.9 14.1 5 13M13 5l1.1-1.1"/></svg></button>
-      <a class="btn btn-ghost btn-sm" href="/members.html">登录</a>
-      <a class="btn btn-primary btn-sm" href="/chat/">打开聊天</a>
-      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="菜单"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg></button>
+      <a class="icon-btn" href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener" aria-label="GPT4Free on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg></a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme"><svg class="i-moon" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15 10.6A6.3 6.3 0 0 1 7.4 3a6.3 6.3 0 1 0 7.6 7.6Z"/></svg><svg class="i-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M9 1.8v1.6M9 14.6v1.6M1.8 9h1.6M14.6 9h1.6M3.9 3.9 5 5M13 13l1.1 1.1M3.9 14.1 5 13M13 5l1.1-1.1"/></svg></button>
+      <a class="btn btn-ghost btn-sm" href="/members.html">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="/chat/">Open chat</a>
+      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12"/></svg></button>
     </div>
   </div>
 </header>
@@ -97,7 +97,7 @@
           <h2>Get started</h2>
           <ul>
             <li><a href="/docs/">Overview</a></li>
-            <li><a href="/docs/ready_to_use.html">托管端点</a></li>
+            <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
             <li><a href="/docs/requirements.html">Requirements</a></li>
             <li><a href="/docs/git.html">Install from Git</a></li>
             <li><a href="/docs/docker.html">Docker</a></li>
@@ -108,9 +108,9 @@
         <div class="docs-nav-group">
           <h2>Clients</h2>
           <ul>
-            <li><a href="/docs/client.html">Python 客户端</a></li>
+            <li><a href="/docs/client.html">Python client</a></li>
             <li><a href="/docs/async_client.html">Async client</a></li>
-            <li><a href="/docs/client_js.html">JavaScript 客户端</a></li>
+            <li><a href="/docs/client_js.html">JavaScript client</a></li>
             <li><a href="/docs/client_cli.html">Command line</a></li>
             <li><a href="/docs/requests.html">HTTP requests</a></li>
             <li><a href="/docs/interference-api.html">Inference API</a></li>
@@ -156,7 +156,7 @@
           </ul>
         </div>
         <div class="docs-nav-group">
-          <h2>参考</h2>
+          <h2>Reference</h2>
           <ul>
             <li><a href="/docs/backend_api_documentation.html">Backend API</a></li>
             <li><a href="/docs/api-route.html">API route</a></li>
@@ -172,7 +172,7 @@
   </aside>
   <main id="main" class="docs-main">
     <article class="prose docs-article" id="docs-article">
-<h2>G4F - Client API Guide</h2>
+<h2>G4F - 客户端 API 指南</h2>
 <h2>Table of Contents</h2>
 <ul>
 <li><a href="#introduction">Introduction</a></li>
@@ -204,15 +204,15 @@
 <p><strong>Old Import:</strong></p>
 <div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">openai</span> <span class="pl-k">import</span> <span class="pl-v">OpenAI</span></pre></div>
 <p><strong>New Import:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span> <span class="pl-k">as</span> <span class="pl-v">OpenAI</span></pre></div>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span> <span class="pl-k">as</span> <span class="pl-v">OpenAI</span></pre></div>
 <p>The G4F Client preserves the same familiar API interface as OpenAI, ensuring a smooth transition process.</p>
 <hr>
 <h2>Initializing the Client</h2>
 <p>To utilize the G4F Client, create a new instance. <strong>Below is an example showcasing custom providers:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-v">提供商</span> <span class="pl-k">import</span> <span class="pl-v">BingCreateImages</span>, <span class="pl-v">OpenaiChat</span>, <span class="pl-v">Gemini</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>(
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(
     <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">OpenaiChat</span>,
     <span class="pl-s1">image_provider</span><span class="pl-c1">=</span><span class="pl-v">Gemini</span>,
     <span class="pl-c"># Add any other necessary parameters</span>
@@ -239,9 +239,9 @@
 <p>You can adjust these parameters based on your specific needs.</p>
 <h2>Configuration</h2>
 <p><strong>You can set an <code class="notranslate">api_key</code> for your provider in the client and define a proxy for all outgoing requests:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>(
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(
     <span class="pl-s1">api_key</span><span class="pl-c1">=</span><span class="pl-s">"your_api_key_here"</span>,
     <span class="pl-s1">proxies</span><span class="pl-c1">=</span><span class="pl-s">"http://user:pass@host"</span>,
     <span class="pl-c"># Add any other necessary parameters</span>
@@ -270,7 +270,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
 <em>(Optional)</em> Specifies the backend provider for the API. Examples include <code class="notranslate">g4f.Provider.Blackbox</code> or <code class="notranslate">g4f.Provider.OpenaiChat</code>. Each provider may support a different subset of models and features, so select one that matches your requirements.</p>
 </li>
 <li>
-<p><strong><code class="notranslate">网页搜索</code></strong> (Optional):<br>
+<p><strong><code class="notranslate">web_search</code></strong> (Optional):<br>
 Boolean flag indicating whether to enable internet-based search capabilities. This is useful for obtaining real-time or specific details not included in the model’s training data.</p>
 </li>
 </ul>
@@ -278,9 +278,9 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <h2>Usage Examples</h2>
 <h3>Text Completions</h3>
 <p><strong>Generate text completions using the <code class="notranslate">ChatCompletions</code> endpoint:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"gpt-4o-mini"</span>,
@@ -295,9 +295,9 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <span class="pl-en">print</span>(<span class="pl-s1">response</span>.<span class="pl-c1">choices</span>[<span class="pl-c1">0</span>].<span class="pl-c1">message</span>.<span class="pl-c1">content</span>)</pre></div>
 <h3>Streaming Completions</h3>
 <p><strong>Process responses incrementally as they are generated:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-s1">stream</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"gpt-4"</span>,
@@ -319,16 +319,16 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">import</span> <span class="pl-s1">g4f</span>
 <span class="pl-k">import</span> <span class="pl-s1">请求</span>
 
-<span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-v">提供商</span>.<span class="pl-v">GeminiPro</span> <span class="pl-k">import</span> <span class="pl-v">GeminiPro</span>
 
 <span class="pl-c"># Initialize the GPT client with the desired provider and api key</span>
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>(
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(
     <span class="pl-s1">api_key</span><span class="pl-c1">=</span><span class="pl-s">"your_api_key_here"</span>,
     <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">GeminiPro</span>
 )
 
-<span class="pl-s1">图像</span> <span class="pl-c1">=</span> <span class="pl-s1">请求</span>.<span class="pl-c1">get</span>(<span class="pl-s">"https://raw.githubusercontent.com/xtekky/gpt4free/refs/heads/main/docs/images/cat.jpeg"</span>, <span class="pl-s1">stream</span><span class="pl-c1">=</span><span class="pl-c1">True</span>).<span class="pl-c1">raw</span>
+<span class="pl-s1">image</span> <span class="pl-c1">=</span> <span class="pl-s1">请求</span>.<span class="pl-c1">get</span>(<span class="pl-s">"https://raw.githubusercontent.com/xtekky/gpt4free/refs/heads/main/docs/images/cat.jpeg"</span>, <span class="pl-s1">stream</span><span class="pl-c1">=</span><span class="pl-c1">True</span>).<span class="pl-c1">raw</span>
 <span class="pl-c"># Or: image = open("docs/images/cat.jpeg", "rb")</span>
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
@@ -339,7 +339,7 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
             <span class="pl-s">"content"</span>: <span class="pl-s">"What's in this image?"</span>
         }
     ],
-    <span class="pl-s1">图像</span><span class="pl-c1">=</span><span class="pl-s1">图像</span>
+    <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s1">image</span>
     <span class="pl-c"># Add any other necessary parameters</span>
 )
 
@@ -353,9 +353,9 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <li><strong>"b64_json":</strong> Returns the image as a base64-encoded JSON string.</li>
 </ul>
 <p><strong>Generate images using a specified prompt:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">generate</span>(
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux"</span>,
@@ -368,9 +368,9 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 
 <span class="pl-en">print</span>(<span class="pl-s">f"Generated image URL: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">image_url</span><span class="pl-kos">}</span></span>"</span>)</pre></div>
 <h4>Base64 Response Format</h4>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">generate</span>(
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux"</span>,
@@ -383,15 +383,15 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <span class="pl-en">print</span>(<span class="pl-s1">base64_text</span>)</pre></div>
 <h3>Creating Image Variations</h3>
 <p><strong>Create variations of an existing image:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-v">提供商</span> <span class="pl-k">import</span> <span class="pl-v">OpenaiChat</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>(
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(
     <span class="pl-s1">image_provider</span><span class="pl-c1">=</span><span class="pl-v">OpenaiChat</span>
 )
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-    <span class="pl-s1">图像</span><span class="pl-c1">=</span><span class="pl-en">open</span>(<span class="pl-s">"docs/images/cat.jpg"</span>, <span class="pl-s">"rb"</span>),
+    <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">open</span>(<span class="pl-s">"docs/images/cat.jpg"</span>, <span class="pl-s">"rb"</span>),
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"dall-e-3"</span>,
     <span class="pl-c"># Add any other necessary parameters</span>
 )
@@ -410,11 +410,11 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 <li><code class="notranslate">assistant</code>: Responses from the AI</li>
 </ul>
 <p><strong>The following example demonstrates how to implement conversation memory with the G4F:</strong></p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
 <span class="pl-k">class</span> <span class="pl-v">Conversation</span>:
     <span class="pl-k">def</span> <span class="pl-en">__init__</span>(<span class="pl-s1">self</span>):
-        <span class="pl-s1">self</span>.<span class="pl-c1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+        <span class="pl-s1">self</span>.<span class="pl-c1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
         <span class="pl-s1">self</span>.<span class="pl-c1">history</span> <span class="pl-c1">=</span> [
             {
                 <span class="pl-s">"role"</span>: <span class="pl-s">"system"</span>,
@@ -436,7 +436,7 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
         <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">self</span>.<span class="pl-c1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
             <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"gpt-4o-mini"</span>,
             <span class="pl-s1">条消息</span><span class="pl-c1">=</span><span class="pl-s1">self</span>.<span class="pl-c1">history</span>,
-            <span class="pl-s1">网页搜索</span><span class="pl-c1">=</span><span class="pl-c1">False</span>
+            <span class="pl-s1">web_search</span><span class="pl-c1">=</span><span class="pl-c1">False</span>
         )
         
         <span class="pl-c"># Add AI response to history</span>
@@ -480,11 +480,11 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 The conversation history grows with each interaction. For long conversations, you might want to implement a method to limit the history size or clear old messages to manage token usage.</p>
 <hr>
 <h2>Search Tool Support</h2>
-<p>The <strong>Search Tool Support</strong> feature enables triggering a web search during chat completions. This is useful for retrieving real-time or specific data, offering a more flexible solution than <code class="notranslate">网页搜索</code>.</p>
+<p>The <strong>Search Tool Support</strong> feature enables triggering a web search during chat completions. This is useful for retrieving real-time or specific data, offering a more flexible solution than <code class="notranslate">web_search</code>.</p>
 <p><strong>Example Usage</strong>:</p>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-s1">tool_calls</span> <span class="pl-c1">=</span> [
     {
@@ -523,20 +523,20 @@ The conversation history grows with each interaction. For long conversations, yo
 </ul>
 <p><strong>Advantages of Search Tool Support:</strong></p>
 <ul>
-<li>Works with any provider, irrespective of <code class="notranslate">网页搜索</code> support.</li>
+<li>Works with any provider, irrespective of <code class="notranslate">web_search</code> support.</li>
 <li>Offers more customization and control over the search process.</li>
 <li>Bypasses provider-specific limitations.</li>
 </ul>
 <hr>
 <h3>Using a List of Providers with RetryProvider</h3>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-v">提供商</span> <span class="pl-k">import</span> <span class="pl-v">RetryProvider</span>, <span class="pl-v">Phind</span>, <span class="pl-v">FreeChatgpt</span>, <span class="pl-v">Liaobots</span>
 <span class="pl-k">import</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">debug</span>
 
 <span class="pl-s1">g4f</span>.<span class="pl-c1">debug</span>.<span class="pl-c1">logging</span> <span class="pl-c1">=</span> <span class="pl-c1">True</span>
 <span class="pl-s1">g4f</span>.<span class="pl-c1">debug</span>.<span class="pl-c1">version_check</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
 
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>(
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(
     <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-en">RetryProvider</span>([<span class="pl-v">Phind</span>, <span class="pl-v">FreeChatgpt</span>, <span class="pl-v">Liaobots</span>], <span class="pl-s1">shuffle</span><span class="pl-c1">=</span><span class="pl-c1">False</span>)
 )
 
@@ -554,10 +554,10 @@ The conversation history grows with each interaction. For long conversations, yo
 <h2>Command-line Chat Program</h2>
 <p><strong>Here's an example of a simple command-line chat program using the G4F Client:</strong></p>
 <div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">import</span> <span class="pl-s1">g4f</span>
-<span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">客户端</span>
+<span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
 <span class="pl-c"># Initialize the GPT client with the desired provider</span>
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">客户端</span>()
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
 
 <span class="pl-c"># Initialize an empty conversation history</span>
 <span class="pl-s1">条消息</span> <span class="pl-c1">=</span> []
@@ -609,45 +609,45 @@ The conversation history grows with each interaction. For long conversations, yo
     <div class="footer-grid">
       <div>
         <a class="brand" href="/"><img src="/dist/img/g4f.svg" alt="" width="24" height="24" loading="lazy"><span>GPT4Free</span></a>
-        <p class="footer-note">一个开源项目，通过一个免费的、兼容 OpenAI 的接口让 AI 模型触手可及。与 OpenAI 无关联。</p>
+        <p class="footer-note">An open-source project that makes AI models reachable through one free, OpenAI-compatible interface. Not affiliated with OpenAI.</p>
       </div>
       <div>
-        <h2>产品</h2>
+        <h2>Product</h2>
         <ul>
           <li><a href="/chat/">聊天</a></li>
           <li><a href="/playground/">实验室</a></li>
-          <li><a href="/search.html">搜索</a></li>
-          <li><a href="/home.html">工具</a></li>
+          <li><a href="/search.html">Search</a></li>
+          <li><a href="/home.html">Tools</a></li>
           <li><a href="/apps/">应用</a></li>
           <li><a href="/#download">下载</a></li>
         </ul>
       </div>
       <div>
-        <h2>开发者</h2>
+        <h2>Developers</h2>
         <ul>
           <li><a href="/docs/">文档</a></li>
-          <li><a href="/docs/ready_to_use.html">托管端点</a></li>
-          <li><a href="/api-docs.html">API 参考</a></li>
+          <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
+          <li><a href="/api-docs.html">API reference</a></li>
           <li><a href="/docs/providers/">提供商</a></li>
-          <li><a href="/status.html">状态</a></li>
-          <li><a href="/stats.html">使用统计</a></li>
+          <li><a href="/status.html">Status</a></li>
+          <li><a href="/stats.html">Usage stats</a></li>
         </ul>
       </div>
       <div>
-        <h2>项目</h2>
+        <h2>Project</h2>
         <ul>
           <li><a href="/manifesto.html">宣言</a></li>
           <li><a href="/community.html">社区</a></li>
           <li><a href="/members.html">成员</a></li>
-          <li><a href="/transparency.html">透明度</a></li>
+          <li><a href="/transparency.html">Transparency</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free 贡献者</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">隐私</a><a href="/terms.html">条款</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">站点源码</a></span>
+      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">隐私</a><a href="/terms.html">条款</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
     </div>
   </div>
 </footer>

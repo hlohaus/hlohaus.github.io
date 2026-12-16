@@ -62,15 +62,15 @@
       meta-delivered policies.
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://g4f.dev https://cdn.jsdelivr.net https://esm.run https://js.puter.com https://www.youtube.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: blob: https://g4f.dev https: http://localhost:* http://127.0.0.1:*; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https: wss: blob: https://g4f.dev data: http://localhost:* http://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*; media-src 'self' data: blob: https: http://localhost:* http://127.0.0.1:*; frame-src 'self' data: blob: https://g4f.dev https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob: https://g4f.dev; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
     -->
-    <title>聊天 · GPT4Free</title>
-    <meta name="description" content="一个免费 AI 聊天，汇集多种模型和提供商：可切换模型、附加文件和图片、使用语音，并将对话保存在你的设备上。" />
-    <meta property="og:title" content="聊天 · GPT4Free" />
-    <meta property="og:description" content="一个免费 AI 聊天，汇集多种模型和提供商。除非开启同步，对话会保留在你的设备上。" />
+    <title>Chat · GPT4Free</title>
+    <meta name="description" content="A free AI chat with many models and providers in one place: switch models, attach files and images, use voice, and keep conversations on your device." />
+    <meta property="og:title" content="Chat · GPT4Free" />
+    <meta property="og:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
     <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="聊天 · GPT4Free" />
-    <meta name="twitter:description" content="一个免费 AI 聊天，汇集多种模型和提供商。除非开启同步，对话会保留在你的设备上。" />
+    <meta name="twitter:title" content="Chat · GPT4Free" />
+    <meta name="twitter:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
     <meta name="twitter:image" content="https://g4f.dev/dist/img/og-image.png" />
 
     <!-- Canonical URL to avoid duplicate content issues -->
@@ -293,19 +293,19 @@
 
     <div class="container">
         <a href="/chat/sr.html" class="hidden">打开屏幕阅读器优化版本</a>
-        <aside class="sidebar" aria-label="主侧边栏导航">
+        <aside class="sidebar" aria-label="Primary sidebar navigation">
             <div class="sidebar-container">
                 <header class="sidebar-header">
-                    <h1 class="sidebar-logo"><a href="/" class="notranslate" aria-label="GPT4Free 首页">GPT4Free</a></h1>
-                    <button class="mobile-sidebar-toggle" aria-label="切换侧边栏菜单">
+                    <h1 class="sidebar-logo"><a href="/" class="notranslate" aria-label="GPT4Free home">GPT4Free</a></h1>
+                    <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
                 </header>
-                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="用户等级与用量信息">
+                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="User tier and usage info">
                     <div class="tier-row">
                         <div class="tier-badge">
                             <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span id="user-tier-text" class="notranslate">访客</span>
+                            <span id="user-tier-text" class="notranslate">Guest</span>
                         </div>
                         <a id="sidebar-login-btn" class="tier-auth-btn" href="#login" title="登录到会员区域">
                             <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
@@ -322,49 +322,49 @@
                         <span id="cake-credits-text" class="notranslate" title="通过烘焙工作证明蛋糕赚取的积分"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i> -</span>
                     </div>
                 </div>
-                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord 免费套餐升级">
+                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord free tier upgrade">
                     <div class="discord-upgrade-banner-header">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
-                        <span>解锁免费套餐</span>
+                        <span>Unlock Free tier</span>
                     </div>
-                    <p id="discord-upgrade-text">连接 Discord 并加入 G4F 支持服务器，立即升级。</p>
+                    <p id="discord-upgrade-text">Connect Discord and join the G4F support server to upgrade instantly.</p>
                     <div class="discord-upgrade-banner-actions">
                         <a id="discord-connect-link" class="discord-upgrade-link" href="#" rel="noopener">
-                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> 连接
+                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connect
                         </a>
                         <a id="discord-join-link" class="discord-upgrade-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> 加入
+                            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Join
                         </a>
                         <button id="discord-verify-btn" class="discord-upgrade-link" type="button">
-                            <i class="fa-solid fa-check" aria-hidden="true"></i> 验证
+                            <i class="fa-solid fa-check" aria-hidden="true"></i> Verify
                         </button>
                     </div>
                 </div>
-                <nav class="top" aria-label="会话操作">
-                    <button class="new_convo" aria-label="开始新对话">
+                <nav class="top" aria-label="Conversation actions">
+                    <button class="new_convo" aria-label="Start a new conversation">
                         <i class="fa-regular fa-plus" aria-hidden="true"></i>
                         <span>新对话</span>
                     </button>
-                    <button class="new_convo private_conversation" aria-label="开始私人对话">
+                    <button class="new_convo private_conversation" aria-label="Start a private conversation">
                         <i class="fa-solid fa-user-secret" aria-hidden="true"></i>
                         <span>私人的对话</span>
                     </button>
-                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="对话列表"></div>
+                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="List of conversations"></div>
                 </nav>
-                <section class="addon-panel" aria-label="附加功能和选项">
+                <section class="addon-panel" aria-label="Addon features and options">
                     <div class="addon-panel-header">
                         <h2 class="addon-panel-title" data-translate="true">插件</h2>
                         <button type="button" class="addon-panel-toggle" id="addon-panel-toggle"
-                            aria-controls="addon-panel" aria-expanded="true" aria-label="隐藏插件" title="隐藏插件">⌃</button>
+                            aria-controls="addon-panel" aria-expanded="true" aria-label="Hide addons" title="Hide addons">⌃</button>
                     </div>
                     <div id="addon-panel" class="addon-panel-items"></div>
                 </section>
-                <section class="bottom_buttons" aria-label="支持与链接">
-                    <button onclick="open_settings();" aria-label="打开设置">
+                <section class="bottom_buttons" aria-label="Support and links">
+                    <button onclick="open_settings();" aria-label="Open settings">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
                         <span>设置</span>
                     </button>
-                    <div class="info" role="region" aria-label="Discord 支持">
+                    <div class="info" role="region" aria-label="Support Discord">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
                         <span class="convo-title">
                             <a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer" class="notranslate">Discord support</a>
@@ -377,7 +377,7 @@
                             <a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener noreferrer" class="notranslate">GitHub repository</a>
                         </span>
                     </div>
-                    <div class="info" role="region" aria-label="法律信息">
+                    <div class="info" role="region" aria-label="Legal information">
                         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.75 13.25 3.5v4.25c0 3.1-2.2 5.45-5.25 6.5-3.05-1.05-5.25-3.4-5.25-6.5V3.5Z"/></svg>
                         <span class="convo-title">
                             <a href="/privacy.html" target="_blank" rel="noopener noreferrer" data-translate="true">隐私</a> ·
@@ -389,15 +389,15 @@
         </aside>
 
         <!-- Settings panel -->
-        <section class="settings hidden" aria-label="应用程序设置" tabindex="-1">
+        <section class="settings hidden" aria-label="Application Settings" tabindex="-1">
             <div class="paper">
                 <header class="settings-top-bar">
-                    <button class="settings-back-button" onclick="open_settings();" aria-label="返回主界面">
+                    <button class="settings-back-button" onclick="open_settings();" aria-label="Back to main interface">
                         <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                     </button>
                      <h2>设置</h2>
                 </header>
-                <nav class="settings-tabs" role="tablist" aria-label="设置分类">
+                <nav class="settings-tabs" role="tablist" aria-label="Settings categories">
                     <button class="settings-tab active" data-tab="general" role="tab" aria-selected="true" aria-controls="tab-general">
                         <i class="fa-solid fa-sliders" aria-hidden="true"></i>
                         <span>常规</span>
@@ -444,13 +444,13 @@
                   </div>
                   <div class="field row box">
                       <label for="reasoningEffort" class="label">推理努力程度</label>
-                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="模型在回答前进行推理的程度">
+                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="How much the model reasons before answering">
                           <option value="">默认</option>
                           <option value="none">无</option>
                           <option value="low">低</option>
                           <option value="medium">中</option>
                           <option value="high">高</option>
-                          <option value="xhigh">超高</option>
+                          <option value="xhigh">Extra high</option>
                       </select>
                   </div>
                   <div class="field">
@@ -461,7 +461,7 @@
                   <div class="field">
                       <span class="label">统计字数和令牌</span>
                       <input type="checkbox" id="countTokens" checked />
-                      <label for="countTokens" class="toogle" title="启用字数和预估 Token 计数"></label>
+                      <label for="countTokens" class="toogle" title="Enable word and estimated token counting"></label>
                   </div>
                   <div class="field">
                       <span class="label">下载生成的媒体</span>
@@ -479,7 +479,7 @@
                       <label for="automaticOrientation" class="toogle" title="自动调整生成媒体的方向"></label>
                   </div>
                   <div class="field box">
-                      <label for="userInput-height" class="label" title="设置输入框自动增高时的最大高度">输入框最大高度 (px)</label>
+                      <label for="userInput-height" class="label" title="Set maximum height of the input box as it grows">Input Max Height (px)</label>
                       <input type="number" id="userInput-height" value="200" min="100" max="500" />
                   </div>
                   <div class="field box">
@@ -498,32 +498,32 @@
                       <label for="hide-systemPrompt" class="toogle" title="在手机上隐藏系统提示以获得更多空间"></label>
                   </div>
                   <div class="bottom_buttons">
-                      <button type="button" onclick="delete_conversations()" aria-label="清除所有对话">
+                      <button type="button" onclick="delete_conversations()" aria-label="Clear all conversations">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>清除对话</span>
                       </button>
-                      <button type="button" onclick="save_storage()" aria-label="导出对话">
+                      <button type="button" onclick="save_storage()" aria-label="Export conversations">
                           <i class="fa-solid fa-download" aria-hidden="true"></i>
                           <span>导出对话</span>
                       </button>
-                      <button type="button" onclick="open_chat_transfer()" aria-label="导入或导出 ChatGPT、Gemini 和 Google 的聊天">
+                      <button type="button" onclick="open_chat_transfer()" aria-label="Import or export chats from ChatGPT, Gemini and Google">
                           <i class="fa-solid fa-right-left" aria-hidden="true"></i>
-                          <span>导入 / 导出聊天</span>
+                          <span>Import / Export Chats</span>
                       </button>
-                      <button type="button" onclick="save_storage(true)" aria-label="导出设置">
+                      <button type="button" onclick="save_storage(true)" aria-label="Export settings">
                           <i class="fa-solid fa-pencil" aria-hidden="true"></i>
                           <span>导出设置</span>
                       </button>
-                      <button type="button" onclick="open_language_selection();" aria-label="打开语言选择">
+                      <button type="button" onclick="open_language_selection();" aria-label="Open language selection">
                           <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                          <span>语言选择</span>
+                          <span>Language Selection</span>
                       </button>
                       <button type="button" onclick="this.querySelector('.fa-spin').classList.remove('hidden'); framework.translateAll().then(() => {this.querySelector('.fa-spin').classList.add('hidden')}).catch(() => {this.querySelector('.fa-spin').classList.add('hidden')})" aria-label="Translate user interface">
                           <i class="fa-solid fa-language" aria-hidden="true"></i>
                           <span>翻译界面</span>
                           <i class="fas fa-spinner fa-spin hidden" aria-hidden="true"></i>
                       </button>
-                      <button type="button" onclick="framework.deleteAllTranslations() && window.location.reload()" aria-label="删除翻译">
+                      <button type="button" onclick="framework.deleteAllTranslations() && window.location.reload()" aria-label="Delete translations">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>删除翻译</span>
                       </button>
@@ -591,7 +591,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                   <div class="field mcp-section">
                       <div class="mcp-header">
                           <span class="label">MCP 服务器</span>
-                          <button type="button" id="add-mcp-server-btn" aria-label="添加 MCP 服务器" title="添加新的 MCP 服务器">
+                          <button type="button" id="add-mcp-server-btn" aria-label="Add MCP Server" title="添加新的 MCP 服务器">
                               <i class="fa-solid fa-plus"></i>
                           </button>
                       </div>
@@ -602,7 +602,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                   <div class="field mcp-section">
                       <div class="mcp-header">
                           <span class="label">MCP 工具</span>
-                          <button type="button" id="refresh-mcp-tools-btn" aria-label="刷新工具" title="从 MCP 服务器刷新工具">
+                          <button type="button" id="refresh-mcp-tools-btn" aria-label="Refresh Tools" title="从 MCP 服务器刷新工具">
                               <i class="fa-solid fa-sync"></i>
                           </button>
                       </div>
@@ -613,7 +613,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                   <div class="field mcp-section">
                       <div class="mcp-header">
                           <span class="label">PA 提供商</span>
-                          <button type="button" id="refresh-pa-providers-btn" aria-label="刷新 PA 提供商" title="从工作区刷新 PA 提供商">
+                          <button type="button" id="refresh-pa-providers-btn" aria-label="Refresh PA Providers" title="从工作区刷新 PA 提供商">
                               <i class="fa-solid fa-sync"></i>
                           </button>
                       </div>
@@ -680,9 +680,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         </section>
 
         <!-- Provider forms container -->
-        <section class="provider_forms hidden" aria-label="提供商表单">
+        <section class="provider_forms hidden" aria-label="Provider forms">
             <div class="bottom_buttons">
-                <button id="close_provider_forms" type="button" aria-label="关闭提供商表单">
+                <button id="close_provider_forms" type="button" aria-label="Close provider forms">
                     <i class="fa-regular fa-circle-xmark" aria-hidden="true"></i>
                     <span>关闭</span>
                 </button>
@@ -690,13 +690,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         </section>
 
         <!-- Main chat container -->
-        <main class="chat-container" role="main" aria-label="聊天对话">
+        <main class="chat-container" role="main" aria-label="Chat conversation">
             <header class="chat-top-panel">
-                <button class="mobile-sidebar-toggle" aria-label="切换侧边栏菜单">
+                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">新对话</h2>
-                <button class="new_convo_icon" aria-label="开始新对话">
+                <button class="new_convo_icon" aria-label="Start new conversation">
                     <i class="fa-regular fa-plus" aria-hidden="true"></i>
                 </button>
                 <button class="show_log hidden" aria-label="显示日志">
@@ -719,32 +719,32 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             <label for="chatPrompt" class="sr-only">系统提示文本区域</label>
             <textarea id="chatPrompt" class="box" placeholder="系统提示" aria-multiline="true" rows="3"></textarea>
 
-            <button class="slide-header" type="button" aria-label="隐藏系统提示词" aria-expanded="true">
+            <button class="slide-header" type="button" aria-label="Hide system prompt" aria-expanded="true">
                 <i class="fa-solid fa-angles-up" aria-hidden="true"></i>
             </button>
 
-            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="对话内容">
-                <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" type="button" aria-label="滚动到底部">
+            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Conversation content">
+                <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" type="button" aria-label="Scroll to bottom">
                     <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
                 </button>
             </section>
 
             <footer class="chat-footer">
-                <div class="chat-toolbar" role="region" aria-label="聊天控制">
+                <div class="chat-toolbar" role="region" aria-label="Chat controls">
                     <div id="input-count" class="">
-                        <button class="hide-input" aria-label="隐藏输入">
+                        <button class="hide-input" aria-label="Hide input">
                             <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
                         </button>
                         <label for="agree" class="text" onclick="this.innerText='';"></label>
                     </div>
                     <div class="stop_generating stop_generating-hidden" role="region" aria-live="assertive">
-                        <button id="cancelButton" aria-label="停止生成回复">
+                        <button id="cancelButton" aria-label="Stop generating response">
                             <span>停止生成</span>
                             <i class="fa-solid fa-stop" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="regenerate" role="region" aria-live="polite">
-                        <button id="regenerateButton" aria-label="重新生成上一条回复">
+                        <button id="regenerateButton" aria-label="Regenerate last response">
                             <span>重新生成</span>
                             <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                         </button>
@@ -755,7 +755,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <div id="media-select" class="media-select hidden" aria-label="媒体输入选项" role="group">
+                <div id="media-select" class="media-select hidden" aria-label="Media input options" role="group">
                     <label class="image-select" for="image" title="选择图片文件">
                         <input
                           type="file"
@@ -763,7 +763,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           name="image"
                           accept="image/*"
                           required
-                          aria-label="选择图片文件"
+                          aria-label="Select an image file"
                         />
                         <i class="fa-regular fa-image" aria-hidden="true"></i>
                     </label>
@@ -775,7 +775,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           accept="image/*"
                           capture="camera"
                           required
-                          aria-label="使用相机拍照"
+                          aria-label="Capture a photo using camera"
                         />
                         <i class="fa-solid fa-camera" aria-hidden="true"></i>
                     </label>
@@ -786,12 +786,12 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <button class="add-link" type="button" title="添加链接" aria-label="添加链接">
                         <i class="fa-solid fa-link" aria-hidden="true"></i>
                     </button>
-                    <button class="close" type="button" aria-label="关闭媒体选择器">
+                    <button class="close" type="button" aria-label="Close media selector">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
 
-                <section class="user-input" role="region" aria-label="用户输入区域">
+                <section class="user-input" role="region" aria-label="User input area">
                     <div class="input-area">
                         <a id="download" aria-hidden="true"></a><!-- Download Button -->
 
@@ -834,13 +834,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                             <i class="fa-solid fa-code" aria-hidden="true"></i>
                         </button>
 
-                        <div class="send-buttons" role="group" aria-label="发送消息按钮">
-                            <button id="addButton" aria-label="添加消息" type="button">
+                        <div class="send-buttons" role="group" aria-label="Send message buttons">
+                            <button id="addButton" aria-label="Add message" type="button">
                                 <i class="fa-solid fa-square-plus" aria-hidden="true"></i>
                                 <span>添加</span>
                             </button>
 
-                            <button id="sendButton" aria-label="发送消息" type="submit">
+                            <button id="sendButton" aria-label="Send message" type="submit">
                                 <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
                                 <span>发送</span>
                             </button>
@@ -848,61 +848,61 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     </div>
                 </section>
 
-                <nav class="chat-buttons" role="navigation" aria-label="聊天选项">
+                <nav class="chat-buttons" role="navigation" aria-label="Chat options">
                     <div class="field chat-tools-field">
                         <button id="chat-tools-button" class="chat-tools-trigger" type="button"
                             aria-haspopup="true" aria-expanded="false" aria-controls="chat-tools-menu"
-                            aria-label="打开聊天工具" title="聊天工具">
+                            aria-label="Open chat tools" title="Chat tools">
                             <i class="fa-solid fa-sliders" aria-hidden="true"></i>
                             <span id="chat-tools-badge" class="chat-tools-badge hidden" aria-hidden="true">0</span>
                         </button>
                         <div id="chat-tools-menu" class="chat-tools-menu hidden" role="menu"
-                            aria-label="聊天工具" aria-labelledby="chat-tools-button">
-                            <div class="chat-tools-menu-title" data-translate="true">聊天工具</div>
+                            aria-label="Chat tools" aria-labelledby="chat-tools-button">
+                            <div class="chat-tools-menu-title" data-translate="true">Chat tools</div>
                             <button id="search" class="chat-tools-item" type="button" role="menuitemcheckbox"
-                                aria-checked="false" title="为回答添加最新网页结果">
+                                aria-checked="false" title="Add fresh web results to the answer">
                                 <i class="fa-solid fa-globe" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <span class="chat-tools-item-label" data-translate="true">网页搜索</span>
-                                    <small class="chat-tools-item-desc" data-translate="true">让回答基于最新结果</small>
+                                    <span class="chat-tools-item-label" data-translate="true">Web search</span>
+                                    <small class="chat-tools-item-desc" data-translate="true">Ground answers in fresh results</small>
                                 </span>
-                                <span class="chat-tools-item-state">关闭</span>
+                                <span class="chat-tools-item-state">Off</span>
                             </button>
                             <button id="coding-mode" class="chat-tools-item" type="button" role="menuitemcheckbox"
-                                aria-checked="false" title="获取以代码优先、含完整代码片段的回答">
+                                aria-checked="false" title="Get code-first answers with complete snippets">
                                 <i class="fa-solid fa-code" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <span class="chat-tools-item-label" data-translate="true">代码模式</span>
-                                    <small class="chat-tools-item-desc" data-translate="true">代码优先回答，完整文件，测试</small>
+                                    <span class="chat-tools-item-label" data-translate="true">Coding mode</span>
+                                    <small class="chat-tools-item-desc" data-translate="true">Code-first answers, full files, tests</small>
                                 </span>
-                                <span class="chat-tools-item-state">关闭</span>
+                                <span class="chat-tools-item-state">Off</span>
                             </button>
                             <div class="chat-tools-row">
                                 <i class="fa-solid fa-brain" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">推理强度</label>
-                                    <small class="chat-tools-item-desc" data-translate="true">模型思考程度</small>
+                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">Reasoning effort</label>
+                                    <small class="chat-tools-item-desc" data-translate="true">How hard the model thinks</small>
                                 </span>
-                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="推理强度" title="模型在回答前进行推理的程度">
+                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="Reasoning effort" title="How much the model reasons before answering">
                                     <option value="" data-translate="true">默认</option>
                                     <option value="none" data-translate="true">无</option>
                                     <option value="low" data-translate="true">低</option>
                                     <option value="medium" data-translate="true">中</option>
                                     <option value="high" data-translate="true">高</option>
-                                    <option value="xhigh" data-translate="true">超高</option>
+                                    <option value="xhigh" data-translate="true">Extra high</option>
                                 </select>
                             </div>
                             <button id="chat-tools-manage" class="chat-tools-item" type="button" role="menuitem"
-                                title="选择模型可调用的 MCP 工具">
+                                title="Choose the MCP tools the model may call">
                                 <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <span class="chat-tools-item-label" data-translate="true">MCP 工具</span>
-                                    <small class="chat-tools-item-desc" data-translate="true">选择模型可调用的工具</small>
+                                    <span class="chat-tools-item-label" data-translate="true">MCP tools</span>
+                                    <small class="chat-tools-item-desc" data-translate="true">Choose tools the model may call</small>
                                 </span>
                                 <span id="chat-tools-mcp-state" class="chat-tools-item-state">无</span>
                                 <i class="fa-solid fa-chevron-right chat-tools-item-chevron" aria-hidden="true"></i>
                             </button>
-                            <div class="chat-tools-menu-hint" data-translate="true">工具将应用于后续消息。</div>
+                            <div class="chat-tools-menu-hint" data-translate="true">Tools apply to your next messages.</div>
                         </div>
                     </div>
                     <div class="field">
@@ -914,7 +914,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small id="modelHelp" class="sr-only">选择用于对话的AI模型。</small>
                     </div>
                     <div class="field">
-                        <button id="open_picker" type="button" aria-label="打开提供商和模型选择器" title="浏览所有提供商与模型">
+                        <button id="open_picker" type="button" aria-label="Open provider and model picker" title="浏览所有提供商与模型">
                             <i class="fa-solid fa-table-list" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -926,7 +926,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small id="providerHelp" class="sr-only">选择用于对话的AI提供商。</small>
                     </div>
                     <div class="field">
-                        <button id="pin" type="button" aria-label="置顶对话">
+                        <button id="pin" type="button" aria-label="Pin conversation">
                             <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -977,9 +977,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         </script>
 
         <!-- Logs -->
-        <section class="log hidden" aria-label="应用日志" tabindex="-1">
+        <section class="log hidden" aria-label="Application logs" tabindex="-1">
             <header class="log-top-bar">
-                <button class="log-back-button" onclick="window.hideLog();" aria-label="返回设置">
+                <button class="log-back-button" onclick="window.hideLog();" aria-label="Back to settings">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                 </button>
                 <h2>日志</h2>
@@ -998,13 +998,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             <header class="picker-header">
                 <h2 id="picker-title"><i class="fa-solid fa-table-list" aria-hidden="true"></i> 提供商与模型</h2>
                 <div class="picker-header-actions">
-                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="显示隐藏和已禁用的提供商" aria-pressed="false" title="显示隐藏和禁用的提供商">
+                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="Show hidden and disabled providers" aria-pressed="false" title="显示隐藏和禁用的提供商">
                         <i class="fa-solid fa-eye" aria-hidden="true"></i> 显示隐藏项
                     </button>
                     <button id="picker_refresh" type="button" class="picker-icon-btn" aria-label="刷新模型" title="刷新模型">
                         <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                     </button>
-                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="关闭面板" title="关闭">
+                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="Close panel" title="关闭">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
@@ -1016,20 +1016,20 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <input
                       type="text"
                       id="picker_search"
-                      placeholder="按模型名称搜索（例如 gpt-4、claude、gemini）..."
+                      placeholder="Search by model name (e.g. gpt-4, claude, gemini)..."
                       autocomplete="off"
                       autocapitalize="off"
                       autocorrect="off"
                       spellcheck="false"
-                      aria-label="搜索模型"
+                      aria-label="Search models"
                     />
-                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="清除搜索">
+                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="Clear search">
                         <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
 
-            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="按标签筛选"></div>
+            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="Filter by tags"></div>
 
             <div class="picker-body">
                 <section class="picker-providers" aria-label="提供商">
@@ -1084,7 +1084,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small data-translate="true">友好的团队更新邮件</small>
                     </button>
                 </div>
-                <social-links placement="top" aria-label="G4F 社交媒体"></social-links>
+                <social-links placement="top" aria-label="G4F social media"></social-links>
             </div>
         </div>
     </template>
