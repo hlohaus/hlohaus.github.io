@@ -46,8 +46,8 @@
     <link rel="alternate" hreflang="x-default" href="https://g4f.dev/models.html">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G4F - Models</title>
-    <meta name="description" content="Browse AI models across providers: prices, context windows, modalities and capabilities (data from models.dev)." />
+    <title>G4F - Modelle</title>
+    <meta name="description" content="KI-Modelle über Anbieter hinweg durchsuchen: Preise, Kontextfenster, Modalitäten und Fähigkeiten (Daten von models.dev)." />
     <link rel="icon" href="/dist/img/g4f.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/dist/img/g4f.svg">
     <link rel="manifest" href="/dist/img/site.webmanifest">
@@ -108,20 +108,20 @@
 </header>
 <main class="models-main">
     <h1>Modelle</h1>
-    <p class="lede">Prices, context windows and capabilities of models across providers.</p>
+    <p class="lede">Preise, Kontextfenster und Fähigkeiten von Modellen verschiedener Anbieter.</p>
     <div class="filters" role="search">
         <input type="search" id="q" placeholder="Search model, family or provider" aria-label="Modelle suchen">
-        <select id="provider" aria-label="Anbieter"><option value="">All providers</option></select>
+        <select id="provider" aria-label="Anbieter"><option value="">Alle Anbieter</option></select>
         <select id="modality" aria-label="Eingabe">
-            <option value="">Any input</option>
-            <option value="image">Image input</option>
-            <option value="audio">Audio input</option>
-            <option value="pdf">PDF input</option>
-            <option value="video">Video input</option>
+            <option value="">Alle Eingabetypen</option>
+            <option value="image">Bildeingabe</option>
+            <option value="audio">Audioeingabe</option>
+            <option value="pdf">PDF-Eingabe</option>
+            <option value="video">Videoeingabe</option>
         </select>
         <label class="chk"><input type="checkbox" id="f-tools"> Werkzeuge</label>
         <label class="chk"><input type="checkbox" id="f-reasoning"> Begründung</label>
-        <label class="chk"><input type="checkbox" id="f-open"> Open weights</label>
+        <label class="chk"><input type="checkbox" id="f-open"> Offene Gewichte</label>
         <label class="chk"><input type="checkbox" id="f-free"> Kostenlos</label>
     </div>
     <div class="summary" id="summary" aria-live="polite">Modelle werden geladen…</div>
@@ -130,16 +130,16 @@
             <thead><tr>
                 <th data-sort="name">Modell</th>
                 <th data-sort="provider">Anbieter</th>
-                <th data-sort="input" class="num">Input $/1M</th>
-                <th data-sort="output" class="num">Output $/1M</th>
-                <th data-sort="context" class="num">Context</th>
-                <th data-sort="outputLimit" class="num">Max output</th>
-                <th>Modalities</th>
-                <th>Capabilities</th>
-                <th data-sort="released">Released</th>
+                <th data-sort="input" class="num">Eingabe $/1M</th>
+                <th data-sort="output" class="num">Ausgabe $/1M</th>
+                <th data-sort="context" class="num">Kontext</th>
+                <th data-sort="outputLimit" class="num">Max. Ausgabe</th>
+                <th>Modalitäten</th>
+                <th>Fähigkeiten</th>
+                <th data-sort="released">Veröffentlicht</th>
                 <th></th>
             </tr></thead>
-            <tbody id="rows"><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+            <tbody id="rows"><tr><td colspan="10" class="state">Wird geladen…</td></tr></tbody>
         </table>
     </div>
     <button class="btn more" id="more" hidden>Show more</button>

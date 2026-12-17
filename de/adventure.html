@@ -1118,13 +1118,13 @@
             <div class="hero-eyebrow">
                 <span>Erkunden Sie das Live-Internet mit einem KI-Expeditionsführer</span>
             </div>
-            <h1 class="hero-title">Wo sollen wir heute erkunden?</h1>
+            <h1 class="hero-title">Wohin sollen wir heute erkunden?</h1>
             <p class="hero-subtitle">
                 Gib eine Neugier, eine Forschungsfrage oder eine beliebige Live-URL ein. Wechsel zwischen KI-geführten Expeditionen und klassischer Live-Websuche.
             </p>
 
             <form class="portal-card" id="adventure-form">
-                <div class="mode-tabs" role="tablist" aria-label="Exploration Mode">
+                <div class="mode-tabs" role="tablist" aria-label="Erkundungsmodus">
                     <button type="button" class="mode-tab active" id="mode-adventure-btn" data-mode="adventure" role="tab" aria-selected="true">
                         KI-Abenteuer
                     </button>
@@ -1142,21 +1142,21 @@
 
                 <div class="portal-toolbar">
                     <div class="portal-controls">
-                        <select id="persona-select" class="select-chip" title="Expedition Guide Persona">
+                        <select id="persona-select" class="select-chip" title="Expeditionsführer-Persona">
                             <option value="cartographer">Web-Kartograf</option>
                             <option value="researcher">Tiefenforscher</option>
                             <option value="storyteller">Sci-Fi-Chronist</option>
                             <option value="scout">Tech- &amp; Code-Scout</option>
                         </select>
 
-                        <select id="model-select" class="select-chip" title="AI Model">
+                        <select id="model-select" class="select-chip" title="KI-Modell">
                             <option value="auto">Modell: auto</option>
                             <option value="gpt-4o-mini">gpt-4o-mini</option>
                             <option value="deepseek-chat">deepseek-chat</option>
                             <option value="gemini-2.5-flash">gemini-2.5-flash</option>
                         </select>
 
-                        <select id="search-provider-select" class="select-chip" title="Web Search Provider">
+                        <select id="search-provider-select" class="select-chip" title="Web-Suchanbieter">
                             <option value="">Suche: Auto (Alle)</option>
                             <option value="wikipedia">Suche: Wikipedia</option>
                             <option value="hackernews">Suche: Hacker News</option>
@@ -1173,7 +1173,7 @@
                             <option value="searxng">Suche: SearXNG</option>
                         </select>
 
-                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="Use Web Search API for live sources">
+                        <button type="button" id="web-toggle" class="toggle-chip enabled" title="Web-Suche-API für aktuelle Quellen verwenden">
                             <span>Live-Web: AN</span>
                         </button>
                     </div>
@@ -1223,7 +1223,7 @@
                         <span id="inspector-host" style="font-size: 0.74rem; color: var(--text-muted); font-family: var(--font-mono);">inaktiv</span>
                     </div>
                     <div class="inspector-box" id="inspector-box">
-                        <div class="empty-hint">Klicken <strong>Inspizieren</strong> on any discovered web artifact to view extracted text &amp; outbound links.</div>
+                        <div class="empty-hint">Klicken <strong>Inspizieren</strong> auf jedem entdeckten Webartefakt, um extrahierten Text und ausgehende Links anzuzeigen.</div>
                     </div>
                 </div>
             </aside>
@@ -1234,19 +1234,19 @@
     <div class="modal-backdrop" id="settings-modal">
         <div class="modal-card">
             <div class="modal-header">
-                <h3>Expedition Configuration</h3>
+                <h3>Expedition-Konfiguration</h3>
                 <button type="button" class="pill-btn" id="close-settings">✕</button>
             </div>
             <div class="field-group">
-                <label for="api-base-input">API Base URL (leave empty for same-origin)</label>
+                <label for="api-base-input">API-Basis-URL (leer lassen für Same-Origin)</label>
                 <input type="text" id="api-base-input" class="field-input" placeholder="e.g. https://g4f.dev or http://localhost:8080">
             </div>
             <div class="field-group">
-                <label for="api-key-input">Optional API Key (Bearer token)</label>
+                <label for="api-key-input">Optionaler API-Schlüssel (Bearer-Token)</label>
                 <input type="password" id="api-key-input" class="field-input" placeholder="g4f_... (optional)">
             </div>
             <div style="display: flex; justify-content: flex-end; gap: 0.6rem;">
-                <button type="button" class="launch-btn" id="save-settings">Save Config</button>
+                <button type="button" class="launch-btn" id="save-settings">Konfiguration speichern</button>
             </div>
         </div>
     </div>

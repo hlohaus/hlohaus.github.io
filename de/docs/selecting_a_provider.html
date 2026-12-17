@@ -149,7 +149,7 @@
         <div class="docs-nav-group">
           <h2>Anbieter</h2>
           <ul>
-            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/docs/providers/">Alle Anbieter</a></li>
             <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
             <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
             <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
@@ -183,9 +183,9 @@
 <span class="pl-s1">url</span> <span class="pl-c1">=</span> <span class="pl-s">"http://localhost:1337/v1/providers"</span>
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">Anfragen</span>.<span class="pl-c1">get</span>(<span class="pl-s1">url</span>, <span class="pl-s1">headers</span><span class="pl-c1">=</span>{<span class="pl-s">"accept"</span>: <span class="pl-s">"application/json"</span>})
-<span class="pl-s1">providers</span> <span class="pl-c1">=</span> <span class="pl-s1">response</span>.<span class="pl-c1">json</span>()
+<span class="pl-s1">Anbieter</span> <span class="pl-c1">=</span> <span class="pl-s1">response</span>.<span class="pl-c1">json</span>()
 
-<span class="pl-k">for</span> <span class="pl-s1">provider</span> <span class="pl-c1">in</span> <span class="pl-s1">providers</span>:
+<span class="pl-k">for</span> <span class="pl-s1">provider</span> <span class="pl-c1">in</span> <span class="pl-s1">Anbieter</span>:
     <span class="pl-en">print</span>(<span class="pl-s">f"ID: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">provider</span>[<span class="pl-s">'id'</span>]<span class="pl-kos">}</span></span>, URL: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">provider</span>[<span class="pl-s">'url'</span>]<span class="pl-kos">}</span></span>"</span>)</pre></div>
 <h4>Example: Getting Detailed Information About a Specific Provider</h4>
 <p>Retrieve details about a specific provider, including supported models and parameters:</p>
@@ -315,20 +315,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projekt</h2>
         <ul>
           <li><a href="/manifesto.html">Manifest</a></li>
           <li><a href="/community.html">Community</a></li>
           <li><a href="/members.html">Mitglieder</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparenz</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> GPT4Free-Mitwirkende</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Website-Quellcode</a></span>
     </div>
   </div>
 </footer>

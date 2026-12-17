@@ -149,7 +149,7 @@
         <div class="docs-nav-group">
           <h2>Anbieter</h2>
           <ul>
-            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/docs/providers/">Alle Anbieter</a></li>
             <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
             <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
             <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
@@ -346,7 +346,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_openai</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">OpenaiAccount</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Change food color to green"</span>,
         <span class="pl-s1">response_format</span><span class="pl-c1">=</span><span class="pl-s">"url"</span>
@@ -355,7 +355,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_copilot</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">CopilotAccount</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Generate a variant of this image"</span>,
         <span class="pl-s1">response_format</span><span class="pl-c1">=</span><span class="pl-s">"url"</span>
@@ -377,7 +377,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_hugging_space</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">HuggingSpace</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext-dev"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Change color to black and white"</span>,
@@ -387,7 +387,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_azure</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">Azure</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Add text 'Hello World' in the center"</span>,
@@ -405,7 +405,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_pollinations</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">PollinationsAI</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Remove background"</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"kontext"</span>,
@@ -415,7 +415,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_together</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
+        <span class="pl-s1">Bild</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">Together</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext-pro"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Add nature background"</span>,
@@ -482,20 +482,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projekt</h2>
         <ul>
           <li><a href="/manifesto.html">Manifest</a></li>
           <li><a href="/community.html">Community</a></li>
           <li><a href="/members.html">Mitglieder</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparenz</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> GPT4Free-Mitwirkende</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Website-Quellcode</a></span>
     </div>
   </div>
 </footer>

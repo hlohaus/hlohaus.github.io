@@ -353,18 +353,18 @@
                 </nav>
                 <section class="addon-panel" aria-label="Addon features and options">
                     <div class="addon-panel-header">
-                        <h2 class="addon-panel-title" data-translate="true">Erweiterungen</h2>
+                        <h2 class="addon-panel-title" data-translate="true">Addons</h2>
                         <button type="button" class="addon-panel-toggle" id="addon-panel-toggle"
-                            aria-controls="addon-panel" aria-expanded="true" aria-label="Hide addons" title="Hide addons">⌃</button>
+                            aria-controls="addon-panel" aria-expanded="true" aria-label="Addons ausblenden" title="Addons ausblenden">⌃</button>
                     </div>
                     <div id="addon-panel" class="addon-panel-items"></div>
                 </section>
-                <section class="bottom_buttons" aria-label="Support and links">
-                    <button onclick="open_settings();" aria-label="Open settings">
+                <section class="bottom_buttons" aria-label="Support und Links">
+                    <button onclick="open_settings();" aria-label="Einstellungen öffnen">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
                         <span>Einstellungen</span>
                     </button>
-                    <div class="info" role="region" aria-label="Support Discord">
+                    <div class="info" role="region" aria-label="Support-Discord">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
                         <span class="convo-title">
                             <a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer" class="notranslate">Discord support</a>
@@ -377,7 +377,7 @@
                             <a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener noreferrer" class="notranslate">GitHub repository</a>
                         </span>
                     </div>
-                    <div class="info" role="region" aria-label="Legal information">
+                    <div class="info" role="region" aria-label="Rechtliche Informationen">
                         <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.75 13.25 3.5v4.25c0 3.1-2.2 5.45-5.25 6.5-3.05-1.05-5.25-3.4-5.25-6.5V3.5Z"/></svg>
                         <span class="convo-title">
                             <a href="/privacy.html" target="_blank" rel="noopener noreferrer" data-translate="true">Datenschutz</a> ·
@@ -389,10 +389,10 @@
         </aside>
 
         <!-- Settings panel -->
-        <section class="settings hidden" aria-label="Application Settings" tabindex="-1">
+        <section class="settings hidden" aria-label="Anwendungseinstellungen" tabindex="-1">
             <div class="paper">
                 <header class="settings-top-bar">
-                    <button class="settings-back-button" onclick="open_settings();" aria-label="Back to main interface">
+                    <button class="settings-back-button" onclick="open_settings();" aria-label="Zurück zur Hauptoberfläche">
                         <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                     </button>
                      <h2>Einstellungen</h2>
@@ -696,7 +696,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">Neue Konversation</h2>
-                <button class="new_convo_icon" aria-label="Start new conversation">
+                <button class="new_convo_icon" aria-label="Neues Gespräch starten">
                     <i class="fa-regular fa-plus" aria-hidden="true"></i>
                 </button>
                 <button class="show_log hidden" aria-label="Protokoll anzeigen">
@@ -719,12 +719,12 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             <label for="chatPrompt" class="sr-only">Systemvorgabefeld</label>
             <textarea id="chatPrompt" class="box" placeholder="Systemvorgabe" aria-multiline="true" rows="3"></textarea>
 
-            <button class="slide-header" type="button" aria-label="Hide system prompt" aria-expanded="true">
+            <button class="slide-header" type="button" aria-label="Systemprompt ausblenden" aria-expanded="true">
                 <i class="fa-solid fa-angles-up" aria-hidden="true"></i>
             </button>
 
-            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Conversation content">
-                <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" type="button" aria-label="Scroll to bottom">
+            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Gesprächsinhalt">
+                <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" type="button" aria-label="Nach unten scrollen">
                     <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
                 </button>
             </section>
@@ -799,14 +799,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <textarea
                           id="userInput"
                           class="box"
-                          placeholder="Type a message…"
+                          placeholder="Nachricht eingeben…"
                           cols="30"
                           rows="1"
                           style="white-space: pre-wrap;resize: none;overflow-y: hidden;"
                           autocomplete="off"
                         ></textarea>
 
-                        <button type="button" class="file-label image-label" aria-controls="media-select" aria-expanded="false" aria-label="Add media or a link">
+                        <button type="button" class="file-label image-label" aria-controls="media-select" aria-expanded="false" aria-label="Medien oder Link hinzufügen">
                             <i class="fa-solid fa-upload" aria-hidden="true"></i>
                         </button>
 
@@ -818,14 +818,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                               accept="*/*"
                               multiple
                               required
-                              aria-label="Attach files"
+                              aria-label="Dateien anhängen"
                               aria-describedby="fileHelp"
                             />
                             <i class="fa-solid fa-paperclip" aria-hidden="true"></i>
                         </label>
                         <small id="fileHelp" class="sr-only">Datei(en) hochladen, um sie mit Ihrer Nachricht zu senden.</small>
 
-                        <button type="button" class="micro-label" aria-label="Toggle microphone">
+                        <button type="button" class="micro-label" aria-label="Mikrofon umschalten">
                             <small class="sr-only">Mikrofon einschalten, um Audio einzugeben.</small>
                             <i class="fa-solid fa-microphone-slash" aria-hidden="true"></i>
                         </button>
@@ -1029,7 +1029,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                 </div>
             </div>
 
-            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="Filter by tags"></div>
+            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="Nach Tags filtern"></div>
 
             <div class="picker-body">
                 <section class="picker-providers" aria-label="Anbieter">
@@ -1084,7 +1084,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small data-translate="true">Eine freundliche Team-Update-E-Mail</small>
                     </button>
                 </div>
-                <social-links placement="top" aria-label="G4F social media"></social-links>
+                <social-links placement="top" aria-label="G4F Social Media"></social-links>
             </div>
         </div>
     </template>

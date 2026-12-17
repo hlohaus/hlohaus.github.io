@@ -118,13 +118,13 @@
   <div class="wrap">
     <header class="tools-head">
       <span class="eyebrow">Werkzeuge</span>
-      <h1 class="h1">Everything that runs on GPT4Free.</h1>
-      <p class="lede">Creation tools, research helpers and the dashboards for running your own backend. Connect a local g4f server to unlock logs, stats and the provider catalog.</p>
-      <a class="backend-status" id="backend-status" target="_blank" rel="noopener"><span id="backend-status-text">Looking for a backend…</span></a>
+      <h1 class="h1">Alles, was auf GPT4Free läuft.</h1>
+      <p class="lede">Erstellungstools, Recherche-Helfer und Dashboards für den Betrieb Ihres eigenen Backends. Verbinden Sie einen lokalen g4f-Server, um Protokolle, Statistiken und den Anbieterkatalog zu entsperren.</p>
+      <a class="backend-status" id="backend-status" target="_blank" rel="noopener"><span id="backend-status-text">Suche nach einem Backend…</span></a>
       <form class="launch" action="/chat/" method="get" role="search">
         <label class="sr-only" for="launch-prompt">Prompt</label>
-        <input class="input" id="launch-prompt" type="text" name="prompt" placeholder="Start a chat with a prompt" autocomplete="off">
-        <button class="btn btn-primary" type="submit">Open in chat <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+        <input class="input" id="launch-prompt" type="text" name="prompt" placeholder="Einen Chat mit einem Prompt starten" autocomplete="off">
+        <button class="btn btn-primary" type="submit">Im Chat öffnen <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
       </form>
     </header>
     <section class="tool-group" aria-label="Erstellen">
@@ -137,12 +137,12 @@
         <a class="cell" href="/apps/"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg></span><h3>Apps</h3><p>Kleine Hilfsprogramme, Spiele und Demos, die auf dem JavaScript-Client basieren.</p></a>
       </div>
     </section>
-    <section class="tool-group" aria-label="Research">
-      <h2 class="eyebrow">Research</h2>
+    <section class="tool-group" aria-label="Recherche">
+      <h2 class="eyebrow">Recherche</h2>
       <div class="cells grid-3">
-        <a class="cell" href="/search.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg></span><h3>Suche</h3><p>Answers from the live web with citations you can follow.</p></a>
-        <a class="cell" href="/adventure.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="m10.5 5.5-1.5 3.5-3.5 1.5 1.5-3.5Z"/></svg></span><h3>Web adventure</h3><p>Explore live pages with an AI guide and keep a research trail.</p></a>
-        <a class="cell" href="/browser.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="M1.75 8h12.5M8 1.75c1.7 1.8 2.5 3.9 2.5 6.25S9.7 12.45 8 14.25C6.3 12.45 5.5 10.35 5.5 8S6.3 3.55 8 1.75Z"/></svg></span><h3>Browser sessions</h3><p>Inspect automation pages and build custom PA providers. Needs a backend with debug access.</p></a>
+        <a class="cell" href="/search.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg></span><h3>Suche</h3><p>Antworten aus dem Live-Web mit Quellen, denen du folgen kannst.</p></a>
+        <a class="cell" href="/adventure.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="m10.5 5.5-1.5 3.5-3.5 1.5 1.5-3.5Z"/></svg></span><h3>Web-Abenteuer</h3><p>Live-Seiten mit einem KI-Guide erkunden und eine Recherchespur hinterlassen.</p></a>
+        <a class="cell" href="/browser.html"><span class="cell-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="M1.75 8h12.5M8 1.75c1.7 1.8 2.5 3.9 2.5 6.25S9.7 12.45 8 14.25C6.3 12.45 5.5 10.35 5.5 8S6.3 3.55 8 1.75Z"/></svg></span><h3>Browser-Sitzungen</h3><p>Automatisierungsseiten inspizieren und benutzerdefinierte PA-Anbieter erstellen. Benötigt ein Backend mit Debug-Zugriff.</p></a>
       </div>
     </section>
     <section class="tool-group" aria-label="Betrieb">
@@ -165,8 +165,8 @@
     </section>
     <section class="catalog" id="catalog" hidden aria-labelledby="catalog-title">
       <div class="catalog-head">
-        <div><h2 class="h3" id="catalog-title">Backend providers</h2><p class="faint mono" id="catalog-count" style="font-size:12.5px;margin-top:4px"></p></div>
-        <label class="sr-only" for="catalog-filter">Filter providers</label><input class="input" id="catalog-filter" type="search" placeholder="Filter providers">
+        <div><h2 class="h3" id="catalog-title">Backend-Anbieter</h2><p class="faint mono" id="catalog-count" style="font-size:12.5px;margin-top:4px"></p></div>
+        <label class="sr-only" for="catalog-filter">Anbieter filtern</label><input class="input" id="catalog-filter" type="search" placeholder="Anbieter filtern">
       </div>
       <ul class="catalog-list" id="catalog-list"></ul>
     </section>
@@ -281,20 +281,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projekt</h2>
         <ul>
           <li><a href="/manifesto.html">Manifest</a></li>
           <li><a href="/community.html">Community</a></li>
           <li><a href="/members.html">Mitglieder</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparenz</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> GPT4Free-Mitwirkende</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Datenschutz</a><a href="/terms.html">Bedingungen</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Website-Quellcode</a></span>
     </div>
   </div>
 </footer>

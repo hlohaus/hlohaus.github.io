@@ -207,7 +207,7 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   <div class="wrap">
     <a class="brand" href="/" aria-label="الصفحة الرئيسية لـ GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="الرئيسية">
-      <a href="/chat/">دردشة</a>
+      <a href="/chat/">الدردشة</a>
       <a href="/docs/">المستندات</a>
       <a href="/docs/ready_to_use.html">واجهة برمجة التطبيقات</a>
       <a href="/home.html">الأدوات</a>
@@ -227,8 +227,8 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <h1 class="display">One API for<br><span>many models.</span></h1>
-      <p class="lede">Use GPT4Free in your browser or switch providers in your app with one OpenAI-compatible client.</p>
+      <h1 class="display">واجهة API واحدة لـ<br><span>العديد من النماذج.</span></h1>
+      <p class="lede">استخدم GPT4Free في متصفحك أو بدّل بين مقدمي الخدمة في تطبيقك باستخدام عميل واحد متوافق مع OpenAI.</p>
       <div class="hero-actions cluster">
         <a class="btn btn-primary btn-lg" href="/chat/">فتح الدردشة</a>
         <a class="btn btn-lg" href="/docs/">اقرأ التوثيق</a>
@@ -254,12 +254,12 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
         <div class="live-output" id="live-output" aria-live="polite">
           <p class="live-hint">
             <img src="/dist/img/signal.svg" alt="" width="680" height="200" fetchpriority="high">
-            <span>Try a prompt with Pollinations</span>
+            <span>جرّب برومبت مع Pollinations</span>
           </p>
           <div class="live-chips">
-            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">Latency haiku</button>
+            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">هايكو زمن الاستجابة</button>
             <button type="button" class="chip" data-prompt="Explain CORS to a junior developer in three sentences.">اشرح CORS</button>
-            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">Date regex</button>
+            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">تعبير منظم للتاريخ</button>
           </div>
         </div>
         <form class="live-form" id="live-form" autocomplete="off">
@@ -313,22 +313,22 @@ reply = client.chat.completions.create(
   </nav>
   <div class="directory">
     <section aria-labelledby="ways-title">
-      <h2 id="ways-title">Start building</h2>
+      <h2 id="ways-title">ابدأ الإنشاء</h2>
       <ul role="list">
-        <li><a href="/docs/ready_to_use.html">Hosted API<span>Choose a base URL for your SDK.</span></a></li>
-        <li><a href="/docs/client.html">عميل Python<span>Install g4f and make a request.</span></a></li>
-        <li><a href="/docs/client_js.html">عميل JavaScript<span>Use a browser import or npm.</span></a></li>
-        <li><a href="/docs/docker.html">Self-hosting<span>Run the API and chat with Docker.</span></a></li>
+        <li><a href="/docs/ready_to_use.html">واجهة برمجة تطبيقات مستضافة<span>اختر عنوان URL أساسي لـ SDK الخاص بك.</span></a></li>
+        <li><a href="/docs/client.html">عميل Python<span>ثبّت g4f وأرسل طلبًا.</span></a></li>
+        <li><a href="/docs/client_js.html">عميل JavaScript<span>استخدم استيراد المتصفح أو npm.</span></a></li>
+        <li><a href="/docs/docker.html">الاستضافة الذاتية<span>شغّل API وتحدث باستخدام Docker.</span></a></li>
       </ul>
       <h3 id="showcase-title">دردشة ويب</h3>
-      <p>Attach files, use voice input or run a model on your device with WebGPU. Conversations stay in your browser unless you enable sync.</p>
+      <p>أرفق ملفات، أو استخدم الإدخال الصوتي، أو شغّل نموذجًا على جهازك باستخدام WebGPU. تبقى المحادثات في متصفحك ما لم تقم بتمكين المزامنة.</p>
       <div class="cluster"><a class="link" href="/chat/">فتح الدردشة</a></div>
     </section>
     <section aria-labelledby="providers-title">
-      <h2 id="providers-title">Choose a provider</h2>
-      <p>Pick the service that runs your model, or let GPT4Free route the request. Availability and supported inputs vary by provider.</p>
+      <h2 id="providers-title">اختر موفرًا</h2>
+      <p>اختر الخدمة التي تشغل نموذجك، أو دع GPT4Free يوجه الطلب. التوفر والمدخلات المدعومة تختلف حسب الموفر.</p>
       <details>
-        <summary>Compare providers</summary>
+        <summary>قارن الموفرين</summary>
         <dl class="provider-grid">
           <div><dt>Pollinations</dt><dd>نص، صورة، صوت</dd></div>
           <div><dt>Puter</dt><dd>نماذج متقدمة مستضافة</dd></div>
@@ -344,7 +344,7 @@ reply = client.chat.completions.create(
           <div><dt>متصفحك</dt><dd>WebGPU، على الجهاز</dd></div>
         </dl>
       </details>
-      <a class="link" href="/docs/providers/">All providers and models</a>
+      <a class="link" href="/docs/providers/">جميع الموفرين والنماذج</a>
       <h3 id="a11y-title">إمكانية الوصول</h3>
       <nav class="cluster" aria-labelledby="a11y-title">
         <a href="/chat/sr.html">دردشة قارئ الشاشة</a>
@@ -364,11 +364,11 @@ reply = client.chat.completions.create(
 <section id="download" aria-labelledby="download-title">
   <div class="wrap download-grid">
     <div>
-      <h2 id="download-title">التحميلات</h2>
+      <h2 id="download-title">التنزيلات</h2>
       <div class="download-rec" id="download-rec">
-        <span id="download-rec-kicker">Choose your platform</span>
-        <h3 class="h3" id="download-rec-title">Find the right build</h3>
-        <p class="muted" id="download-rec-desc">The desktop launcher and Android app are available on GitHub.</p>
+        <span id="download-rec-kicker">اختر النظام الأساسي</span>
+        <h3 class="h3" id="download-rec-title">ابحث عن الإصدار المناسب</h3>
+        <p class="muted" id="download-rec-desc">يتوفر مشغل سطح المكتب وتطبيق Android على GitHub.</p>
         <a class="btn btn-primary" id="download-rec-button" href="https://github.com/xtekky/gpt4free/releases/latest" target="_blank" rel="noopener">جميع الإصدارات</a>
       </div>
     </div>
@@ -394,12 +394,12 @@ reply = client.chat.completions.create(
       <div>
         <h2>المنتج</h2>
         <ul>
-          <li><a href="/chat/">دردشة</a></li>
+          <li><a href="/chat/">الدردشة</a></li>
           <li><a href="/playground/">ملعب اللعب</a></li>
           <li><a href="/search.html">بحث</a></li>
           <li><a href="/home.html">الأدوات</a></li>
           <li><a href="/apps/">التطبيقات</a></li>
-          <li><a href="/#download">التحميلات</a></li>
+          <li><a href="/#download">التنزيلات</a></li>
         </ul>
       </div>
       <div>

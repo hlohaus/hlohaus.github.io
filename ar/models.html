@@ -90,7 +90,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="الصفحة الرئيسية لـ GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="الرئيسية">
-      <a href="/chat/">دردشة</a>
+      <a href="/chat/">الدردشة</a>
       <a href="/docs/">المستندات</a>
       <a href="/docs/ready_to_use.html">واجهة برمجة التطبيقات</a>
       <a href="/home.html">الأدوات</a>
@@ -107,21 +107,21 @@
   </div>
 </header>
 <main class="models-main">
-    <h1>الموديلات</h1>
-    <p class="lede">Prices, context windows and capabilities of models across providers.</p>
+    <h1>النماذج</h1>
+    <p class="lede">الأسعار، ونوافذ السياق، وإمكانيات النماذج عبر مقدمي الخدمة.</p>
     <div class="filters" role="search">
-        <input type="search" id="q" placeholder="Search model, family or provider" aria-label="البحث عن النماذج">
-        <select id="provider" aria-label="مزود الخدمة"><option value="">All providers</option></select>
+        <input type="search" id="q" placeholder="البحث عن نموذج أو عائلة أو موفر" aria-label="البحث عن النماذج">
+        <select id="provider" aria-label="مزود الخدمة"><option value="">جميع مقدمي الخدمة</option></select>
         <select id="modality" aria-label="الإدخال">
-            <option value="">Any input</option>
-            <option value="image">Image input</option>
-            <option value="audio">Audio input</option>
-            <option value="pdf">PDF input</option>
-            <option value="video">Video input</option>
+            <option value="">أي إدخال</option>
+            <option value="image">إدخال صورة</option>
+            <option value="audio">إدخال صوتي</option>
+            <option value="pdf">إدخال PDF</option>
+            <option value="video">إدخال فيديو</option>
         </select>
         <label class="chk"><input type="checkbox" id="f-tools"> الأدوات</label>
         <label class="chk"><input type="checkbox" id="f-reasoning"> الاستدلال</label>
-        <label class="chk"><input type="checkbox" id="f-open"> Open weights</label>
+        <label class="chk"><input type="checkbox" id="f-open"> الأوزان المفتوحة</label>
         <label class="chk"><input type="checkbox" id="f-free"> مجاني</label>
     </div>
     <div class="summary" id="summary" aria-live="polite">جارٍ تحميل النماذج…</div>
@@ -130,20 +130,20 @@
             <thead><tr>
                 <th data-sort="name">النموذج</th>
                 <th data-sort="provider">مزود الخدمة</th>
-                <th data-sort="input" class="num">Input $/1M</th>
-                <th data-sort="output" class="num">Output $/1M</th>
-                <th data-sort="context" class="num">Context</th>
-                <th data-sort="outputLimit" class="num">Max output</th>
-                <th>Modalities</th>
-                <th>Capabilities</th>
-                <th data-sort="released">Released</th>
+                <th data-sort="input" class="num">الإدخال $/1M</th>
+                <th data-sort="output" class="num">الإخراج $/1M</th>
+                <th data-sort="context" class="num">السياق</th>
+                <th data-sort="outputLimit" class="num">الحد الأقصى للإخراج</th>
+                <th>أنماط الوسائط</th>
+                <th>القدرات</th>
+                <th data-sort="released">تاريخ الإصدار</th>
                 <th></th>
             </tr></thead>
-            <tbody id="rows"><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+            <tbody id="rows"><tr><td colspan="10" class="state">جاري التحميل…</td></tr></tbody>
         </table>
     </div>
-    <button class="btn more" id="more" hidden>Show more</button>
-    <p class="source">Data: <a href="https://models.dev" target="_blank" rel="noopener">models.dev</a>, refreshed daily.</p>
+    <button class="btn more" id="more" hidden>إظهار المزيد</button>
+    <p class="source">البيانات: <a href="https://models.dev" target="_blank" rel="noopener">models.dev</a>, refreshed daily.</p>
 </main>
 <script>
 (() => {
