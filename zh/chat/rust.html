@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">验证</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Private Conversation</button>
+      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 私密对话</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="附加功能和选项">
         <div class="addon-panel-head"><span data-translate="true">插件</span>
@@ -239,14 +239,14 @@
       <section id="messages" class="messages" aria-live="polite">
         <div id="empty" class="empty">
           <img class="hero-logo" src="/chat/g4f.svg" alt="G4F" />
-          <h1 data-translate="true">What can I help with?</h1>
-          <p class="muted" data-translate="true">Free AI models through gpt4free - powered by Rust.</p>
+          <h1 data-translate="true">我能帮你做什么？</h1>
+          <p class="muted" data-translate="true">通过 gpt4free 免费使用 AI 模型 - 由 Rust 提供支持。</p>
           <social-links placement="top"></social-links>
           <div class="suggestions" id="suggestions">
-            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Explain Rust ownership like I'm five</button>
-            <button data-translate="true" data-prompt="Write a haiku about open source">Write a haiku about open source</button>
-            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Give me 5 creative startup ideas</button>
-            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Summarize the latest trends in AI</button>
+            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">像对五岁小朋友一样解释 Rust 的所有权</button>
+            <button data-translate="true" data-prompt="Write a haiku about open source">写一首关于开源的俳句</button>
+            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">给我 5 个创意创业想法</button>
+            <button data-translate="true" data-prompt="Summarize the latest trends in AI">总结 AI 的最新趋势</button>
           </div>
         </div>
       </section>
@@ -257,21 +257,21 @@
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">聊天工具</strong><span class="muted small" data-translate="true">工具将应用于后续消息。</span>
-        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web search <small data-translate="true">让回答基于最新结果</small><span class="tool-state">关闭</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">代码优先回答，完整文件，测试</small><span class="tool-state">关闭</span></button>
+        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 网页搜索 <small data-translate="true">让回答基于最新结果</small><span class="tool-state">关闭</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 编程模式 <small data-translate="true">代码优先回答，完整文件，测试</small><span class="tool-state">关闭</span></button>
         <label class="tool-row">推理强度
           <select id="chat-tools-reasoning-effort" aria-label="推理强度">
             <option value="" data-translate="true">默认</option><option value="none" data-translate="true">无</option><option value="low" data-translate="true">低</option>
             <option value="medium" data-translate="true">中</option><option value="high" data-translate="true">高</option><option value="xhigh" data-translate="true">超高</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">选择模型可调用的工具</small><span id="chat-tools-mcp-state" class="tool-state">无</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP 工具 <small data-translate="true">选择模型可调用的工具</small><span id="chat-tools-mcp-state" class="tool-state">无</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 图片</button>
+        <button type="button" id="media-camera" data-translate="true">📷 相机</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 录制音频</button>
+        <button type="button" id="media-link" data-translate="true">🔗 添加链接</button>
         <button type="button" id="media-close" aria-label="关闭媒体选择器">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -330,9 +330,9 @@
       <div class="grabber"></div>
       <h2 data-translate="true">设置</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">服务器</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">任何 gpt4free 服务器：运行 <code>g4f api</code> locally, or use a remote instance.</small>
         <div class="detected-provider" id="detected-provider" hidden>
           <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
           <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>

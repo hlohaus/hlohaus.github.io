@@ -62,15 +62,15 @@
       meta-delivered policies.
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://g4f.dev https://cdn.jsdelivr.net https://esm.run https://js.puter.com https://www.youtube.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: blob: https://g4f.dev https: http://localhost:* http://127.0.0.1:*; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https: wss: blob: https://g4f.dev data: http://localhost:* http://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*; media-src 'self' data: blob: https: http://localhost:* http://127.0.0.1:*; frame-src 'self' data: blob: https://g4f.dev https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob: https://g4f.dev; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
     -->
-    <title>Chat · GPT4Free</title>
-    <meta name="description" content="A free AI chat with many models and providers in one place: switch models, attach files and images, use voice, and keep conversations on your device." />
-    <meta property="og:title" content="Chat · GPT4Free" />
-    <meta property="og:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
+    <title>チャット · GPT4Free</title>
+    <meta name="description" content="多くのモデルとプロバイダーを一緒に使える無料のAIチャット：モデルを切り替え、ファイルや画像を添付し、音声を使用し、会話をデバイスに保存。" />
+    <meta property="og:title" content="チャット · GPT4Free" />
+    <meta property="og:description" content="多くのモデルとプロバイダーを一緒に使える無料のAIチャット。同期をオンにしない限り、会話はデバイスに残ります。" />
     <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Chat · GPT4Free" />
-    <meta name="twitter:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
+    <meta name="twitter:title" content="チャット · GPT4Free" />
+    <meta name="twitter:description" content="多くのモデルとプロバイダーを一緒に使える無料のAIチャット。同期をオンにしない限り、会話はデバイスに残ります。" />
     <meta name="twitter:image" content="https://g4f.dev/dist/img/og-image.png" />
 
     <!-- Canonical URL to avoid duplicate content issues -->
@@ -730,21 +730,21 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             </section>
 
             <footer class="chat-footer">
-                <div class="chat-toolbar" role="region" aria-label="Chat controls">
+                <div class="chat-toolbar" role="region" aria-label="チャットコントロール">
                     <div id="input-count" class="">
-                        <button class="hide-input" aria-label="Hide input">
+                        <button class="hide-input" aria-label="入力を非表示">
                             <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
                         </button>
                         <label for="agree" class="text" onclick="this.innerText='';"></label>
                     </div>
                     <div class="stop_generating stop_generating-hidden" role="region" aria-live="assertive">
-                        <button id="cancelButton" aria-label="Stop generating response">
+                        <button id="cancelButton" aria-label="応答生成を停止">
                             <span>生成を停止</span>
                             <i class="fa-solid fa-stop" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="regenerate" role="region" aria-live="polite">
-                        <button id="regenerateButton" aria-label="Regenerate last response">
+                        <button id="regenerateButton" aria-label="最後の応答を再生成">
                             <span>再生成</span>
                             <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                         </button>
@@ -755,7 +755,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <div id="media-select" class="media-select hidden" aria-label="Media input options" role="group">
+                <div id="media-select" class="media-select hidden" aria-label="メディア入力オプション" role="group">
                     <label class="image-select" for="image" title="画像ファイルを選択">
                         <input
                           type="file"
@@ -763,7 +763,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           name="image"
                           accept="image/*"
                           required
-                          aria-label="Select an image file"
+                          aria-label="画像ファイルを選択"
                         />
                         <i class="fa-regular fa-image" aria-hidden="true"></i>
                     </label>
@@ -775,7 +775,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           accept="image/*"
                           capture="camera"
                           required
-                          aria-label="Capture a photo using camera"
+                          aria-label="カメラで写真を撮影"
                         />
                         <i class="fa-solid fa-camera" aria-hidden="true"></i>
                     </label>
@@ -786,7 +786,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <button class="add-link" type="button" title="リンクを追加" aria-label="リンクを追加">
                         <i class="fa-solid fa-link" aria-hidden="true"></i>
                     </button>
-                    <button class="close" type="button" aria-label="Close media selector">
+                    <button class="close" type="button" aria-label="メディアセレクターを閉じる">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>

@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Verify</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Private Conversation</button>
+      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Conversación privada</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon features and options">
         <div class="addon-panel-head"><span data-translate="true">Complementos</span>
@@ -224,7 +224,7 @@
           <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
         </button>
         <span id="conversationTitle" class="convo-title">nueva conversación</span>
-        <button class="icon-btn" id="pin" aria-label="Pin conversation" title="Pin conversation">📌</button>
+        <button class="icon-btn" id="pin" aria-label="Anclar conversación" title="Anclar conversación">📌</button>
         <button class="icon-btn" id="show-log-top" aria-label="Mostrar registro" title="Mostrar registro" hidden>⌨</button>
         <button class="icon-btn" id="open-settings" aria-label="Configuración">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="12" cy="19" r="1.4"/></svg>
@@ -239,14 +239,14 @@
       <section id="messages" class="messages" aria-live="polite">
         <div id="empty" class="empty">
           <img class="hero-logo" src="/chat/g4f.svg" alt="G4F" />
-          <h1 data-translate="true">What can I help with?</h1>
-          <p class="muted" data-translate="true">Free AI models through gpt4free - powered by Rust.</p>
+          <h1 data-translate="true">¿En qué puedo ayudarte?</h1>
+          <p class="muted" data-translate="true">Modelos de IA gratuitos a través de gpt4free - impulsado por Rust.</p>
           <social-links placement="top"></social-links>
           <div class="suggestions" id="suggestions">
-            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Explain Rust ownership like I'm five</button>
-            <button data-translate="true" data-prompt="Write a haiku about open source">Write a haiku about open source</button>
-            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Give me 5 creative startup ideas</button>
-            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Summarize the latest trends in AI</button>
+            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Explica la propiedad en Rust como si tuviera cinco años</button>
+            <button data-translate="true" data-prompt="Write a haiku about open source">Escribe un haiku sobre código abierto</button>
+            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Dame 5 ideas creativas para startups</button>
+            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Resume las últimas tendencias en IA</button>
           </div>
         </div>
       </section>
@@ -257,7 +257,7 @@
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">Herramientas de chat</strong><span class="muted small" data-translate="true">Las herramientas se aplicarán a tus próximos mensajes.</span>
-        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web search <small data-translate="true">Basar las respuestas en resultados recientes</small><span class="tool-state">Desactivado</span></button>
+        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Búsqueda web <small data-translate="true">Basar las respuestas en resultados recientes</small><span class="tool-state">Desactivado</span></button>
         <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Respuestas con enfoque en código, archivos completos, pruebas</small><span class="tool-state">Desactivado</span></button>
         <label class="tool-row">Esfuerzo de razonamiento
           <select id="chat-tools-reasoning-effort" aria-label="Esfuerzo de razonamiento">
@@ -308,12 +308,12 @@
       <h2 data-translate="true">Modelo</h2>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="model-search" type="search" placeholder="Search models" data-translate="true" autocomplete="off" />
+        <input id="model-search" type="search" placeholder="Buscar modelos" data-translate="true" autocomplete="off" />
       </label>
       <div class="picker-actions">
         <button type="button" class="btn ghost" id="picker-show-hidden" aria-pressed="false" data-translate="true">Show hidden‍</button>
         <button type="button" class="btn ghost" id="picker-refresh" data-translate="true">Actualizar</button>
-        <button type="button" class="btn ghost" id="picker-clear" data-translate="true">Clear search</button>
+        <button type="button" class="btn ghost" id="picker-clear" data-translate="true">Limpiar búsqueda</button>
       </div>
       <div id="picker-tags" class="picker-tags"></div>
       <div class="picker-columns">

@@ -362,7 +362,7 @@ State is stored in <code>$G4F_CACHE_DIR/browsing/triggers.json</code>
 (<code>G4F_BROWSING_STORE</code> overrides the path).</p>
 <p><code>run-due</code> is the hook for a future scheduler/worker. It only runs triggers
 whose interval has elapsed.</p>
-<h2>Notifications</h2>
+<h2>通知</h2>
 <pre><code class="language-http">GET    /v1/browsing/notifications?unread_only=true
 POST   /v1/browsing/notifications          # push a &quot;message finished&quot; event
 POST   /v1/browsing/notifications/read     # {&quot;id&quot;: &quot;…&quot;} or all
