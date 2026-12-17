@@ -108,20 +108,20 @@
 </header>
 <main class="models-main">
     <h1>Модели</h1>
-    <p class="lede">Prices, context windows and capabilities of models across providers.</p>
+    <p class="lede">Цены, контекстные окна и возможности моделей у разных провайдеров.</p>
     <div class="filters" role="search">
         <input type="search" id="q" placeholder="Search model, family or provider" aria-label="Поиск моделей">
-        <select id="provider" aria-label="Провайдер:"><option value="">All providers</option></select>
+        <select id="provider" aria-label="Провайдер:"><option value="">Все провайдеры</option></select>
         <select id="modality" aria-label="Ввод">
-            <option value="">Any input</option>
-            <option value="image">Image input</option>
-            <option value="audio">Audio input</option>
-            <option value="pdf">PDF input</option>
-            <option value="video">Video input</option>
+            <option value="">Любой ввод</option>
+            <option value="image">Ввод изображений</option>
+            <option value="audio">Ввод аудио</option>
+            <option value="pdf">Ввод PDF</option>
+            <option value="video">Ввод видео</option>
         </select>
         <label class="chk"><input type="checkbox" id="f-tools"> Инструменты</label>
         <label class="chk"><input type="checkbox" id="f-reasoning"> Обоснование</label>
-        <label class="chk"><input type="checkbox" id="f-open"> Open weights</label>
+        <label class="chk"><input type="checkbox" id="f-open"> Открытые веса</label>
         <label class="chk"><input type="checkbox" id="f-free"> Бесплатный:</label>
     </div>
     <div class="summary" id="summary" aria-live="polite">Загрузка моделей…</div>
@@ -130,16 +130,16 @@
             <thead><tr>
                 <th data-sort="name">Модель</th>
                 <th data-sort="provider">Провайдер:</th>
-                <th data-sort="input" class="num">Input $/1M</th>
-                <th data-sort="output" class="num">Output $/1M</th>
-                <th data-sort="context" class="num">Context</th>
-                <th data-sort="outputLimit" class="num">Max output</th>
-                <th>Modalities</th>
-                <th>Capabilities</th>
-                <th data-sort="released">Released</th>
+                <th data-sort="input" class="num">Ввод $/1M</th>
+                <th data-sort="output" class="num">Вывод $/1M</th>
+                <th data-sort="context" class="num">Контекст</th>
+                <th data-sort="outputLimit" class="num">Макс. вывод</th>
+                <th>Модальности</th>
+                <th>Возможности</th>
+                <th data-sort="released">Дата выпуска</th>
                 <th></th>
             </tr></thead>
-            <tbody id="rows"><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+            <tbody id="rows"><tr><td colspan="10" class="state">Загрузка…</td></tr></tbody>
         </table>
     </div>
     <button class="btn more" id="more" hidden>Show more</button>

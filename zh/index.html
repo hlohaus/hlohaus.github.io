@@ -227,8 +227,8 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <h1 class="display">One API for<br><span>many models.</span></h1>
-      <p class="lede">Use GPT4Free in your browser or switch providers in your app with one OpenAI-compatible client.</p>
+      <h1 class="display">一个 API 用于<br><span>多种模型。</span></h1>
+      <p class="lede">在浏览器中使用 GPT4Free，或在应用中通过一个 OpenAI 兼容客户端切换提供商。</p>
       <div class="hero-actions cluster">
         <a class="btn btn-primary btn-lg" href="/chat/">打开聊天</a>
         <a class="btn btn-lg" href="/docs/">阅读文档</a>
@@ -254,12 +254,12 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
         <div class="live-output" id="live-output" aria-live="polite">
           <p class="live-hint">
             <img src="/dist/img/signal.svg" alt="" width="680" height="200" fetchpriority="high">
-            <span>Try a prompt with Pollinations</span>
+            <span>使用 Pollinations 尝试提示词</span>
           </p>
           <div class="live-chips">
-            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">Latency haiku</button>
+            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">延迟俳句</button>
             <button type="button" class="chip" data-prompt="Explain CORS to a junior developer in three sentences.">解释 CORS</button>
-            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">Date regex</button>
+            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">日期正则表达式</button>
           </div>
         </div>
         <form class="live-form" id="live-form" autocomplete="off">
@@ -305,7 +305,7 @@ reply = client.chat.completions.create(
 </section>
 
 <div class="wrap">
-  <nav class="jumps" aria-label="Quick links">
+  <nav class="jumps" aria-label="快速链接">
     <a href="#download"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载</a>
     <a href="/playground/">实验室</a>
     <a href="/docs/providers/">提供商</a>
@@ -313,22 +313,22 @@ reply = client.chat.completions.create(
   </nav>
   <div class="directory">
     <section aria-labelledby="ways-title">
-      <h2 id="ways-title">Start building</h2>
+      <h2 id="ways-title">开始构建</h2>
       <ul role="list">
-        <li><a href="/docs/ready_to_use.html">Hosted API<span>Choose a base URL for your SDK.</span></a></li>
-        <li><a href="/docs/client.html">Python 客户端<span>Install g4f and make a request.</span></a></li>
-        <li><a href="/docs/client_js.html">JavaScript 客户端<span>Use a browser import or npm.</span></a></li>
-        <li><a href="/docs/docker.html">Self-hosting<span>Run the API and chat with Docker.</span></a></li>
+        <li><a href="/docs/ready_to_use.html">托管 API<span>为你的 SDK 选择一个基础 URL。</span></a></li>
+        <li><a href="/docs/client.html">Python 客户端<span>安装 g4f 并发起请求。</span></a></li>
+        <li><a href="/docs/client_js.html">JavaScript 客户端<span>使用浏览器导入或 npm。</span></a></li>
+        <li><a href="/docs/docker.html">自托管<span>使用 Docker 运行 API 并进行聊天。</span></a></li>
       </ul>
       <h3 id="showcase-title">网页聊天</h3>
-      <p>Attach files, use voice input or run a model on your device with WebGPU. Conversations stay in your browser unless you enable sync.</p>
+      <p>附加文件、使用语音输入，或通过 WebGPU 在你的设备上运行模型。除非你启用同步，否则对话会保留在浏览器中。</p>
       <div class="cluster"><a class="link" href="/chat/">打开聊天</a></div>
     </section>
     <section aria-labelledby="providers-title">
-      <h2 id="providers-title">Choose a provider</h2>
-      <p>Pick the service that runs your model, or let GPT4Free route the request. Availability and supported inputs vary by provider.</p>
+      <h2 id="providers-title">选择提供商</h2>
+      <p>选择运行模型的服务，或让 GPT4Free 路由请求。可用性和支持的输入因提供商而异。</p>
       <details>
-        <summary>Compare providers</summary>
+        <summary>比较提供商</summary>
         <dl class="provider-grid">
           <div><dt>Pollinations</dt><dd>文本、图像、音频</dd></div>
           <div><dt>Puter</dt><dd>托管的前沿模型</dd></div>
@@ -344,7 +344,7 @@ reply = client.chat.completions.create(
           <div><dt>您的浏览器</dt><dd>WebGPU，端侧</dd></div>
         </dl>
       </details>
-      <a class="link" href="/docs/providers/">All providers and models</a>
+      <a class="link" href="/docs/providers/">所有提供商和模型</a>
       <h3 id="a11y-title">无障碍</h3>
       <nav class="cluster" aria-labelledby="a11y-title">
         <a href="/chat/sr.html">屏幕阅读器聊天</a>
@@ -366,9 +366,9 @@ reply = client.chat.completions.create(
     <div>
       <h2 id="download-title">下载</h2>
       <div class="download-rec" id="download-rec">
-        <span id="download-rec-kicker">Choose your platform</span>
-        <h3 class="h3" id="download-rec-title">Find the right build</h3>
-        <p class="muted" id="download-rec-desc">The desktop launcher and Android app are available on GitHub.</p>
+        <span id="download-rec-kicker">选择您的平台</span>
+        <h3 class="h3" id="download-rec-title">找到合适的构建版本</h3>
+        <p class="muted" id="download-rec-desc">桌面启动器和 Android 应用可在 GitHub 上获取。</p>
         <a class="btn btn-primary" id="download-rec-button" href="https://github.com/xtekky/gpt4free/releases/latest" target="_blank" rel="noopener">所有版本</a>
       </div>
     </div>

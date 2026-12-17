@@ -108,20 +108,20 @@
 </header>
 <main class="models-main">
     <h1>模型</h1>
-    <p class="lede">Prices, context windows and capabilities of models across providers.</p>
+    <p class="lede">各提供商模型的价格、上下文窗口和能力。</p>
     <div class="filters" role="search">
-        <input type="search" id="q" placeholder="Search model, family or provider" aria-label="搜索模型">
-        <select id="provider" aria-label="提供商"><option value="">All providers</option></select>
+        <input type="search" id="q" placeholder="搜索模型、系列或提供商" aria-label="搜索模型">
+        <select id="provider" aria-label="提供商"><option value="">所有提供商</option></select>
         <select id="modality" aria-label="输入">
-            <option value="">Any input</option>
-            <option value="image">Image input</option>
-            <option value="audio">Audio input</option>
-            <option value="pdf">PDF input</option>
-            <option value="video">Video input</option>
+            <option value="">任意输入</option>
+            <option value="image">图像输入</option>
+            <option value="audio">音频输入</option>
+            <option value="pdf">PDF 输入</option>
+            <option value="video">视频输入</option>
         </select>
         <label class="chk"><input type="checkbox" id="f-tools"> 工具</label>
         <label class="chk"><input type="checkbox" id="f-reasoning"> 推理</label>
-        <label class="chk"><input type="checkbox" id="f-open"> Open weights</label>
+        <label class="chk"><input type="checkbox" id="f-open"> 开放权重</label>
         <label class="chk"><input type="checkbox" id="f-free"> 免费</label>
     </div>
     <div class="summary" id="summary" aria-live="polite">正在加载模型…</div>
@@ -130,20 +130,20 @@
             <thead><tr>
                 <th data-sort="name">模型</th>
                 <th data-sort="provider">提供商</th>
-                <th data-sort="input" class="num">Input $/1M</th>
-                <th data-sort="output" class="num">Output $/1M</th>
-                <th data-sort="context" class="num">Context</th>
-                <th data-sort="outputLimit" class="num">Max output</th>
-                <th>Modalities</th>
-                <th>Capabilities</th>
-                <th data-sort="released">Released</th>
+                <th data-sort="input" class="num">输入 $/1M</th>
+                <th data-sort="output" class="num">输出 $/1M</th>
+                <th data-sort="context" class="num">上下文</th>
+                <th data-sort="outputLimit" class="num">最大输出</th>
+                <th>模态</th>
+                <th>能力</th>
+                <th data-sort="released">发布日期</th>
                 <th></th>
             </tr></thead>
-            <tbody id="rows"><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+            <tbody id="rows"><tr><td colspan="10" class="state">加载中…</td></tr></tbody>
         </table>
     </div>
-    <button class="btn more" id="more" hidden>Show more</button>
-    <p class="source">Data: <a href="https://models.dev" target="_blank" rel="noopener">models.dev</a>, refreshed daily.</p>
+    <button class="btn more" id="more" hidden>显示更多</button>
+    <p class="source">数据： <a href="https://models.dev" target="_blank" rel="noopener">models.dev</a>, refreshed daily.</p>
 </main>
 <script>
 (() => {
