@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">تحقق</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Private Conversation</button>
+      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 محادثة خاصة</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="ميزات الإضافات والخيارات">
         <div class="addon-panel-head"><span data-translate="true">الإضافات</span>
@@ -239,14 +239,14 @@
       <section id="messages" class="messages" aria-live="polite">
         <div id="empty" class="empty">
           <img class="hero-logo" src="/chat/g4f.svg" alt="G4F" />
-          <h1 data-translate="true">What can I help with?</h1>
-          <p class="muted" data-translate="true">Free AI models through gpt4free - powered by Rust.</p>
+          <h1 data-translate="true">بماذا يمكنني المساعدة؟</h1>
+          <p class="muted" data-translate="true">نماذج ذكاء اصطناعي مجانية عبر gpt4free - مدعومة بـ راست.</p>
           <social-links placement="top"></social-links>
           <div class="suggestions" id="suggestions">
-            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Explain Rust ownership like I'm five</button>
-            <button data-translate="true" data-prompt="Write a haiku about open source">Write a haiku about open source</button>
-            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Give me 5 creative startup ideas</button>
-            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Summarize the latest trends in AI</button>
+            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">اشرح ملكية راست وكأنني في الخامسة</button>
+            <button data-translate="true" data-prompt="Write a haiku about open source">اكتب هايكو عن المصدر المفتوح</button>
+            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">أعطني 5 أفكار شركات ناشئة إبداعية</button>
+            <button data-translate="true" data-prompt="Summarize the latest trends in AI">لخص أحدث الاتجاهات في الذكاء الاصطناعي</button>
           </div>
         </div>
       </section>
@@ -257,21 +257,21 @@
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">أدوات الدردشة</strong><span class="muted small" data-translate="true">تنطبق الأدوات على رسائلك التالية.</span>
-        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web search <small data-translate="true">تأصيل الإجابات في نتائج حديثة</small><span class="tool-state">إيقاف</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">إجابات تبدأ بالكود، ملفات كاملة، اختبارات</small><span class="tool-state">إيقاف</span></button>
+        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 بحث على الويب <small data-translate="true">تأصيل الإجابات في نتائج حديثة</small><span class="tool-state">إيقاف</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 وضع البرمجة <small data-translate="true">إجابات تبدأ بالكود، ملفات كاملة، اختبارات</small><span class="tool-state">إيقاف</span></button>
         <label class="tool-row">جهد التفكير
           <select id="chat-tools-reasoning-effort" aria-label="جهد التفكير">
             <option value="" data-translate="true">افتراضي</option><option value="none" data-translate="true">لا شيء</option><option value="low" data-translate="true">منخفض</option>
             <option value="medium" data-translate="true">متوسط</option><option value="high" data-translate="true">عالٍ</option><option value="xhigh" data-translate="true">مرتفع جداً</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">اختر الأدوات التي يمكن للنموذج استدعاؤها</small><span id="chat-tools-mcp-state" class="tool-state">لا شيء</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 أدوات MCP <small data-translate="true">اختر الأدوات التي يمكن للنموذج استدعاؤها</small><span id="chat-tools-mcp-state" class="tool-state">لا شيء</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 صورة</button>
+        <button type="button" id="media-camera" data-translate="true">📷 الكاميرا</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 تسجيل صوت</button>
+        <button type="button" id="media-link" data-translate="true">🔗 إضافة رابط</button>
         <button type="button" id="media-close" aria-label="إغلاق منتقي الوسائط">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -330,12 +330,12 @@
       <div class="grabber"></div>
       <h2 data-translate="true">الإعدادات</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">خادم</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">أي خادم gpt4free: تشغيل <code>g4f api</code> محليًا، أو استخدم مثيلًا بعيدًا.</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">المزود: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">تسجيل الدخول باستخدام G4F</button>
         </div>
       </div>
       <div class="field">
@@ -344,20 +344,20 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">مزود الخدمة</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">تلقائي (أي مزود)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">إظهار الاستدلال</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">قراءة الردود بصوت عالٍ</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">السمة</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">النظام</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">النظام</button><button data-theme="dark" data-translate="true">داكن</button><button data-theme="light" data-translate="true">Light</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="أقسام الإعدادات" id="settings-tabs"></nav>

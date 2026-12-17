@@ -161,16 +161,16 @@
 
   <div id="app" class="app">
     <!-- Drawer with conversations -->
-    <aside id="drawer" class="drawer" aria-label="Conversations">
+    <aside id="drawer" class="drawer" aria-label="Беседы">
       <div class="drawer-head">
         <div class="brand"><img class="logo" src="/chat/g4f.svg" alt="" aria-hidden="true" /><span data-translate="true">Chats</span></div>
-        <button class="icon-btn" id="new-chat" title="New chat" aria-label="New chat">
+        <button class="icon-btn" id="new-chat" title="Новый чат" aria-label="Новый чат">
           <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
       </div>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="chat-search" type="search" placeholder="Search chats" data-translate="true" autocomplete="off" />
+        <input id="chat-search" type="search" placeholder="Поиск чатов" data-translate="true" autocomplete="off" />
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="Информация об уровне пользователя и использовании">
         <div class="tier-row">
@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Подтвердить</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Приватный разговор</button>
+      <button class="drawer-settings" id="new-private-chat" title="Приватная беседа (не сохраняется)">🕶 Приватный разговор</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Функции и параметры дополнения">
         <div class="addon-panel-head"><span data-translate="true">Дополнения</span>
@@ -215,10 +215,10 @@
 
     <main class="main">
       <header class="topbar">
-        <button class="icon-btn" id="toggle-drawer" aria-label="Open chats">
+        <button class="icon-btn" id="toggle-drawer" aria-label="Открытые чаты">
           <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
         </button>
-        <button class="model-chip" id="model-chip" aria-label="Choose model">
+        <button class="model-chip" id="model-chip" aria-label="Выбрать модель">
           <span class="dot" id="status-dot"></span>
           <span id="model-label">auto</span>
           <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
@@ -232,7 +232,7 @@
       </header>
 
       <div id="system-prompt-bar" class="system-prompt-bar">
-        <textarea id="chatPrompt" rows="2" placeholder="System prompt (this conversation)"></textarea>
+        <textarea id="chatPrompt" rows="2" placeholder="Системный промпт (этот диалог)"></textarea>
         <button id="hide-system-prompt" type="button" aria-label="Скрыть системный промпт" aria-expanded="true">⌃</button>
       </div>
       <div id="pin_container" aria-live="polite"></div>
@@ -258,20 +258,20 @@
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">Инструменты чата</strong><span class="muted small" data-translate="true">Инструменты применяются к вашим следующим сообщениям.</span>
         <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Веб-поиск <small data-translate="true">Обосновывать ответы свежими результатами</small><span class="tool-state">Выкл</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Ответы с кодом в приоритете, полные файлы, тесты</small><span class="tool-state">Выкл</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Режим программирования <small data-translate="true">Ответы с кодом в приоритете, полные файлы, тесты</small><span class="tool-state">Выкл</span></button>
         <label class="tool-row">Уровень рассуждения
           <select id="chat-tools-reasoning-effort" aria-label="Уровень рассуждения">
             <option value="" data-translate="true">По умолчанию</option><option value="none" data-translate="true">Нет</option><option value="low" data-translate="true">Низкий</option>
             <option value="medium" data-translate="true">Средний</option><option value="high" data-translate="true">Высокий</option><option value="xhigh" data-translate="true">Особо высокий</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">Выберите инструменты, которые модель может вызывать</small><span id="chat-tools-mcp-state" class="tool-state">Нет</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 Инструменты MCP <small data-translate="true">Выберите инструменты, которые модель может вызывать</small><span id="chat-tools-mcp-state" class="tool-state">Нет</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 Изображение</button>
+        <button type="button" id="media-camera" data-translate="true">📷 Камера</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 Записать аудио</button>
+        <button type="button" id="media-link" data-translate="true">🔗 Добавить ссылку</button>
         <button type="button" id="media-close" aria-label="Закрыть выбор медиа">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -279,17 +279,17 @@
         <div id="attachments" class="attachments" aria-live="polite"></div>
         <div class="composer-inner">
           <input id="file-input" type="file" multiple accept="image/*,text/*,.txt,.md,.json,.js,.ts,.py,.html,.css,.csv,.xml,.yml,.yaml,.pdf" hidden />
-          <button type="button" class="icon-btn attach" id="attach" aria-label="Attach file">
+          <button type="button" class="icon-btn attach" id="attach" aria-label="Прикрепить файл">
             <svg viewBox="0 0 24 24"><path d="m21.44 11.05-8.49 8.49a5 5 0 1 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.49a2 2 0 1 1-2.83-2.83l7.78-7.78"/></svg>
           </button>
           <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Инструменты чата" aria-haspopup="true" aria-expanded="false" title="Инструменты чата">⚙<span id="chat-tools-badge" hidden>0</span></button>
           <button type="button" class="icon-btn attach" id="code-insert" aria-label="Вставить блок кода" title="Вставить блок кода">&lt;/&gt;</button>
-          <button type="button" class="icon-btn attach" id="add-message" aria-label="Add message without sending" title="Добавить сообщение">⊞</button>
+          <button type="button" class="icon-btn attach" id="add-message" aria-label="Добавить сообщение без отправки" title="Добавить сообщение">⊞</button>
           <button type="button" class="icon-btn attach" id="regenerate" aria-label="Сгенерировать последний ответ заново" title="Перегенерировать">↻</button>
-          <button type="button" class="icon-btn attach" id="mic" aria-label="Voice input">
+          <button type="button" class="icon-btn attach" id="mic" aria-label="Голосовой ввод">
             <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v4m-4 0h8"/></svg>
           </button>
-          <textarea id="input" rows="1" placeholder="Message G4F..." data-translate="true" enterkeyhint="send"></textarea>
+          <textarea id="input" rows="1" placeholder="Сообщение G4F..." data-translate="true" enterkeyhint="send"></textarea>
           <button type="submit" id="send" class="send" aria-label="Отправить">
             <svg class="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
             <svg class="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
@@ -330,12 +330,12 @@
       <div class="grabber"></div>
       <h2 data-translate="true">Настройки</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">Сервер</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Любой сервер gpt4free: запуск <code>g4f api</code> локально или используйте удаленный экземпляр.</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">Провайдер: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Войти через G4F</button>
         </div>
       </div>
       <div class="field">
@@ -344,26 +344,26 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">Провайдер:</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">Авто (AnyProvider)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">Показывать рассуждения</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">Читать ответы вслух</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">Тема</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">Система</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">Система</button><button data-theme="dark" data-translate="true">Тёмная</button><button data-theme="light" data-translate="true">Светлый</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Категории настроек" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
-        <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>
+        <button class="btn ghost" id="test-server" data-translate="true">Проверить подключение</button>
         <button class="btn primary" id="save-settings" data-translate="true">Сохранить</button>
       </div>
       <p class="muted small" id="server-status"></p>
@@ -384,7 +384,7 @@
     </div>
   </div>
   <div id="media-lightbox" class="media-lightbox" hidden><button id="lightbox-close" aria-label="Закрыть">×</button><img alt="" /></div>
-  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Language selection"></iframe></div>
+  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Выбор языка"></iframe></div>
   <a id="download" hidden aria-hidden="true"></a>
   <div id="toast" class="toast" role="status"></div>
   <script src="./markdown.js?v=2026.12.12"></script>
