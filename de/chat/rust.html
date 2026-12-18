@@ -193,9 +193,9 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Überprüfen</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Private Conversation</button>
+      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Privates Gespräch</button>
       <nav id="chat-list" class="chat-list"></nav>
-      <section class="addon-panel" aria-label="Addon features and options">
+      <section class="addon-panel" aria-label="Addon-Funktionen und Optionen">
         <div class="addon-panel-head"><span data-translate="true">Addons</span>
           <button type="button" id="addon-panel-toggle" aria-controls="addon-panel" aria-expanded="true" aria-label="Addons ausblenden">⌃</button>
         </div>
@@ -239,14 +239,14 @@
       <section id="messages" class="messages" aria-live="polite">
         <div id="empty" class="empty">
           <img class="hero-logo" src="/chat/g4f.svg" alt="G4F" />
-          <h1 data-translate="true">What can I help with?</h1>
-          <p class="muted" data-translate="true">Free AI models through gpt4free - powered by Rust.</p>
+          <h1 data-translate="true">Womit kann ich helfen?</h1>
+          <p class="muted" data-translate="true">Kostenlose KI-Modelle über gpt4free – unterstützt von Rust.</p>
           <social-links placement="top"></social-links>
           <div class="suggestions" id="suggestions">
-            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Explain Rust ownership like I'm five</button>
-            <button data-translate="true" data-prompt="Write a haiku about open source">Write a haiku about open source</button>
-            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Give me 5 creative startup ideas</button>
-            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Summarize the latest trends in AI</button>
+            <button data-translate="true" data-prompt="Explain Rust ownership like I'm five">Erkläre Rust-Ownership so, als wäre ich fünf</button>
+            <button data-translate="true" data-prompt="Write a haiku about open source">Schreibe ein Haiku über Open Source</button>
+            <button data-translate="true" data-prompt="Give me 5 creative startup ideas">Gib mir 5 kreative Startup-Ideen</button>
+            <button data-translate="true" data-prompt="Summarize the latest trends in AI">Fasse die neuesten KI-Trends zusammen</button>
           </div>
         </div>
       </section>
@@ -257,21 +257,21 @@
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">Chat-Tools</strong><span class="muted small" data-translate="true">Die Tools gelten für Ihre nächsten Nachrichten.</span>
-        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web search <small data-translate="true">Antworten auf frischen Ergebnissen basieren</small><span class="tool-state">Aus</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Code-orientierte Antworten, vollständige Dateien, Tests</small><span class="tool-state">Aus</span></button>
+        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Websuche <small data-translate="true">Antworten auf frischen Ergebnissen basieren</small><span class="tool-state">Aus</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Programmiermodus <small data-translate="true">Code-orientierte Antworten, vollständige Dateien, Tests</small><span class="tool-state">Aus</span></button>
         <label class="tool-row">Denkaufwand
           <select id="chat-tools-reasoning-effort" aria-label="Denkaufwand">
             <option value="" data-translate="true">Standardmäßige</option><option value="none" data-translate="true">Keine</option><option value="low" data-translate="true">Niedrig</option>
             <option value="medium" data-translate="true">Mittel</option><option value="high" data-translate="true">Hoch</option><option value="xhigh" data-translate="true">Extra hoch</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">Wählen Sie Tools aus, die das Modell aufrufen darf</small><span id="chat-tools-mcp-state" class="tool-state">Keine</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP-Tools <small data-translate="true">Wählen Sie Tools aus, die das Modell aufrufen darf</small><span id="chat-tools-mcp-state" class="tool-state">Keine</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 Bild</button>
+        <button type="button" id="media-camera" data-translate="true">📷 Kamera</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 Audio aufnehmen</button>
+        <button type="button" id="media-link" data-translate="true">🔗 Link hinzufügen</button>
         <button type="button" id="media-close" aria-label="Medienauswahl schließen">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -332,10 +332,10 @@
       <div class="field">
         <label for="server-url" data-translate="true">Server</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Beliebiger gpt4free-Server: run <code>g4f api</code> lokal, oder verwenden Sie eine Remote-Instanz.</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">Anbieter: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Mit G4F anmelden</button>
         </div>
       </div>
       <div class="field">
@@ -344,20 +344,20 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">Anbieter</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">Automatisch (AnyProvider)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">Begründung anzeigen</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">Antworten vorlesen</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">Design</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">System</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">System</button><button data-theme="dark" data-translate="true">Dunkel</button><button data-theme="light" data-translate="true">Light</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Einstellungskategorien" id="settings-tabs"></nav>
