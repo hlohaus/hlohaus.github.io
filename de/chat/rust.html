@@ -161,16 +161,16 @@
 
   <div id="app" class="app">
     <!-- Drawer with conversations -->
-    <aside id="drawer" class="drawer" aria-label="Conversations">
+    <aside id="drawer" class="drawer" aria-label="Konversationen">
       <div class="drawer-head">
         <div class="brand"><img class="logo" src="/chat/g4f.svg" alt="" aria-hidden="true" /><span data-translate="true">Chats</span></div>
-        <button class="icon-btn" id="new-chat" title="New chat" aria-label="New chat">
+        <button class="icon-btn" id="new-chat" title="Neuer Chat" aria-label="Neuer Chat">
           <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
       </div>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="chat-search" type="search" placeholder="Search chats" data-translate="true" autocomplete="off" />
+        <input id="chat-search" type="search" placeholder="Chats durchsuchen" data-translate="true" autocomplete="off" />
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="Informationen zu Benutzerstufe und Nutzung">
         <div class="tier-row">
@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Überprüfen</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Privates Gespräch</button>
+      <button class="drawer-settings" id="new-private-chat" title="Private Konversation (nicht gespeichert)">🕶 Privates Gespräch</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon-Funktionen und Optionen">
         <div class="addon-panel-head"><span data-translate="true">Addons</span>
@@ -215,10 +215,10 @@
 
     <main class="main">
       <header class="topbar">
-        <button class="icon-btn" id="toggle-drawer" aria-label="Open chats">
+        <button class="icon-btn" id="toggle-drawer" aria-label="Offene Chats">
           <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
         </button>
-        <button class="model-chip" id="model-chip" aria-label="Choose model">
+        <button class="model-chip" id="model-chip" aria-label="Modell auswählen">
           <span class="dot" id="status-dot"></span>
           <span id="model-label">auto</span>
           <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
@@ -232,7 +232,7 @@
       </header>
 
       <div id="system-prompt-bar" class="system-prompt-bar">
-        <textarea id="chatPrompt" rows="2" placeholder="System prompt (this conversation)"></textarea>
+        <textarea id="chatPrompt" rows="2" placeholder="System-Prompt (dieses Gespräch)"></textarea>
         <button id="hide-system-prompt" type="button" aria-label="Systemprompt ausblenden" aria-expanded="true">⌃</button>
       </div>
       <div id="pin_container" aria-live="polite"></div>
@@ -279,17 +279,17 @@
         <div id="attachments" class="attachments" aria-live="polite"></div>
         <div class="composer-inner">
           <input id="file-input" type="file" multiple accept="image/*,text/*,.txt,.md,.json,.js,.ts,.py,.html,.css,.csv,.xml,.yml,.yaml,.pdf" hidden />
-          <button type="button" class="icon-btn attach" id="attach" aria-label="Attach file">
+          <button type="button" class="icon-btn attach" id="attach" aria-label="Datei anhängen">
             <svg viewBox="0 0 24 24"><path d="m21.44 11.05-8.49 8.49a5 5 0 1 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.49a2 2 0 1 1-2.83-2.83l7.78-7.78"/></svg>
           </button>
           <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Chat-Tools" aria-haspopup="true" aria-expanded="false" title="Chat-Tools">⚙<span id="chat-tools-badge" hidden>0</span></button>
           <button type="button" class="icon-btn attach" id="code-insert" aria-label="Codeblock einfügen" title="Codeblock einfügen">&lt;/&gt;</button>
-          <button type="button" class="icon-btn attach" id="add-message" aria-label="Add message without sending" title="Nachricht hinzufügen">⊞</button>
+          <button type="button" class="icon-btn attach" id="add-message" aria-label="Nachricht hinzufügen ohne zu senden" title="Nachricht hinzufügen">⊞</button>
           <button type="button" class="icon-btn attach" id="regenerate" aria-label="Letzte Antwort neu generieren" title="Neu generieren">↻</button>
-          <button type="button" class="icon-btn attach" id="mic" aria-label="Voice input">
+          <button type="button" class="icon-btn attach" id="mic" aria-label="Spracheingabe">
             <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v4m-4 0h8"/></svg>
           </button>
-          <textarea id="input" rows="1" placeholder="Message G4F..." data-translate="true" enterkeyhint="send"></textarea>
+          <textarea id="input" rows="1" placeholder="Nachricht an G4F..." data-translate="true" enterkeyhint="send"></textarea>
           <button type="submit" id="send" class="send" aria-label="Absenden">
             <svg class="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
             <svg class="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
@@ -357,13 +357,13 @@
       <div class="field">
         <label data-translate="true">Design</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">System</button><button data-theme="dark" data-translate="true">Dunkel</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">System</button><button data-theme="dark" data-translate="true">Dunkel</button><button data-theme="light" data-translate="true">Hell</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Einstellungskategorien" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
-        <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>
+        <button class="btn ghost" id="test-server" data-translate="true">Verbindung testen</button>
         <button class="btn primary" id="save-settings" data-translate="true">Speichern</button>
       </div>
       <p class="muted small" id="server-status"></p>
@@ -384,7 +384,7 @@
     </div>
   </div>
   <div id="media-lightbox" class="media-lightbox" hidden><button id="lightbox-close" aria-label="Schließen">×</button><img alt="" /></div>
-  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Language selection"></iframe></div>
+  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Sprachauswahl"></iframe></div>
   <a id="download" hidden aria-hidden="true"></a>
   <div id="toast" class="toast" role="status"></div>
   <script src="./markdown.js?v=2026.12.12"></script>

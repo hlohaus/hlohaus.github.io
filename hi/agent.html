@@ -791,7 +791,7 @@
             <span class="brand-badge">g4f MCP Agent</span>
         </div>
         <div class="nav-links">
-            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Toggle Sidebar Panel"><i class="fa-solid fa-bars-staggered"></i> पैनल टॉगल करें</button>
+            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="साइडबार पैनल टॉगल करें"><i class="fa-solid fa-bars-staggered"></i> पैनल टॉगल करें</button>
             <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> कोड IDE</a>
             <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> क्लासिक चैट</a>
             <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> MCP दस्तावेज़</a>
@@ -821,12 +821,12 @@
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Model Identifier (Provider:Model or Model)</label>
-                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
+                    <label class="form-label">मॉडल पहचानकर्ता (प्रदाता:मॉडल या मॉडल)</label>
+                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="उदा. Copilot:gpt-4o या gpt-4o">
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Max Tool Round-trips</label>
+                    <label class="form-label">अधिकतम टूल राउंड-ट्रिप्स</label>
                     <div class="slider-container">
                         <input type="range" id="max-steps" class="slider" min="1" max="16" value="8">
                         <span id="max-steps-val" class="slider-value">8</span>
@@ -834,14 +834,14 @@
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Timeout (seconds)</label>
+                    <label class="form-label">टाइमआउट (सेकंड)</label>
                     <input type="number" id="agent-timeout" class="form-input" value="45" min="10" max="120">
                 </div>
             </div>
 
             <div class="panel-card">
                 <div class="panel-title">
-                    <span><i class="fa-solid fa-screwdriver-wrench"></i> Active MCP Tools</span>
+                    <span><i class="fa-solid fa-screwdriver-wrench"></i> सक्रिय MCP टूल</span>
                     <button id="refresh-tools-btn" class="nav-btn" style="padding: 0.2rem 0.5rem; font-size: 0.75rem;">
                         <i class="fa-solid fa-rotate"></i>
                     </button>
@@ -860,7 +860,7 @@
                             <i class="fa-solid fa-code tool-icon"></i>
                             <span>python_execute</span>
                         </div>
-                        <span class="tool-tag">Sandbox</span>
+                        <span class="tool-tag">सैंडबॉक्स</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
@@ -872,23 +872,23 @@
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-folder-open tool-icon"></i>
-                            <span>file_read / write</span>
+                            <span>फ़ाइल_पढ़ें / लिखें</span>
                         </div>
-                        <span class="tool-tag">Workspace</span>
+                        <span class="tool-tag">कार्यक्षेत्र</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-window-maximize tool-icon"></i>
-                            <span>browser_navigate</span>
+                            <span>ब्राउज़र_नेविगेट</span>
                         </div>
                         <span class="tool-tag">CDP</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <svg class="brand-icon tool-icon" width="16" height="16" style="color:#10b981;" aria-hidden="true"><use href="/dist/img/brand-icons.svg#chrome"></use></svg>
-                            <span>WebMCP Browser Tools</span>
+                            <span>WebMCP ब्राउज़र उपकरण</span>
                         </div>
-                        <span class="tool-tag">Client</span>
+                        <span class="tool-tag">क्लाइंट</span>
                     </div>
                 </div>
             </div>
@@ -902,8 +902,7 @@
                 <div class="message-row agent">
                     <div class="avatar"><i class="fa-solid fa-robot"></i></div>
                     <div class="message-bubble">
-                        Hello! I am your <strong>AgentTools</strong> autonomous assistant.
-                        I can execute Python scripts, perform web searches, manage workspace files, and run browser automation. What task would you like me to tackle today?
+                        नमस्ते! मैं आपका <strong>एजेंटउपकरण</strong> स्वायत्त सहायक। मैं पायथन स्क्रिप्ट चला सकता हूँ, वेब खोज कर सकता हूँ, वर्कस्पेस फ़ाइलें प्रबंधित कर सकता हूँ, और ब्राउज़र ऑटोमेशन चला सकता हूँ। आज आप मुझे कौन सा कार्य देना चाहेंगे?
                     </div>
                 </div>
             </div>
@@ -911,13 +910,13 @@
             <!-- Prompt Suggestions -->
             <div class="prompt-chips">
                 <div class="chip" onclick="usePrompt('Search the web for the latest breakthrough in quantum computing.')">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search latest AI news
+                    <i class="fa-solid fa-magnifying-glass"></i> नवीनतम AI समाचार खोजें
                 </div>
                 <div class="chip" onclick="usePrompt('Calculate the 40th Fibonacci number using Python execute.')">
-                    <i class="fa-solid fa-calculator"></i> Calculate Fibonacci(40) in Python
+                    <i class="fa-solid fa-calculator"></i> पायथन में फिबोनाची(40) की गणना करें
                 </div>
                 <div class="chip" onclick="usePrompt('List the files in the workspace and write a summary.')">
-                    <i class="fa-solid fa-folder"></i> Inspect workspace files
+                    <i class="fa-solid fa-folder"></i> वर्कस्पेस फ़ाइलों का निरीक्षण करें
                 </div>
             </div>
 
@@ -941,7 +940,7 @@
             <div class="modal-header">
                 <div style="display:flex;align-items:center;gap:0.6rem;">
                     <i class="fa-solid fa-file-code" style="color:var(--primary);"></i>
-                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">filename.txt</span>
+                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">फ़ाइलनाम.txt</span>
                 </div>
                 <div style="display:flex;gap:0.5rem;align-items:center;">
                     <button class="tool-copy-btn" onclick="copyModalCode()"><i class="fa-solid fa-copy"></i> कॉपी करें</button>
@@ -951,7 +950,7 @@
             <textarea id="modal-code-body" class="modal-code-area" spellcheck="false"></textarea>
             <div class="modal-footer">
                 <button class="nav-btn" onclick="closeFileModal()">बंद करें</button>
-                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Code IDE</a>
+                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> कोड IDE में खोलें</a>
             </div>
         </div>
     </div>

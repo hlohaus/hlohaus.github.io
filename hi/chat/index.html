@@ -730,21 +730,21 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             </section>
 
             <footer class="chat-footer">
-                <div class="chat-toolbar" role="region" aria-label="Chat controls">
+                <div class="chat-toolbar" role="region" aria-label="चैट नियंत्रण">
                     <div id="input-count" class="">
-                        <button class="hide-input" aria-label="Hide input">
+                        <button class="hide-input" aria-label="इनपुट छुपाएं">
                             <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
                         </button>
                         <label for="agree" class="text" onclick="this.innerText='';"></label>
                     </div>
                     <div class="stop_generating stop_generating-hidden" role="region" aria-live="assertive">
-                        <button id="cancelButton" aria-label="Stop generating response">
+                        <button id="cancelButton" aria-label="प्रतिक्रिया उत्पन्न करना बंद करें">
                             <span>उत्पादन रोकें</span>
                             <i class="fa-solid fa-stop" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="regenerate" role="region" aria-live="polite">
-                        <button id="regenerateButton" aria-label="Regenerate last response">
+                        <button id="regenerateButton" aria-label="अंतिम प्रतिक्रिया पुनः उत्पन्न करें">
                             <span>पुनः उत्पन्न करें</span>
                             <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                         </button>
@@ -755,7 +755,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <div id="media-select" class="media-select hidden" aria-label="Media input options" role="group">
+                <div id="media-select" class="media-select hidden" aria-label="मीडिया इनपुट विकल्प" role="group">
                     <label class="image-select" for="image" title="छवि फ़ाइल चुनें">
                         <input
                           type="file"
@@ -763,7 +763,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           name="image"
                           accept="image/*"
                           required
-                          aria-label="Select an image file"
+                          aria-label="एक छवि फ़ाइल चुनें"
                         />
                         <i class="fa-regular fa-image" aria-hidden="true"></i>
                     </label>
@@ -775,7 +775,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           accept="image/*"
                           capture="camera"
                           required
-                          aria-label="Capture a photo using camera"
+                          aria-label="कैमरे का उपयोग करके फोटो लें"
                         />
                         <i class="fa-solid fa-camera" aria-hidden="true"></i>
                     </label>
@@ -786,7 +786,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <button class="add-link" type="button" title="लिंक जोड़ें" aria-label="लिंक जोड़ें">
                         <i class="fa-solid fa-link" aria-hidden="true"></i>
                     </button>
-                    <button class="close" type="button" aria-label="Close media selector">
+                    <button class="close" type="button" aria-label="मीडिया चयनकर्ता बंद करें">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
