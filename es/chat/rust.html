@@ -161,16 +161,16 @@
 
   <div id="app" class="app">
     <!-- Drawer with conversations -->
-    <aside id="drawer" class="drawer" aria-label="Conversations">
+    <aside id="drawer" class="drawer" aria-label="Conversaciones">
       <div class="drawer-head">
         <div class="brand"><img class="logo" src="/chat/g4f.svg" alt="" aria-hidden="true" /><span data-translate="true">Chats</span></div>
-        <button class="icon-btn" id="new-chat" title="New chat" aria-label="New chat">
+        <button class="icon-btn" id="new-chat" title="Nuevo chat" aria-label="Nuevo chat">
           <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
       </div>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="chat-search" type="search" placeholder="Search chats" data-translate="true" autocomplete="off" />
+        <input id="chat-search" type="search" placeholder="Buscar chats" data-translate="true" autocomplete="off" />
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="Información de nivel de usuario y uso">
         <div class="tier-row">
@@ -193,7 +193,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Verify</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Conversación privada</button>
+      <button class="drawer-settings" id="new-private-chat" title="Conversación privada (no guardada)">🕶 Conversación privada</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon features and options">
         <div class="addon-panel-head"><span data-translate="true">Complementos</span>
@@ -215,10 +215,10 @@
 
     <main class="main">
       <header class="topbar">
-        <button class="icon-btn" id="toggle-drawer" aria-label="Open chats">
+        <button class="icon-btn" id="toggle-drawer" aria-label="Chats abiertos">
           <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
         </button>
-        <button class="model-chip" id="model-chip" aria-label="Choose model">
+        <button class="model-chip" id="model-chip" aria-label="Elegir modelo">
           <span class="dot" id="status-dot"></span>
           <span id="model-label">auto</span>
           <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
@@ -332,10 +332,10 @@
       <div class="field">
         <label for="server-url" data-translate="true">Servidor</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Cualquier servidor gpt4free: ejecutar <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Cualquier servidor gpt4free: ejecutar <code>g4f api</code> localmente, o usa una instancia remota.</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">Proveedor: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Iniciar sesión con G4F</button>
         </div>
       </div>
       <div class="field">
@@ -344,26 +344,26 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">Proveedor</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">Automático (AnyProvider)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">Mostrar razonamiento</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">Leer respuestas en voz alta</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">Tema</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">Sistema</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">Sistema</button><button data-theme="dark" data-translate="true">Oscuro</button><button data-theme="light" data-translate="true">Claro</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Categorías de configuración" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
-        <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>
+        <button class="btn ghost" id="test-server" data-translate="true">Probar conexión</button>
         <button class="btn primary" id="save-settings" data-translate="true">Guardar</button>
       </div>
       <p class="muted small" id="server-status"></p>

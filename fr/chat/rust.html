@@ -258,20 +258,20 @@
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">Outils de discussion</strong><span class="muted small" data-translate="true">Les outils s'appliquent à vos prochains messages.</span>
         <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Recherche Web <small data-translate="true">Fonder les réponses sur des résultats récents</small><span class="tool-state">Désactivé</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Réponses axées sur le code, fichiers complets, tests</small><span class="tool-state">Désactivé</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Mode codage <small data-translate="true">Réponses axées sur le code, fichiers complets, tests</small><span class="tool-state">Désactivé</span></button>
         <label class="tool-row">Effort de raisonnement
           <select id="chat-tools-reasoning-effort" aria-label="Effort de raisonnement">
             <option value="" data-translate="true">Par défaut</option><option value="none" data-translate="true">Aucun</option><option value="low" data-translate="true">Faible</option>
             <option value="medium" data-translate="true">Moyenne</option><option value="high" data-translate="true">Élevée</option><option value="xhigh" data-translate="true">Très élevé</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">Choisir les outils que le modèle peut appeler</small><span id="chat-tools-mcp-state" class="tool-state">Aucun</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 Outils MCP <small data-translate="true">Choisir les outils que le modèle peut appeler</small><span id="chat-tools-mcp-state" class="tool-state">Aucun</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
         <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-camera" data-translate="true">📷 Caméra</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 Enregistrer l'audio</button>
+        <button type="button" id="media-link" data-translate="true">🔗 Ajouter un lien</button>
         <button type="button" id="media-close" aria-label="Fermer le sélecteur de médias">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -330,9 +330,9 @@
       <div class="grabber"></div>
       <h2 data-translate="true">Paramètres</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">Serveur</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">N'importe quel serveur gpt4free : exécuter <code>g4f api</code> locally, or use a remote instance.</small>
         <div class="detected-provider" id="detected-provider" hidden>
           <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
           <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
