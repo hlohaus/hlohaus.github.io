@@ -206,8 +206,8 @@
 <span class="pl-v">OPENAI_API_KEY</span><span class="pl-k">=</span><span class="pl-s">your_openai_key</span></pre></div>
 <p>Providers may require additional environment variables; consult individual provider docs in <code class="notranslate">g4f/Provider/</code>.</p>
 <h2>4. Use the route in code</h2>
-<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
-<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>()
+<div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Cliente</span>
+<span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Cliente</span>()
 
 <span class="pl-s1">res</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"openclaw"</span>,
