@@ -301,7 +301,7 @@ server's (<code>g4f_*</code> tools: <code>file_read</code>, <code>file_write</co
 <tr>
 <td><code>g4f</code> (default)</td>
 <td><code>g4f mcp</code> over stdio, working in the directory OpenCode was opened in (<code>G4F_DIR={env:PWD}</code>)</td>
-<td>OpenCode's own on a normal host; g4f <code>shell_execute</code> when the MCP server detects a sandbox (container, or <code>G4F_SANDBOX=1</code>)</td>
+<td>OpenCode's own on a normal host; g4f <code>shell_execute</code> in a sandbox (the harness writes the explicit <code>G4F_MCP_SHELL=1</code> opt-in into the local MCP server's environment) or when <code>G4F_MCP_SHELL=1</code> is set</td>
 </tr>
 <tr>
 <td><code>sandbox</code></td>

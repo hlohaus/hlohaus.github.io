@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "b304d10911ea1e701f33bd8278222d14a27ff62f9604ad57366afd752562e0dd",
-      "markdown_sha256": "d7b2ca436c070214abd748c9e4389cec7aeb2923b25ba49ab8148eb13a429060"
+      "html_sha256": "389655a8414759cbb7067b290616d59299a9b11123e4f33c9a66b5c758c0b429",
+      "markdown_sha256": "a4cf32c1e3cbf619a32ccaf32b8ccea67325d299771aff9ddd863eb3703ce7da"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -52,8 +52,8 @@
     },
     "harnesses.md": {
       "html": "harnesses.html",
-      "html_sha256": "37092f68f62c6dc4dddd7c5d2029f82cce850ab02d02057ea2c96b4a8d3f9e38",
-      "markdown_sha256": "8c9eb0918aa9c864d2ce967db3576001843bf3ea023489c298f5f11354afbf66"
+      "html_sha256": "332172cff1594bff6cf192388a6dc73cbba6bcc9754b93868e40f96d123b3f59",
+      "markdown_sha256": "6b9e61f593fdf6c62bc10ef699ca411e5a25bc8cf44c9ab1a0eaab50ef4d3a35"
     },
     "issue-3547-providers.md": {
       "html": "issue-3547-providers.html",

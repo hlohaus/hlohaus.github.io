@@ -791,7 +791,7 @@
             <span class="brand-badge">g4f MCP Agent</span>
         </div>
         <div class="nav-links">
-            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Toggle Sidebar Panel"><i class="fa-solid fa-bars-staggered"></i> Alternar Painel</button>
+            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Alternar painel lateral"><i class="fa-solid fa-bars-staggered"></i> Alternar Painel</button>
             <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> IDE de Código</a>
             <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> Chat Clássico</a>
             <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> Documentação MCP</a>
@@ -822,7 +822,7 @@
 
                 <div class="form-group">
                     <label class="form-label">Identificador do Modelo (Provedor:Modelo ou Modelo)</label>
-                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
+                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="ex.: Copilot:gpt-4o ou gpt-4o">
                 </div>
 
                 <div class="form-group">
@@ -902,8 +902,7 @@
                 <div class="message-row agent">
                     <div class="avatar"><i class="fa-solid fa-robot"></i></div>
                     <div class="message-bubble">
-                        Olá! Eu sou o seu <strong>Ferramentas do Agente</strong> autonomous assistant.
-                        I can execute Python scripts, perform web searches, manage workspace files, and run browser automation. What task would you like me to tackle today?
+                        Olá! Eu sou o seu <strong>Ferramentas do Agente</strong> assistente autônomo. Posso executar scripts Python, realizar pesquisas na web, gerenciar arquivos do workspace e executar automação de navegador. Qual tarefa você gostaria que eu resolvesse hoje?
                     </div>
                 </div>
             </div>
@@ -911,13 +910,13 @@
             <!-- Prompt Suggestions -->
             <div class="prompt-chips">
                 <div class="chip" onclick="usePrompt('Search the web for the latest breakthrough in quantum computing.')">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search latest AI news
+                    <i class="fa-solid fa-magnifying-glass"></i> Pesquisar as últimas notícias sobre IA
                 </div>
                 <div class="chip" onclick="usePrompt('Calculate the 40th Fibonacci number using Python execute.')">
-                    <i class="fa-solid fa-calculator"></i> Calculate Fibonacci(40) in Python
+                    <i class="fa-solid fa-calculator"></i> Calcular Fibonacci(40) em Python
                 </div>
                 <div class="chip" onclick="usePrompt('List the files in the workspace and write a summary.')">
-                    <i class="fa-solid fa-folder"></i> Inspect workspace files
+                    <i class="fa-solid fa-folder"></i> Inspecionar arquivos do workspace
                 </div>
             </div>
 
@@ -951,7 +950,7 @@
             <textarea id="modal-code-body" class="modal-code-area" spellcheck="false"></textarea>
             <div class="modal-footer">
                 <button class="nav-btn" onclick="closeFileModal()">Fechar</button>
-                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Code IDE</a>
+                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Abrir no Code IDE</a>
             </div>
         </div>
     </div>

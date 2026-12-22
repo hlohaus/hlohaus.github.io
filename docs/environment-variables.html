@@ -566,15 +566,15 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 </tr>
 <tr>
 <td><code>G4F_MCP_SAFE_MODE</code></td>
-<td>Force MCP safe mode on/off with the same boolean values</td>
-<td>auto (off in a sandbox, on on a host)</td>
+<td>Force MCP safe mode on/off with the same boolean values; <code>1</code> also disables <code>shell_execute</code></td>
+<td>on (everywhere; container detection never disables it)</td>
 <td><code>g4f/mcp/sandbox.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_MCP_SHELL</code></td>
-<td>Force the MCP <code>shell_execute</code> tool on/off</td>
-<td>auto (on in a sandbox)</td>
-<td><code>g4f/mcp/sandbox.py</code></td>
+<td>Explicit opt-in to the MCP <code>shell_execute</code> tool (<code>1</code> registers it; container detection alone never does). Over HTTP, privileged exec/write tools also require a valid <code>G4F_API_KEY</code> or a loopback connection — set <code>G4F_API_KEY</code> before exposing the server on a network</td>
+<td>off</td>
+<td><code>g4f/mcp/sandbox.py</code>, <code>g4f/mcp/server.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_MCP_BROWSER_IDLE_TIMEOUT</code></td>
