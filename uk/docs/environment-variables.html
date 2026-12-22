@@ -305,7 +305,7 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 </tr>
 <tr>
 <td><code>G4F_ENABLE_AUDIT_LOG</code></td>
-<td><code>1</code>/<code>true</code>/<code>yes</code>: log request/response bodies. Set to <code>1</code> automatically in GUI+debug mode</td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>: log request/response bodies in <code>/api/logs</code> (secret fields redacted, <code>/v1/secret/*</code> bodies never logged). Explicit opt-in only; GUI+debug/Docker do not enable it</td>
 <td>off</td>
 <td><code>g4f/api/__init__.py</code></td>
 </tr>
@@ -362,6 +362,18 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td>File recording lately used provider/model pairs</td>
 <td><code>~/.g4f/cache/lately_used.json</code></td>
 <td><code>g4f/providers/provider_router.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MODELS_CACHE_TTL</code></td>
+<td>Seconds an OpenAI-template provider's model catalogue stays cached (read at import; invalid values fall back to the default, empty catalogues expire after 300s)</td>
+<td><code>3600</code></td>
+<td><code>g4f/Provider/template/OpenaiTemplate.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_MODELS_CACHE_FILE</code></td>
+<td>File that catalogue cache is persisted to; empty string keeps it in memory only</td>
+<td><code>&lt;cache dir&gt;/models_cache.json</code></td>
+<td><code>g4f/Provider/template/OpenaiTemplate.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_DISABLE_CIRCUIT_BREAKER</code></td>
@@ -471,6 +483,12 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>1</code>/<code>true</code>/<code>yes</code>: run the browser headless</td>
 <td><code>True</code></td>
 <td><code>g4f/cookies.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_BROWSER_WINDOW</code></td>
+<td>Where a visible (non-headless) browser window opens: <code>normal</code>, or <code>offscreen</code> to place it outside the screen. Providers that need a real window (OpenaiChat, ChatGPT, Copilot...) keep working without Chrome popping up; switch back to <code>normal</code> when you have to log in</td>
+<td><code>normal</code></td>
+<td><code>g4f/cookies.py</code>, <code>g4f/requests/cdp.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_BROWSER_MODE</code></td>
@@ -735,10 +753,12 @@ has auth-gated models, or has a <code>login_url</code>. <code>&lt;PARENT&gt;</co
 <code>POLLINATIONS_API_KEY</code>, <code>DEEPINFRA_API_KEY</code>, <code>TOGETHER_API_KEY</code>,
 <code>CHEAPERINFERENCE_API_KEY</code>, <code>APIROUTE_API_KEY</code>, <code>ORCAROUTER_API_KEY</code>,
 <code>REQUESTY_API_KEY</code>, <code>BLAZEAPI_API_KEY</code>, <code>AIHUBMIX_API_KEY</code>,
-<code>ZENMUX_API_KEY</code>, <code>VOIDAI_API_KEY</code>,
+<code>ZENMUX_API_KEY</code>, <code>VOIDAI_API_KEY</code>, <code>MUSE_API_KEY</code>
+(the Muse provider also falls back to Meta's documented <code>MODEL_API_KEY</code>),
 <code>OLLAMA_API_KEY</code> і <code>OPENROUTERFREE_API_KEY</code> all work without being named
-in code. Two aliases are special-cased: <code>GeminiPro</code> falls back to
-<code>GEMINI_API_KEY</code>, and <code>OpenaiAPI</code> falls back to <code>OPENAI_API_KEY</code>. A key
+in code. Aliases are special-cased: <code>GeminiPro</code> falls back to
+<code>GEMINI_API_KEY</code>, <code>OpenaiAPI</code> to <code>OPENAI_API_KEY</code>, and <code>Muse</code> to
+<code>MODEL_API_KEY</code>. A key
 passed in the request wins over the environment; a stored key (provider
 login) is used when neither is present. <code>example.env</code> lists the common ones.</p>
 <h3>Provider-specific variables</h3>
@@ -978,6 +998,12 @@ offered when its variable is set; keyless APIs need nothing.</p>
 <td><code>g4f/browsing/browse.py</code></td>
 </tr>
 <tr>
+<td><code>SEARCHAPI_API_KEY</code></td>
+<td>SearchApi API key</td>
+<td>—</td>
+<td><code>g4f/browsing/browse.py</code></td>
+</tr>
+<tr>
 <td><code>JINA_API_KEY</code></td>
 <td>Jina API key (availability check in the catalog)</td>
 <td>—</td>
@@ -1119,6 +1145,18 @@ time by the domain router (see sandbox section).</p>
 <td>build</td>
 <td><code>projects/android/prepare_llama.py</code></td>
 </tr>
+<tr>
+<td><code>G4F_CMD_PROVIDER</code></td>
+<td>Постачальник <code>g4f cmd</code> asks for the command (<code>--provider</code> wins)</td>
+<td><code>Локальний</code></td>
+<td><code>g4f/cli/cmd.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_CMD_MODEL</code></td>
+<td>Модель <code>g4f cmd</code> asks (<code>--model</code> wins)</td>
+<td>Llama 3.2 3B for <code>Локальний</code>, else the provider default</td>
+<td><code>g4f/cli/cmd.py</code></td>
+</tr>
 </tbody>
 </table>
 <h2>Sandbox / domain routing / desktop</h2>
@@ -1209,6 +1247,12 @@ time by the domain router (see sandbox section).</p>
 <td>User id inside the sandbox container</td>
 <td><code>1000</code></td>
 <td><code>bin/start-sandbox-desktop.sh</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_USER</code></td>
+<td>User name inside the slim/armv7 Docker images (build arg, exported in the image)</td>
+<td><code>g4f</code></td>
+<td><code>docker/Dockerfile-slim</code>, <code>docker/Dockerfile-armv7</code></td>
 </tr>
 <tr>
 <td><code>G4F_APP_DIR</code></td>
@@ -1374,6 +1418,124 @@ time by the domain router (see sandbox section).</p>
 </table>
 <p>(OmniRoute, Ollama, llama.cpp and pi-freeflow use the same pattern; see
 "Local models and gateways".)</p>
+<h3>Sandbox menu launchers (<code>bin/sandbox-cli</code> and friends)</h3>
+<p>The explicit <code>G4F_SANDBOX_*</code> overrides win over the saved Sandbox
+Settings file, which wins over the shared <code>G4F_MODEL</code>/<code>G4F_PROVIDER</code>/
+<code>G4F_PROXY</code>/<code>$HOME</code> values (see <code>docker/sandbox-menu/README.md</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Purpose</th>
+<th>За замовчуванням</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_SANDBOX_MODEL</code></td>
+<td>Model the launchers register as the tools' default</td>
+<td>saved setting, else <code>G4F_MODEL</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code>, <code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_PROVIDER</code></td>
+<td>Provider pinned by prefixing the chosen model</td>
+<td>saved setting, else <code>G4F_PROVIDER</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code>, <code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_API_KEY</code></td>
+<td>API key shared by the tray-started server and the launchers; set-but-empty clears it</td>
+<td>saved setting, else <code>G4F_API_KEY</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code>, <code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_PROXY</code></td>
+<td>Proxy exported to launched tools</td>
+<td>saved setting, else <code>G4F_PROXY</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code>, <code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_HOME</code></td>
+<td>Scratch <code>HOME</code> applied to launched tools</td>
+<td>saved setting, else real <code>HOME</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_ENV</code></td>
+<td>Sandbox Settings env file</td>
+<td><code>~/.config/g4f-sandbox/env</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code>, <code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_MITM_DIR</code></td>
+<td>mitmproxy CA/state directory for the sandbox proxy</td>
+<td><code>~/.config/g4f-sandbox/mitmproxy</code></td>
+<td><code>bin/sandbox-cli</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_SETTINGS_BIN</code></td>
+<td>Path of the <code>sandbox-settings</code> editor script</td>
+<td>next to <code>sandbox-cli</code>, else <code>PATH</code></td>
+<td><code>bin/sandbox-cli</code></td>
+</tr>
+<tr>
+<td><code>G4F_API_BASE_URL</code></td>
+<td>g4f API base URL (with <code>/v1</code>) the launchers point tools at</td>
+<td>виявлено <code>http://127.0.0.1:{8080,9090}/v1</code>, else <code>http://127.0.0.1:8080/v1</code></td>
+<td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code></td>
+</tr>
+<tr>
+<td><code>G4F_OPENCODE_TOOLS</code></td>
+<td>OpenCode tool mode: <code>g4f</code> (server MCP), <code>sandbox</code> (server <code>/mcp</code>) or <code>native</code> (OpenCode's own tools)</td>
+<td><code>g4f</code></td>
+<td><code>bin/sandbox-cli</code></td>
+</tr>
+<tr>
+<td><code>G4F_BIN_DIR</code></td>
+<td>Directory whose commands make up the container command inventory</td>
+<td><code>/g4f-bin</code></td>
+<td><code>bin/sandbox-cli</code></td>
+</tr>
+<tr>
+<td><code>G4F_DOCS_DIR</code></td>
+<td>Cache directory of the <code>sandbox-docs</code> page renderer</td>
+<td><code>~/.cache/g4f-docs</code></td>
+<td><code>bin/sandbox-docs</code></td>
+</tr>
+<tr>
+<td><code>G4F_DOCS_TTL</code></td>
+<td>Seconds before a cached docs page is fetched again (<code>0</code> always refreshes)</td>
+<td><code>86400</code></td>
+<td><code>bin/sandbox-docs</code></td>
+</tr>
+<tr>
+<td><code>G4F_TRAY_SERVER_COMMAND</code></td>
+<td>Command <code>sandbox-tray</code> launches as the API server (shell-split)</td>
+<td><code>g4f-go api</code>, else <code>python -m g4f api</code></td>
+<td><code>bin/sandbox-tray</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_CLI_DIR</code></td>
+<td>Directory <code>g4f-go</code> writes its embedded <code>sandbox-cli</code> script to</td>
+<td><code>&lt;user cache dir&gt;/g4f-go</code></td>
+<td><code>g4f-go/polli/localcli.go</code></td>
+</tr>
+<tr>
+<td><code>G4F_ANDROID_FILES_DIR</code></td>
+<td>Writable directory for <code>g4f-go</code> stamps/caches on Android/Termux</td>
+<td><code>~/g4f-go-runtime</code></td>
+<td><code>g4f-go/runtime_android.go</code></td>
+</tr>
+<tr>
+<td><code>G4F_WINDOW_BROWSER</code></td>
+<td>Browser executable for <code>g4f-go</code> window mode</td>
+<td>auto-detected</td>
+<td><code>g4f-go/window.go</code></td>
+</tr>
+</tbody>
+</table>
 <h2>Discord bot</h2>
 <p>All read once at import in <code>projects/discord-bot/bot.py</code> (its own <code>.env</code> is
 loaded from the working directory). <code>G4F_MODEL</code>, <code>G4F_PROXY</code>, <code>G4F_API_KEY</code>
@@ -1895,7 +2057,10 @@ environment variables; it <em>sets</em> <code>G4F_CONTAINER</code>, <code>G4F_WE
 <code>projects/android/app/src/main/python/bootstrap.py</code>).</p>
 <h2>Not user configuration</h2>
 <ul><li><p>Written by g4f itself: <code>G4F_API_HOST</code>, <code>G4F_API_PORT</code>, <code>G4F_API_SSL</code>
-(above), plus the variables the harness exports to the coding-agent
+(above); the sandbox launchers' internal <code>G4F_AUTO_MODEL</code>,
+<code>G4F_PROVIDER_MODEL</code>, <code>G4F_DOCS_URL</code> і <code>G4F_HARNESS</code> (assigned and
+exported by <code>bin/sandbox-cli</code> for the tools it launches — setting them
+beforehand has no effect); plus the variables the harness exports to the coding-agent
 processes it launches (<code>ANTHROPIC_BASE_URL</code>, <code>ANTHROPIC_MODEL</code>,
 <code>ANTHROPIC_DEFAULT_&lt;TIER&gt;_MODEL</code>, <code>ANTHROPIC_SMALL_FAST_MODEL</code>,
 <code>DEEPSEEK_MODEL</code>, <code>GROK_MODEL</code>, <code>MUSE_MODEL</code>, <code>GEMINI_MODEL</code>,

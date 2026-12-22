@@ -27,8 +27,8 @@
     },
     "browsing.md": {
       "html": "browsing.html",
-      "html_sha256": "e08f7e5cd84dd6946ae3c4c70c691f2a4f7f1876ac373f7b6afe83a3f0e84067",
-      "markdown_sha256": "8b676c69f8dd9ddccba0134fadcdd9d22961e40de9eb2384058008d1f000b07f"
+      "html_sha256": "a85124e955ce8535fc8e7dbdb0adcb006cd039c7d8b6b2ef3e14776337746af0",
+      "markdown_sha256": "7e1c38cabe087c0a2af86ef195c4c5a3a4b431e965cd3d31a98059238cff4e3d"
     },
     "build-workflow.md": {
       "html": "build-workflow.html",
@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "195b4fa00e0df90e4d31b0f4686447b5df807073935bd8a0a0dee0c5916263f6",
-      "markdown_sha256": "9b7969fdccdfcc41b217330412ef6e48bb443add4d0966b629ead7a1c564524c"
+      "html_sha256": "b304d10911ea1e701f33bd8278222d14a27ff62f9604ad57366afd752562e0dd",
+      "markdown_sha256": "d7b2ca436c070214abd748c9e4389cec7aeb2923b25ba49ab8148eb13a429060"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
