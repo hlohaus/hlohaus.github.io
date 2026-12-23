@@ -1734,9 +1734,9 @@ och <code>G4F_MEDIA_PROVIDER</code> are documented above.</p>
 </tr>
 <tr>
 <td><code>G4F_DEBUG</code></td>
-<td>Any value: debug output in the Rust bridge's Python worker</td>
+<td><code>1</code>/<code>true</code>/<code>yes</code>/<code>on</code>: debug logging for the API/GUI server (same as <code>--debug</code>, incl. uvicorn log level); any value: debug output in the Rust bridge's Python worker. Colored logs: <code>FORCE_COLOR=1</code> forces, <code>NO_COLOR</code> disables, otherwise TTY detection</td>
 <td>off</td>
-<td><code>rust/crates/g4f-bridge/python/g4f_bridge_worker.py</code></td>
+<td><code>g4f/api/__init__.py</code>, <code>rust/crates/g4f-bridge/python/g4f_bridge_worker.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_BRIDGE_BENCH</code></td>
