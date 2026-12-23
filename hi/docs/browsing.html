@@ -68,7 +68,7 @@
   <script src="/dist/js/framework.js" defer></script>
 </head>
 <body class="translate docs">
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">सामग्री तक जाएँ</a>
 <header class="site-header is-solid">
   <div class="wrap">
     <a class="brand" href="/" aria-label="GPT4Free होम"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
@@ -149,7 +149,7 @@
         <div class="docs-nav-group">
           <h2>प्रोवाइडर</h2>
           <ul>
-            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/docs/providers/">सभी प्रदाता</a></li>
             <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
             <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
             <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
@@ -368,7 +368,7 @@ State is stored in <code>$G4F_CACHE_DIR/browsing/triggers.json</code>
 (<code>G4F_BROWSING_STORE</code> overrides the path).</p>
 <p><code>run-due</code> is the hook for a future scheduler/worker. It only runs triggers
 whose interval has elapsed.</p>
-<h2>सूचनाएं</h2>
+<h2>सूचनाएँ</h2>
 <pre><code class="language-http">GET    /v1/browsing/notifications?unread_only=true
 POST   /v1/browsing/notifications          # push a &quot;message finished&quot; event
 POST   /v1/browsing/notifications/read     # {&quot;id&quot;: &quot;…&quot;} or all
@@ -377,7 +377,7 @@ DELETE /v1/browsing/notifications</code></pre>
 Notification API: the 🔔 button in the chat toolbar asks for permission, and
 finished assistant messages plus new feed entries raise a notification when
 the tab is hidden. Unread chat messages are counted in the page title.</p>
-<h2>MCP tools</h2>
+<h2>MCP टूल</h2>
 <p>Agents get six tools backed by the same layer:</p>
 <ul><li><p><code>browsing_apis</code> — list the catalog and availability</p></li><li><p><code>browsing_search</code> — search one or more APIs</p></li><li><p><code>fast_browse</code> — fetch several URLs concurrently</p></li><li><p><code>browsing_execute</code> — execute an allow-listed catalog operation</p></li><li><p><code>live_feed</code> — read an RSS/Atom feed (optionally as a conversation)</p></li><li><p><code>browsing_triggers</code> — create/list/run/delete prompt-created triggers</p></li></ul>
 <h2>Python</h2>

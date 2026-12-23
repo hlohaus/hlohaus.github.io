@@ -258,20 +258,20 @@
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
         <strong data-translate="true">Công cụ trò chuyện</strong><span class="muted small" data-translate="true">Tools apply to your next messages.</span>
         <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Tìm kiếm web <small data-translate="true">Dựa câu trả lời trên kết quả mới</small><span class="tool-state">Tắt</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">Tắt</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Chế độ lập trình <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">Tắt</span></button>
         <label class="tool-row">Reasoning effort
           <select id="chat-tools-reasoning-effort" aria-label="Reasoning effort">
             <option value="" data-translate="true">Mặc định</option><option value="none" data-translate="true">Không có</option><option value="low" data-translate="true">Thấp</option>
             <option value="medium" data-translate="true">Trung bình</option><option value="high" data-translate="true">Cao</option><option value="xhigh" data-translate="true">Cực cao</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">Không có</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 Công cụ MCP <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">Không có</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 Hình ảnh</button>
+        <button type="button" id="media-camera" data-translate="true">📷 Máy ảnh</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 Ghi âm thanh</button>
+        <button type="button" id="media-link" data-translate="true">🔗 Thêm liên kết</button>
         <button type="button" id="media-close" aria-label="Đóng bộ chọn phương tiện">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -330,9 +330,9 @@
       <div class="grabber"></div>
       <h2 data-translate="true">Cài đặt</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">Máy chủ</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Máy chủ gpt4free bất kỳ: chạy <code>g4f api</code> locally, or use a remote instance.</small>
         <div class="detected-provider" id="detected-provider" hidden>
           <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
           <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>

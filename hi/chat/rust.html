@@ -256,16 +256,16 @@
       </button>
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
-        <strong data-translate="true">चैट टूल्स</strong><span class="muted small" data-translate="true">Tools apply to your next messages.</span>
+        <strong data-translate="true">चैट टूल्स</strong><span class="muted small" data-translate="true">टूल आपके अगले संदेशों पर लागू होते हैं।</span>
         <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 वेब खोज <small data-translate="true">उत्तरों को ताज़ा परिणामों पर आधारित करें</small><span class="tool-state">बंद</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 कोडिंग मोड <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">बंद</span></button>
-        <label class="tool-row">Reasoning effort
-          <select id="chat-tools-reasoning-effort" aria-label="Reasoning effort">
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 कोडिंग मोड <small data-translate="true">कोड-प्रथम उत्तर, पूरी फाइलें, परीक्षण</small><span class="tool-state">बंद</span></button>
+        <label class="tool-row">तर्क प्रयास
+          <select id="chat-tools-reasoning-effort" aria-label="तर्क प्रयास">
             <option value="" data-translate="true">डिफ़ॉल्ट</option><option value="none" data-translate="true">कोई नहीं</option><option value="low" data-translate="true">कम</option>
-            <option value="medium" data-translate="true">मध्यम</option><option value="high" data-translate="true">अधिक</option><option value="xhigh" data-translate="true">Extra high</option>
+            <option value="medium" data-translate="true">मध्यम</option><option value="high" data-translate="true">अधिक</option><option value="xhigh" data-translate="true">अत्यधिक उच्च</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP टूल्स <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">कोई नहीं</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP टूल्स <small data-translate="true">मॉडल द्वारा कॉल किए जा सकने वाले टूल चुनें</small><span id="chat-tools-mcp-state" class="tool-state">कोई नहीं</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
         <button type="button" id="media-image" data-translate="true">🖼 छवि</button>
@@ -302,7 +302,7 @@
   </div>
 
   <!-- Bottom sheet: model picker -->
-  <div class="sheet" id="model-sheet" role="dialog" aria-modal="true" aria-label="मॉडल्स">
+  <div class="sheet" id="model-sheet" role="dialog" aria-modal="true" aria-label="मॉडल">
     <div class="sheet-panel">
       <div class="grabber"></div>
       <h2 data-translate="true">मॉडल</h2>
@@ -318,7 +318,7 @@
       <div id="picker-tags" class="picker-tags"></div>
       <div class="picker-columns">
         <div><h3 data-translate="true">प्रोवाइडर</h3><div class="list" id="picker-providers"></div></div>
-        <div><h3>मॉडल्स <span id="picker-count" class="muted small">0</span></h3><div class="list" id="model-list"></div></div>
+        <div><h3>मॉडल <span id="picker-count" class="muted small">0</span></h3><div class="list" id="model-list"></div></div>
       </div>
       <p class="muted small" id="picker-detail" data-translate="true">बेस URL और त्वरित क्रियाएँ देखने के लिए एक मॉडल चुनें</p>
     </div>
@@ -332,10 +332,10 @@
       <div class="field">
         <label for="server-url" data-translate="true">सर्वर</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">कोई भी gpt4free सर्वर: चलाएं <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">कोई भी gpt4free सर्वर: चलाएं <code>g4f api</code> स्थानीय रूप से, या एक रिमोट इंस्टेंस का उपयोग करें।</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">प्रदाता: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">G4F के साथ साइन इन करें</button>
         </div>
       </div>
       <div class="field">
@@ -344,23 +344,23 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">प्रदाता</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">स्वचालित (AnyProvider)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">तर्क दिखाएँ</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">जवाबों को बोलकर सुनाएं</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">थीम</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">सिस्टम</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">सिस्टम</button><button data-theme="dark" data-translate="true">गहरा</button><button data-theme="light" data-translate="true">Light</button>
         </div>
       </div>
-      <nav class="settings-tabs" role="tablist" aria-label="Settings categories" id="settings-tabs"></nav>
+      <nav class="settings-tabs" role="tablist" aria-label="सेटिंग्स की श्रेणियाँ" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
         <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>

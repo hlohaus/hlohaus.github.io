@@ -267,10 +267,10 @@ Specifies the AI model to be used for the task. Examples include <code class="no
 ]</pre></div>
 </li>
 <li>
-<p><strong><code class="notranslate">web_search</code></strong>:<br>
+<p><strong><code class="notranslate">웹 검색</code></strong>:<br>
 <em>(Optional)</em> A Boolean flag indicating whether to enable internet-based search capabilities. If set to <strong>True</strong>, the system performs a web search using the provider’s native method to retrieve up-to-date information. This is especially useful for obtaining real-time or specific details not included in the model’s training data.</p>
 <ul>
-<li><strong>Providers Supporting</strong> <code class="notranslate">web_search</code>:</li>
+<li><strong>Providers Supporting</strong> <code class="notranslate">웹 검색</code>:</li>
 <li>ChatGPT</li>
 <li>HuggingChat</li>
 <li>Blackbox</li>
@@ -300,7 +300,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
                 <span class="pl-s">"content"</span>: <span class="pl-s">"Say this is a test"</span>
             }
         ],
-        <span class="pl-s1">web_search</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
+        <span class="pl-s1">웹 검색</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
     )
     
     <span class="pl-en">print</span>(<span class="pl-s1">response</span>.<span class="pl-c1">choices</span>[<span class="pl-c1">0</span>].<span class="pl-c1">message</span>.<span class="pl-c1">content</span>)
@@ -324,7 +324,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
                 <span class="pl-s">"content"</span>: <span class="pl-s">"Say this is a test"</span>
             }
         ],
-        <span class="pl-s1">web_search</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
+        <span class="pl-s1">웹 검색</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
     )
 
     <span class="pl-k">async</span> <span class="pl-k">for</span> <span class="pl-s1">chunk</span> <span class="pl-c1">in</span> <span class="pl-s1">stream</span>:
@@ -569,7 +569,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
         <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">self</span>.<span class="pl-c1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
             <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"gpt-4o-mini"</span>,
             <span class="pl-s1">메시지</span><span class="pl-c1">=</span><span class="pl-s1">self</span>.<span class="pl-c1">history</span>,
-            <span class="pl-s1">web_search</span><span class="pl-c1">=</span><span class="pl-c1">False</span>
+            <span class="pl-s1">웹 검색</span><span class="pl-c1">=</span><span class="pl-c1">False</span>
         )
         
         <span class="pl-c"># Add AI response to history</span>
@@ -600,7 +600,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
     <span class="pl-s1">asyncio</span>.<span class="pl-c1">run</span>(<span class="pl-en">main</span>())</pre></div>
 <hr>
 <h2>Search Tool Support</h2>
-<p>The <strong>Search Tool Support</strong> feature enables triggering a web search during chat completions. This is useful for retrieving real-time or specific data, offering a more flexible solution than <code class="notranslate">web_search</code>.</p>
+<p>The <strong>Search Tool Support</strong> feature enables triggering a web search during chat completions. This is useful for retrieving real-time or specific data, offering a more flexible solution than <code class="notranslate">웹 검색</code>.</p>
 <p><strong>Example Usage:</strong></p>
 <div class="highlight highlight-source-python"><pre class="notranslate"><span class="pl-k">import</span> <span class="pl-s1">asyncio</span>
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">AsyncClient</span>
@@ -651,7 +651,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
 </ul>
 <p><strong>Advantages of Search Tool Support:</strong></p>
 <ul>
-<li>Works with any provider, irrespective of <code class="notranslate">web_search</code> support.</li>
+<li>Works with any provider, irrespective of <code class="notranslate">웹 검색</code> support.</li>
 <li>Offers more customization and control over the search process.</li>
 <li>Bypasses provider-specific limitations.</li>
 </ul>
@@ -677,7 +677,7 @@ Specifies the AI model to be used for the task. Examples include <code class="no
                 <span class="pl-s">"content"</span>: <span class="pl-s">"Hello"</span>
             }
         ],
-        <span class="pl-s1">web_search</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
+        <span class="pl-s1">웹 검색</span> <span class="pl-c1">=</span> <span class="pl-c1">False</span>
     )
     
     <span class="pl-s1">print</span>(<span class="pl-s1">response</span>.<span class="pl-c1">choices</span>[<span class="pl-c1">0</span>].<span class="pl-c1">message</span>.<span class="pl-c1">content</span>)

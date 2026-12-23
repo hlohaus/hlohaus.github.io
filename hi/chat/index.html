@@ -397,7 +397,7 @@
                     </button>
                      <h2>सेटिंग्स</h2>
                 </header>
-                <nav class="settings-tabs" role="tablist" aria-label="Settings categories">
+                <nav class="settings-tabs" role="tablist" aria-label="सेटिंग्स की श्रेणियाँ">
                     <button class="settings-tab active" data-tab="general" role="tab" aria-selected="true" aria-controls="tab-general">
                         <i class="fa-solid fa-sliders" aria-hidden="true"></i>
                         <span>सामान्य</span>
@@ -444,13 +444,13 @@
                   </div>
                   <div class="field row box">
                       <label for="reasoningEffort" class="label">तर्क प्रयास</label>
-                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="How much the model reasons before answering">
+                      <select id="reasoningEffort" data-storage-key="reasoningEffort" title="मॉडल उत्तर देने से पहले कितना तर्क करता है">
                           <option value="">डिफ़ॉल्ट</option>
                           <option value="none">कोई नहीं</option>
                           <option value="low">कम</option>
                           <option value="medium">मध्यम</option>
                           <option value="high">अधिक</option>
-                          <option value="xhigh">Extra high</option>
+                          <option value="xhigh">अत्यधिक उच्च</option>
                       </select>
                   </div>
                   <div class="field">
@@ -461,7 +461,7 @@
                   <div class="field">
                       <span class="label">शब्द और टोकन गिनें</span>
                       <input type="checkbox" id="countTokens" checked />
-                      <label for="countTokens" class="toogle" title="Enable word and estimated token counting"></label>
+                      <label for="countTokens" class="toogle" title="शब्द और अनुमानित टोकन गणना सक्षम करें"></label>
                   </div>
                   <div class="field">
                       <span class="label">जनरेट किए गए मीडिया डाउनलोड करें</span>
@@ -479,7 +479,7 @@
                       <label for="automaticOrientation" class="toogle" title="जनरेट किए गए मीडिया को स्वतः ओरिएंट करें"></label>
                   </div>
                   <div class="field box">
-                      <label for="userInput-height" class="label" title="Set maximum height of the input box as it grows">Input Max Height (px)</label>
+                      <label for="userInput-height" class="label" title="इनपुट बॉक्स के बढ़ने पर अधिकतम ऊँचाई सेट करें">इनपुट अधिकतम ऊँचाई (px)</label>
                       <input type="number" id="userInput-height" value="200" min="100" max="500" />
                   </div>
                   <div class="field box">
@@ -498,11 +498,11 @@
                       <label for="hide-systemPrompt" class="toogle" title="फोन पर अधिक जगह के लिए सिस्टम प्रॉम्प्ट छिपाएँ"></label>
                   </div>
                   <div class="bottom_buttons">
-                      <button type="button" onclick="delete_conversations()" aria-label="Clear all conversations">
+                      <button type="button" onclick="delete_conversations()" aria-label="सभी संवाद साफ़ करें">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>वार्तालाप साफ़ करें</span>
                       </button>
-                      <button type="button" onclick="save_storage()" aria-label="Export conversations">
+                      <button type="button" onclick="save_storage()" aria-label="संवाद निर्यात करें">
                           <i class="fa-solid fa-download" aria-hidden="true"></i>
                           <span>संवाद निर्यात करें</span>
                       </button>
@@ -873,36 +873,36 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                                 <i class="fa-solid fa-code" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
                                     <span class="chat-tools-item-label" data-translate="true">कोडिंग मोड</span>
-                                    <small class="chat-tools-item-desc" data-translate="true">Code-first answers, full files, tests</small>
+                                    <small class="chat-tools-item-desc" data-translate="true">कोड-प्रथम उत्तर, पूरी फाइलें, परीक्षण</small>
                                 </span>
                                 <span class="chat-tools-item-state">बंद</span>
                             </button>
                             <div class="chat-tools-row">
                                 <i class="fa-solid fa-brain" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">Reasoning effort</label>
-                                    <small class="chat-tools-item-desc" data-translate="true">How hard the model thinks</small>
+                                    <label class="chat-tools-item-label" for="chat-tools-reasoning-effort" data-translate="true">तर्क प्रयास</label>
+                                    <small class="chat-tools-item-desc" data-translate="true">मॉडल कितना गहरा सोचता है</small>
                                 </span>
-                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="Reasoning effort" title="How much the model reasons before answering">
+                                <select id="chat-tools-reasoning-effort" class="chat-tools-select" aria-label="तर्क प्रयास" title="मॉडल उत्तर देने से पहले कितना तर्क करता है">
                                     <option value="" data-translate="true">डिफ़ॉल्ट</option>
                                     <option value="none" data-translate="true">कोई नहीं</option>
                                     <option value="low" data-translate="true">कम</option>
                                     <option value="medium" data-translate="true">मध्यम</option>
                                     <option value="high" data-translate="true">अधिक</option>
-                                    <option value="xhigh" data-translate="true">Extra high</option>
+                                    <option value="xhigh" data-translate="true">अत्यधिक उच्च</option>
                                 </select>
                             </div>
                             <button id="chat-tools-manage" class="chat-tools-item" type="button" role="menuitem"
-                                title="Choose the MCP tools the model may call">
+                                title="मॉडल द्वारा कॉल किए जा सकने वाले MCP टूल चुनें">
                                 <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
                                 <span class="chat-tools-item-body">
-                                    <span class="chat-tools-item-label" data-translate="true">MCP tools</span>
-                                    <small class="chat-tools-item-desc" data-translate="true">Choose tools the model may call</small>
+                                    <span class="chat-tools-item-label" data-translate="true">MCP टूल</span>
+                                    <small class="chat-tools-item-desc" data-translate="true">मॉडल द्वारा कॉल किए जा सकने वाले टूल चुनें</small>
                                 </span>
                                 <span id="chat-tools-mcp-state" class="chat-tools-item-state">कोई नहीं</span>
                                 <i class="fa-solid fa-chevron-right chat-tools-item-chevron" aria-hidden="true"></i>
                             </button>
-                            <div class="chat-tools-menu-hint" data-translate="true">Tools apply to your next messages.</div>
+                            <div class="chat-tools-menu-hint" data-translate="true">टूल आपके अगले संदेशों पर लागू होते हैं।</div>
                         </div>
                     </div>
                     <div class="field">
@@ -914,7 +914,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small id="modelHelp" class="sr-only">बातचीत के लिए उपयोग करने के लिए एआई मॉडल चुनें।</small>
                     </div>
                     <div class="field">
-                        <button id="open_picker" type="button" aria-label="Open provider and model picker" title="सभी प्रदाता और मॉडल ब्राउज़ करें">
+                        <button id="open_picker" type="button" aria-label="प्रदाता और मॉडल चुनने वाला चयनकर्ता खोलें" title="सभी प्रदाता और मॉडल ब्राउज़ करें">
                             <i class="fa-solid fa-table-list" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -1036,9 +1036,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <h3 class="picker-section-title"><i class="fa-solid fa-server" aria-hidden="true"></i> प्रोवाइडर</h3>
                     <div id="picker_providers" class="picker-providers-list"></div>
                 </section>
-                <section class="picker-models" aria-label="मॉडल्स">
+                <section class="picker-models" aria-label="मॉडल">
                     <h3 class="picker-section-title">
-                        <i class="fa-solid fa-cubes" aria-hidden="true"></i> मॉडल्स
+                        <i class="fa-solid fa-cubes" aria-hidden="true"></i> मॉडल
                         <span id="picker_count" class="picker-count">0</span>
                     </h3>
                     <div id="picker_models" class="picker-models-list"></div>

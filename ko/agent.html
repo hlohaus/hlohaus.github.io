@@ -821,12 +821,12 @@
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Model Identifier (Provider:Model or Model)</label>
+                    <label class="form-label">모델 식별자 (제공자:모델 또는 모델)</label>
                     <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Max Tool Round-trips</label>
+                    <label class="form-label">최대 도구 왕복 횟수</label>
                     <div class="slider-container">
                         <input type="range" id="max-steps" class="slider" min="1" max="16" value="8">
                         <span id="max-steps-val" class="slider-value">8</span>
@@ -834,14 +834,14 @@
                 </div>
 
                 <div class="form-group">
-                    <label class="form-label">Timeout (seconds)</label>
+                    <label class="form-label">타임아웃 (초)</label>
                     <input type="number" id="agent-timeout" class="form-input" value="45" min="10" max="120">
                 </div>
             </div>
 
             <div class="panel-card">
                 <div class="panel-title">
-                    <span><i class="fa-solid fa-screwdriver-wrench"></i> Active MCP Tools</span>
+                    <span><i class="fa-solid fa-screwdriver-wrench"></i> 활성 MCP 도구</span>
                     <button id="refresh-tools-btn" class="nav-btn" style="padding: 0.2rem 0.5rem; font-size: 0.75rem;">
                         <i class="fa-solid fa-rotate"></i>
                     </button>
@@ -851,21 +851,21 @@
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-globe tool-icon"></i>
-                            <span>web_search</span>
+                            <span>웹 검색</span>
                         </div>
                         <span class="tool-tag">활성화됨</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-code tool-icon"></i>
-                            <span>python_execute</span>
+                            <span>파이썬 실행</span>
                         </div>
-                        <span class="tool-tag">Sandbox</span>
+                        <span class="tool-tag">샌드박스</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-image tool-icon"></i>
-                            <span>image_generation</span>
+                            <span>이미지 생성</span>
                         </div>
                         <span class="tool-tag">활성화됨</span>
                     </div>
