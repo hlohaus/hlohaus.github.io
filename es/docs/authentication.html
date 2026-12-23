@@ -275,12 +275,12 @@
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Cliente</span>
 
 <span class="pl-c"># Using environment variables</span>
-<span class="pl-s1">providers</span> <span class="pl-c1">=</span> {
+<span class="pl-s1">proveedores</span> <span class="pl-c1">=</span> {
     <span class="pl-s">"Anthropic"</span>: <span class="pl-s1">os</span>.<span class="pl-c1">getenv</span>(<span class="pl-s">"ANTHROPIC_API_KEY"</span>),
     <span class="pl-s">"Groq"</span>: <span class="pl-s1">os</span>.<span class="pl-c1">getenv</span>(<span class="pl-s">"GROQ_API_KEY"</span>)
 }
 
-<span class="pl-k">for</span> <span class="pl-s1">provider_name</span>, <span class="pl-s1">api_key</span> <span class="pl-c1">in</span> <span class="pl-s1">providers</span>.<span class="pl-c1">items</span>():
+<span class="pl-k">for</span> <span class="pl-s1">provider_name</span>, <span class="pl-s1">api_key</span> <span class="pl-c1">in</span> <span class="pl-s1">proveedores</span>.<span class="pl-c1">items</span>():
     <span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Cliente</span>(<span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-en">getattr</span>(<span class="pl-s1">g4f</span>.<span class="pl-c1">Proveedor</span>, <span class="pl-s1">provider_name</span>), <span class="pl-s1">api_key</span><span class="pl-c1">=</span><span class="pl-s1">api_key</span>)
     <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"claude-3.5-sonnet"</span>,
@@ -405,7 +405,7 @@
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">solicitudes</span>.<span class="pl-c1">get</span>(
     <span class="pl-s">"http://localhost:8080/chat/"</span>,
-    <span class="pl-s1">auth</span><span class="pl-c1">=</span>(<span class="pl-s">"admin"</span>, <span class="pl-s">"your_password_here"</span>)
+    <span class="pl-s1">autenticación</span><span class="pl-c1">=</span>(<span class="pl-s">"admin"</span>, <span class="pl-s">"your_password_here"</span>)
 )
 <span class="pl-en">print</span>(<span class="pl-s">"Success!"</span> <span class="pl-k">if</span> <span class="pl-s1">response</span>.<span class="pl-c1">status_code</span> <span class="pl-c1">==</span> <span class="pl-c1">200</span> <span class="pl-k">else</span> <span class="pl-s">f"Failed: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">response</span>.<span class="pl-c1">status_code</span><span class="pl-kos">}</span></span>"</span>)</pre></div>
 <hr>
@@ -505,20 +505,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Proyecto</h2>
         <ul>
           <li><a href="/manifesto.html">Manifesto</a></li>
           <li><a href="/community.html">Community</a></li>
           <li><a href="/members.html">Members</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparencia</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Privacidad</a><a href="/terms.html">Términos</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> Colaboradores de GPT4Free</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Privacidad</a><a href="/terms.html">Términos</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Código fuente del sitio</a></span>
     </div>
   </div>
 </footer>
