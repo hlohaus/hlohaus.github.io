@@ -293,15 +293,15 @@
 
     <div class="container">
         <a href="/chat/sr.html" class="hidden">Ouvrir la version optimisée pour les lecteurs d'écran</a>
-        <aside class="sidebar" aria-label="Primary sidebar navigation">
+        <aside class="sidebar" aria-label="Navigation principale de la barre latérale">
             <div class="sidebar-container">
                 <header class="sidebar-header">
                     <h1 class="sidebar-logo"><a href="/" class="notranslate" aria-label="Accueil GPT4Free">GPT4Free</a></h1>
-                    <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                    <button class="mobile-sidebar-toggle" aria-label="Basculer le menu de la barre latérale">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
                 </header>
-                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="User tier and usage info">
+                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="Niveau d'utilisateur et informations sur l'utilisation">
                     <div class="tier-row">
                         <div class="tier-badge">
                             <i class="fa-solid fa-user" aria-hidden="true"></i>
@@ -322,21 +322,21 @@
                         <span id="cake-credits-text" class="notranslate" title="Crédits obtenus en cuisinant des gâteaux à preuve de travail"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i> -</span>
                     </div>
                 </div>
-                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord free tier upgrade">
+                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Mise à niveau vers le niveau gratuit Discord">
                     <div class="discord-upgrade-banner-header">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
-                        <span>Unlock Free tier</span>
+                        <span>Déverrouiller le niveau gratuit</span>
                     </div>
-                    <p id="discord-upgrade-text">Connect Discord and join the G4F support server to upgrade instantly.</p>
+                    <p id="discord-upgrade-text">Connectez Discord et rejoignez le serveur d'assistance G4F pour passer instantanément au niveau supérieur.</p>
                     <div class="discord-upgrade-banner-actions">
                         <a id="discord-connect-link" class="discord-upgrade-link" href="#" rel="noopener">
-                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connect
+                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connecter
                         </a>
                         <a id="discord-join-link" class="discord-upgrade-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">
                             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Rejoindre
                         </a>
                         <button id="discord-verify-btn" class="discord-upgrade-link" type="button">
-                            <i class="fa-solid fa-check" aria-hidden="true"></i> Verify
+                            <i class="fa-solid fa-check" aria-hidden="true"></i> Vérifier
                         </button>
                     </div>
                 </div>
@@ -506,24 +506,24 @@
                           <i class="fa-solid fa-download" aria-hidden="true"></i>
                           <span>Exporter les conversations</span>
                       </button>
-                      <button type="button" onclick="open_chat_transfer()" aria-label="Import or export chats from ChatGPT, Gemini and Google">
+                      <button type="button" onclick="open_chat_transfer()" aria-label="Importer ou exporter des conversations depuis ChatGPT, Gemini et Google">
                           <i class="fa-solid fa-right-left" aria-hidden="true"></i>
-                          <span>Import / Export Chats</span>
+                          <span>Importer / Exporter les conversations</span>
                       </button>
-                      <button type="button" onclick="save_storage(true)" aria-label="Export settings">
+                      <button type="button" onclick="save_storage(true)" aria-label="Exporter les paramètres">
                           <i class="fa-solid fa-pencil" aria-hidden="true"></i>
                           <span>Exporter les paramètres</span>
                       </button>
-                      <button type="button" onclick="open_language_selection();" aria-label="Open language selection">
+                      <button type="button" onclick="open_language_selection();" aria-label="Ouvrir la sélection de langue">
                           <i class="fa-solid fa-globe" aria-hidden="true"></i>
-                          <span>Language Selection</span>
+                          <span>Sélection de la langue</span>
                       </button>
                       <button type="button" onclick="this.querySelector('.fa-spin').classList.remove('hidden'); framework.translateAll().then(() => {this.querySelector('.fa-spin').classList.add('hidden')}).catch(() => {this.querySelector('.fa-spin').classList.add('hidden')})" aria-label="Translate user interface">
                           <i class="fa-solid fa-language" aria-hidden="true"></i>
                           <span>Traduire l'interface</span>
                           <i class="fas fa-spinner fa-spin hidden" aria-hidden="true"></i>
                       </button>
-                      <button type="button" onclick="framework.deleteAllTranslations() && window.location.reload()" aria-label="Delete translations">
+                      <button type="button" onclick="framework.deleteAllTranslations() && window.location.reload()" aria-label="Supprimer les traductions">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>Supprimer les traductions</span>
                       </button>
@@ -591,7 +591,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                   <div class="field mcp-section">
                       <div class="mcp-header">
                           <span class="label">Serveurs MCP</span>
-                          <button type="button" id="add-mcp-server-btn" aria-label="Add MCP Server" title="Ajouter un nouveau serveur MCP">
+                          <button type="button" id="add-mcp-server-btn" aria-label="Ajouter un serveur MCP" title="Ajouter un nouveau serveur MCP">
                               <i class="fa-solid fa-plus"></i>
                           </button>
                       </div>
@@ -692,7 +692,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         <!-- Main chat container -->
         <main class="chat-container" role="main" aria-label="Chat conversation">
             <header class="chat-top-panel">
-                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                <button class="mobile-sidebar-toggle" aria-label="Basculer le menu de la barre latérale">
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">Conversation nouvelle</h2>
@@ -926,7 +926,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <small id="providerHelp" class="sr-only">Sélectionner le fournisseur d'IA pour les conversations.</small>
                     </div>
                     <div class="field">
-                        <button id="pin" type="button" aria-label="Pin conversation">
+                        <button id="pin" type="button" aria-label="Épingler la conversation">
                             <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -977,9 +977,9 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
         </script>
 
         <!-- Logs -->
-        <section class="log hidden" aria-label="Application logs" tabindex="-1">
+        <section class="log hidden" aria-label="Journaux de l'application" tabindex="-1">
             <header class="log-top-bar">
-                <button class="log-back-button" onclick="window.hideLog();" aria-label="Back to settings">
+                <button class="log-back-button" onclick="window.hideLog();" aria-label="Retour aux paramètres">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                 </button>
                 <h2>Journaux</h2>
@@ -998,13 +998,13 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             <header class="picker-header">
                 <h2 id="picker-title"><i class="fa-solid fa-table-list" aria-hidden="true"></i> Fournisseurs et modèles</h2>
                 <div class="picker-header-actions">
-                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="Show hidden and disabled providers" aria-pressed="false" title="Afficher les modèles cachés et désactivés">
+                    <button id="picker_show_hidden" type="button" class="picker-show-hidden" aria-label="Afficher les fournisseurs masqués et désactivés" aria-pressed="false" title="Afficher les modèles cachés et désactivés">
                         <i class="fa-solid fa-eye" aria-hidden="true"></i> Afficher les modèles cachés
                     </button>
                     <button id="picker_refresh" type="button" class="picker-icon-btn" aria-label="Rafraîchir les modèles" title="Rafraîchir les modèles">
                         <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                     </button>
-                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="Close panel" title="Fermer">
+                    <button id="picker_close" type="button" class="picker-icon-btn" aria-label="Fermer le panneau" title="Fermer">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
@@ -1016,14 +1016,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <input
                       type="text"
                       id="picker_search"
-                      placeholder="Search by model name (e.g. gpt-4, claude, gemini)..."
+                      placeholder="Rechercher par nom de modèle (p. ex. gpt-4, claude, gemini)..."
                       autocomplete="off"
                       autocapitalize="off"
                       autocorrect="off"
                       spellcheck="false"
-                      aria-label="Search models"
+                      aria-label="Rechercher des modèles"
                     />
-                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="Clear search">
+                    <button id="picker_clear" type="button" class="picker-clear-btn hidden" aria-label="Effacer la recherche">
                         <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
                     </button>
                 </div>

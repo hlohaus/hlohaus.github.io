@@ -103,16 +103,16 @@
     <div class="gradient" aria-hidden="true"></div>
 
     <div class="container">
-        <aside class="sidebar" aria-label="Primary sidebar navigation">
+        <aside class="sidebar" aria-label="Navigation principale de la barre latérale">
             <a href="/chat/">View Original Version</a>
             <div class="sidebar-container">
                 <header class="sidebar-header">
                     <h1 class="sidebar-logo" data-translate="true">G4F - Screen Reader Version</h1>
-                    <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                    <button class="mobile-sidebar-toggle" aria-label="Basculer le menu de la barre latérale">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
                 </header>
-                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="User tier and usage info">
+                <div id="user-tier-info" class="user-tier-info" role="status" aria-label="Niveau d'utilisateur et informations sur l'utilisation">
                     <div class="tier-row">
                         <div class="tier-badge">
                             <i class="fa-solid fa-user" aria-hidden="true"></i>
@@ -132,21 +132,21 @@
                         <span id="max-requests-text" title="Requêtes restantes/limite"><i class="fa-solid fa-list" aria-hidden="true"></i> -</span>
                     </div>
                 </div>
-                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Discord free tier upgrade">
+                <div id="discord-upgrade-banner" class="discord-upgrade-banner hidden" role="region" aria-label="Mise à niveau vers le niveau gratuit Discord">
                     <div class="discord-upgrade-banner-header">
                         <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg>
-                        <span>Unlock Free tier</span>
+                        <span>Déverrouiller le niveau gratuit</span>
                     </div>
-                    <p id="discord-upgrade-text">Connect Discord and join the G4F support server to upgrade instantly.</p>
+                    <p id="discord-upgrade-text">Connectez Discord et rejoignez le serveur d'assistance G4F pour passer instantanément au niveau supérieur.</p>
                     <div class="discord-upgrade-banner-actions">
                         <a id="discord-connect-link" class="discord-upgrade-link" href="#" rel="noopener">
-                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connect
+                            <svg class="brand-icon" width="14" height="14" aria-hidden="true"><use href="/dist/img/brand-icons.svg#discord"></use></svg> Connecter
                         </a>
                         <a id="discord-join-link" class="discord-upgrade-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">
                             <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Rejoindre
                         </a>
                         <button id="discord-verify-btn" class="discord-upgrade-link" type="button">
-                            <i class="fa-solid fa-check" aria-hidden="true"></i> Verify
+                            <i class="fa-solid fa-check" aria-hidden="true"></i> Vérifier
                         </button>
                     </div>
                 </div>
@@ -283,7 +283,7 @@
                           <i class="fa-solid fa-download" aria-hidden="true"></i>
                           <span>Exporter les conversations</span>
                       </button>
-                      <button type="button" onclick="save_storage(true)" aria-label="Export settings">
+                      <button type="button" onclick="save_storage(true)" aria-label="Exporter les paramètres">
                           <i class="fa-solid fa-pencil" aria-hidden="true"></i>
                           <span>Exporter les paramètres</span>
                       </button>
@@ -292,7 +292,7 @@
                           <span>Traduire l'interface</span>
                           <i class="fas fa-spinner fa-spin hidden" aria-hidden="true"></i>
                       </button>
-                      <button type="button" onclick="deleteTranslations() && window.location.reload()" aria-label="Delete translations">
+                      <button type="button" onclick="deleteTranslations() && window.location.reload()" aria-label="Supprimer les traductions">
                           <i class="fa-solid fa-trash" aria-hidden="true"></i>
                           <span>Supprimer les traductions</span>
                       </button>
@@ -314,7 +314,7 @@
         <!-- Main chat container -->
         <main class="chat-container" role="main" aria-label="Chat conversation">
             <header class="chat-top-panel">
-                <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
+                <button class="mobile-sidebar-toggle" aria-label="Basculer le menu de la barre latérale">
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">Conversation nouvelle</h2>
@@ -472,7 +472,7 @@
                         <small id="providerHelp" class="sr-only">Sélectionner le fournisseur d'IA pour les conversations.</small>
                     </div>
                     <div class="field">
-                        <button id="pin" type="button" aria-label="Pin conversation">
+                        <button id="pin" type="button" aria-label="Épingler la conversation">
                             <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
                         </button>
                     </div>
@@ -482,9 +482,9 @@
         </main>
 
         <!-- Logs -->
-        <section class="log hidden" aria-label="Application logs" tabindex="-1">
+        <section class="log hidden" aria-label="Journaux de l'application" tabindex="-1">
             <header class="log-top-bar">
-                <button class="log-back-button" onclick="open_settings();" aria-label="Back to settings">
+                <button class="log-back-button" onclick="open_settings();" aria-label="Retour aux paramètres">
                     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                 </button>
                 <h2>Journaux</h2>

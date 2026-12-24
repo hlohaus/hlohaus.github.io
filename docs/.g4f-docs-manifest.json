@@ -7,8 +7,8 @@
     },
     "android-container.md": {
       "html": "android-container.html",
-      "html_sha256": "3831e52cee4604eb393a1f153431f733be4c4255fa25b34f3e959393877b9fe0",
-      "markdown_sha256": "02598723c6b83f18aea8d0a00400a2af5e2e3f7e991a751d97956e26efadfb26"
+      "html_sha256": "4bcf2f3e20a9c0ecd7e2d6e2f90e27e3b4cfe51379950189bdd562cb3a77fa69",
+      "markdown_sha256": "e5c5ff8a12575c63ee596873cca60e695d806a4441e6eb8798811bd94fc3a443"
     },
     "anondrop.md": {
       "html": "anondrop.html",
@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "6159f2ecb247bc82f00f3bb8117244b9d58723d4a00b315a405ea8e951b74dee",
-      "markdown_sha256": "5efe0835b36282651c0f300c69409156a85dadaf0c758abfd0a86cf968034043"
+      "html_sha256": "5991a0b00773cd45fe878dec137f724cce04f7815064470efe5400ef5e918308",
+      "markdown_sha256": "8392e79a3475df1f114f02fb985489fe21d088cb393d14ce745e4695210804aa"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
