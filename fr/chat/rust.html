@@ -175,7 +175,7 @@
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="Niveau d'utilisateur et informations sur l'utilisation">
         <div class="tier-row">
-          <span id="user-tier-text" class="notranslate">Guest</span>
+          <span id="user-tier-text" class="notranslate">Invité</span>
           <a id="sidebar-login-btn" class="tier-auth-btn" href="#login" title="Connexion à l'Espace Membres" data-translate="true">Connexion</a>
           <button id="sidebar-logout-btn" class="tier-auth-btn" hidden title="Déconnexion" data-translate="true">Déconnexion</button>
         </div>
@@ -197,8 +197,8 @@
       <button class="drawer-settings" id="new-private-chat" title="Conversation privée (non enregistrée)">🕶 Conversation privée</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon features and options">
-        <div class="addon-panel-head"><span data-translate="true">Modules complémentaires</span>
-          <button type="button" id="addon-panel-toggle" aria-controls="addon-panel" aria-expanded="true" aria-label="Hide addons">⌃</button>
+        <div class="addon-panel-head"><span data-translate="true">Extensions</span>
+          <button type="button" id="addon-panel-toggle" aria-controls="addon-panel" aria-expanded="true" aria-label="Masquer les extensions">⌃</button>
         </div>
         <div id="addon-panel" class="addon-panel-items"></div>
       </section>
@@ -233,8 +233,8 @@
       </header>
 
       <div id="system-prompt-bar" class="system-prompt-bar">
-        <textarea id="chatPrompt" rows="2" placeholder="System prompt (this conversation)"></textarea>
-        <button id="hide-system-prompt" type="button" aria-label="Hide system prompt" aria-expanded="true">⌃</button>
+        <textarea id="chatPrompt" rows="2" placeholder="Prompt système (cette conversation)"></textarea>
+        <button id="hide-system-prompt" type="button" aria-label="Masquer le prompt système" aria-expanded="true">⌃</button>
       </div>
       <div id="pin_container" aria-live="polite"></div>
       <section id="messages" class="messages" aria-live="polite">
@@ -252,7 +252,7 @@
         </div>
       </section>
 
-      <button id="scroll-down" class="scroll-down" aria-label="Scroll to bottom">
+      <button id="scroll-down" class="scroll-down" aria-label="Défiler vers le bas">
         <svg viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></svg>
       </button>
 
@@ -280,14 +280,14 @@
         <div id="attachments" class="attachments" aria-live="polite"></div>
         <div class="composer-inner">
           <input id="file-input" type="file" multiple accept="image/*,text/*,.txt,.md,.json,.js,.ts,.py,.html,.css,.csv,.xml,.yml,.yaml,.pdf" hidden />
-          <button type="button" class="icon-btn attach" id="attach" aria-label="Attach file">
+          <button type="button" class="icon-btn attach" id="attach" aria-label="Joindre un fichier">
             <svg viewBox="0 0 24 24"><path d="m21.44 11.05-8.49 8.49a5 5 0 1 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.49a2 2 0 1 1-2.83-2.83l7.78-7.78"/></svg>
           </button>
           <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Outils de discussion" aria-haspopup="true" aria-expanded="false" title="Outils de discussion">⚙<span id="chat-tools-badge" hidden>0</span></button>
           <button type="button" class="icon-btn attach" id="code-insert" aria-label="Insérer un bloc de code" title="Insérer un bloc de code">&lt;/&gt;</button>
-          <button type="button" class="icon-btn attach" id="add-message" aria-label="Add message without sending" title="Ajouter un message">⊞</button>
+          <button type="button" class="icon-btn attach" id="add-message" aria-label="Ajouter un message sans l’envoyer" title="Ajouter un message">⊞</button>
           <button type="button" class="icon-btn attach" id="regenerate" aria-label="Régénérer la dernière réponse" title="Regenerer">↻</button>
-          <button type="button" class="icon-btn attach" id="mic" aria-label="Voice input">
+          <button type="button" class="icon-btn attach" id="mic" aria-label="Saisie vocale">
             <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v4m-4 0h8"/></svg>
           </button>
           <textarea id="input" rows="1" placeholder="Message G4F..." data-translate="true" enterkeyhint="send"></textarea>
@@ -385,7 +385,7 @@
     </div>
   </div>
   <div id="media-lightbox" class="media-lightbox" hidden><button id="lightbox-close" aria-label="Fermer">×</button><img alt="" /></div>
-  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Language selection"></iframe></div>
+  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Sélection de la langue"></iframe></div>
   <a id="download" hidden aria-hidden="true"></a>
   <div id="toast" class="toast" role="status"></div>
   <script src="./markdown.js?v=2026.12.24.2"></script>

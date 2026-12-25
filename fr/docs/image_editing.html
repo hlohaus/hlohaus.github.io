@@ -73,7 +73,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Accueil GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="Principal">
-      <a href="/chat/">Discussion</a>
+      <a href="/chat/">Chat</a>
       <a href="/docs/">Documentation</a>
       <a href="/docs/ready_to_use.html">API</a>
       <a href="/home.html">Outils</a>
@@ -346,7 +346,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_openai</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">OpenaiAccount</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Change food color to green"</span>,
         <span class="pl-s1">response_format</span><span class="pl-c1">=</span><span class="pl-s">"url"</span>
@@ -355,7 +355,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_copilot</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">CopilotAccount</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Generate a variant of this image"</span>,
         <span class="pl-s1">response_format</span><span class="pl-c1">=</span><span class="pl-s">"url"</span>
@@ -377,7 +377,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_hugging_space</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">HuggingSpace</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext-dev"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Change color to black and white"</span>,
@@ -387,7 +387,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_azure</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-en">Path</span>(<span class="pl-s">"g4f.dev/docs/images/strawberry.jpg"</span>),
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">Azure</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Add text 'Hello World' in the center"</span>,
@@ -405,7 +405,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_pollinations</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">PollinationsAI</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Remove background"</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"kontext"</span>,
@@ -415,7 +415,7 @@
 
 <span class="pl-k">async</span> <span class="pl-k">def</span> <span class="pl-en">main_with_together</span>():
     <span class="pl-s1">result</span> <span class="pl-c1">=</span> <span class="pl-k">await</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-        <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
+        <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-s">"https://g4f.dev/docs/images/strawberry.jpg"</span>,
         <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">Together</span>,
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"flux-kontext-pro"</span>,
         <span class="pl-s1">prompt</span><span class="pl-c1">=</span><span class="pl-s">"Add nature background"</span>,
@@ -462,7 +462,7 @@
       <div>
         <h2>Produit</h2>
         <ul>
-          <li><a href="/chat/">Discussion</a></li>
+          <li><a href="/chat/">Chat</a></li>
           <li><a href="/playground/">Terrain de jeu</a></li>
           <li><a href="/search.html">Recherche</a></li>
           <li><a href="/home.html">Outils</a></li>
@@ -482,20 +482,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projet</h2>
         <ul>
           <li><a href="/manifesto.html">Manifeste</a></li>
           <li><a href="/community.html">Communauté</a></li>
           <li><a href="/members.html">Membres</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparence</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> Contributeurs GPT4Free</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Source du site</a></span>
     </div>
   </div>
 </footer>

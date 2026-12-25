@@ -73,7 +73,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Accueil GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="Principal">
-      <a href="/chat/">Discussion</a>
+      <a href="/chat/">Chat</a>
       <a href="/docs/">Documentation</a>
       <a href="/docs/ready_to_use.html">API</a>
       <a href="/home.html">Outils</a>
@@ -275,12 +275,12 @@
 <span class="pl-k">from</span> <span class="pl-s1">g4f</span>.<span class="pl-s1">client</span> <span class="pl-k">import</span> <span class="pl-v">Client</span>
 
 <span class="pl-c"># Using environment variables</span>
-<span class="pl-s1">providers</span> <span class="pl-c1">=</span> {
+<span class="pl-s1">fournisseurs</span> <span class="pl-c1">=</span> {
     <span class="pl-s">"Anthropic"</span>: <span class="pl-s1">os</span>.<span class="pl-c1">getenv</span>(<span class="pl-s">"ANTHROPIC_API_KEY"</span>),
     <span class="pl-s">"Groq"</span>: <span class="pl-s1">os</span>.<span class="pl-c1">getenv</span>(<span class="pl-s">"GROQ_API_KEY"</span>)
 }
 
-<span class="pl-k">for</span> <span class="pl-s1">provider_name</span>, <span class="pl-s1">api_key</span> <span class="pl-c1">in</span> <span class="pl-s1">providers</span>.<span class="pl-c1">items</span>():
+<span class="pl-k">for</span> <span class="pl-s1">provider_name</span>, <span class="pl-s1">api_key</span> <span class="pl-c1">in</span> <span class="pl-s1">fournisseurs</span>.<span class="pl-c1">items</span>():
     <span class="pl-s1">client</span> <span class="pl-c1">=</span> <span class="pl-en">Client</span>(<span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-en">getattr</span>(<span class="pl-s1">g4f</span>.<span class="pl-c1">Fournisseur</span>, <span class="pl-s1">provider_name</span>), <span class="pl-s1">api_key</span><span class="pl-c1">=</span><span class="pl-s1">api_key</span>)
     <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
         <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"claude-3.5-sonnet"</span>,
@@ -295,7 +295,7 @@
 <li>Use developer tools (F12) to copy cookies:
 <ul>
 <li>Chrome/Edge: <strong>Application</strong> → <strong>Cookies</strong></li>
-<li>Firefox: <strong>Storage</strong> → <strong>Cookies</strong></li>
+<li>Firefox: <strong>Stockage</strong> → <strong>Cookies</strong></li>
 </ul>
 </li>
 </ol>
@@ -405,7 +405,7 @@
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">demandes</span>.<span class="pl-c1">get</span>(
     <span class="pl-s">"http://localhost:8080/chat/"</span>,
-    <span class="pl-s1">auth</span><span class="pl-c1">=</span>(<span class="pl-s">"admin"</span>, <span class="pl-s">"your_password_here"</span>)
+    <span class="pl-s1">Authentification</span><span class="pl-c1">=</span>(<span class="pl-s">"admin"</span>, <span class="pl-s">"your_password_here"</span>)
 )
 <span class="pl-en">print</span>(<span class="pl-s">"Success!"</span> <span class="pl-k">if</span> <span class="pl-s1">response</span>.<span class="pl-c1">status_code</span> <span class="pl-c1">==</span> <span class="pl-c1">200</span> <span class="pl-k">else</span> <span class="pl-s">f"Failed: <span class="pl-s1"><span class="pl-kos">{</span><span class="pl-s1">response</span>.<span class="pl-c1">status_code</span><span class="pl-kos">}</span></span>"</span>)</pre></div>
 <hr>
@@ -485,7 +485,7 @@
       <div>
         <h2>Produit</h2>
         <ul>
-          <li><a href="/chat/">Discussion</a></li>
+          <li><a href="/chat/">Chat</a></li>
           <li><a href="/playground/">Terrain de jeu</a></li>
           <li><a href="/search.html">Recherche</a></li>
           <li><a href="/home.html">Outils</a></li>
@@ -505,20 +505,20 @@
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projet</h2>
         <ul>
           <li><a href="/manifesto.html">Manifeste</a></li>
           <li><a href="/community.html">Communauté</a></li>
           <li><a href="/members.html">Membres</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparence</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> Contributeurs GPT4Free</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Source du site</a></span>
     </div>
   </div>
 </footer>

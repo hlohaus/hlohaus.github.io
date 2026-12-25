@@ -73,7 +73,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Accueil GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="Principal">
-      <a href="/chat/">Discussion</a>
+      <a href="/chat/">Chat</a>
       <a href="/docs/">Documentation</a>
       <a href="/docs/ready_to_use.html">API</a>
       <a href="/home.html">Outils</a>
@@ -328,7 +328,7 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
     <span class="pl-s1">provider</span><span class="pl-c1">=</span><span class="pl-v">GeminiPro</span>
 )
 
-<span class="pl-s1">image</span> <span class="pl-c1">=</span> <span class="pl-s1">demandes</span>.<span class="pl-c1">get</span>(<span class="pl-s">"https://raw.githubusercontent.com/xtekky/gpt4free/refs/heads/main/docs/images/cat.jpeg"</span>, <span class="pl-s1">stream</span><span class="pl-c1">=</span><span class="pl-c1">True</span>).<span class="pl-c1">raw</span>
+<span class="pl-s1">Image</span> <span class="pl-c1">=</span> <span class="pl-s1">demandes</span>.<span class="pl-c1">get</span>(<span class="pl-s">"https://raw.githubusercontent.com/xtekky/gpt4free/refs/heads/main/docs/images/cat.jpeg"</span>, <span class="pl-s1">stream</span><span class="pl-c1">=</span><span class="pl-c1">True</span>).<span class="pl-c1">raw</span>
 <span class="pl-c"># Or: image = open("docs/images/cat.jpeg", "rb")</span>
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">chat</span>.<span class="pl-c1">completions</span>.<span class="pl-c1">create</span>(
@@ -339,7 +339,7 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
             <span class="pl-s">"content"</span>: <span class="pl-s">"What's in this image?"</span>
         }
     ],
-    <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-s1">image</span>
+    <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-s1">Image</span>
     <span class="pl-c"># Add any other necessary parameters</span>
 )
 
@@ -391,7 +391,7 @@ Boolean flag indicating whether to enable internet-based search capabilities. Th
 )
 
 <span class="pl-s1">response</span> <span class="pl-c1">=</span> <span class="pl-s1">client</span>.<span class="pl-c1">images</span>.<span class="pl-c1">create_variation</span>(
-    <span class="pl-s1">image</span><span class="pl-c1">=</span><span class="pl-en">open</span>(<span class="pl-s">"docs/images/cat.jpg"</span>, <span class="pl-s">"rb"</span>),
+    <span class="pl-s1">Image</span><span class="pl-c1">=</span><span class="pl-en">open</span>(<span class="pl-s">"docs/images/cat.jpg"</span>, <span class="pl-s">"rb"</span>),
     <span class="pl-s1">model</span><span class="pl-c1">=</span><span class="pl-s">"dall-e-3"</span>,
     <span class="pl-c"># Add any other necessary parameters</span>
 )
@@ -614,7 +614,7 @@ The conversation history grows with each interaction. For long conversations, yo
       <div>
         <h2>Produit</h2>
         <ul>
-          <li><a href="/chat/">Discussion</a></li>
+          <li><a href="/chat/">Chat</a></li>
           <li><a href="/playground/">Terrain de jeu</a></li>
           <li><a href="/search.html">Recherche</a></li>
           <li><a href="/home.html">Outils</a></li>
@@ -634,20 +634,20 @@ The conversation history grows with each interaction. For long conversations, yo
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projet</h2>
         <ul>
           <li><a href="/manifesto.html">Manifeste</a></li>
           <li><a href="/community.html">Communauté</a></li>
           <li><a href="/members.html">Membres</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparence</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> Contributeurs GPT4Free</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Source du site</a></span>
     </div>
   </div>
 </footer>

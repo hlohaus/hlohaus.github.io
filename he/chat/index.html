@@ -62,15 +62,15 @@
       meta-delivered policies.
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://g4f.dev https://cdn.jsdelivr.net https://esm.run https://js.puter.com https://www.youtube.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: blob: https://g4f.dev https: http://localhost:* http://127.0.0.1:*; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https: wss: blob: https://g4f.dev data: http://localhost:* http://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*; media-src 'self' data: blob: https: http://localhost:* http://127.0.0.1:*; frame-src 'self' data: blob: https://g4f.dev https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self' blob: https://g4f.dev; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
     -->
-    <title>Chat · GPT4Free</title>
-    <meta name="description" content="A free AI chat with many models and providers in one place: switch models, attach files and images, use voice, and keep conversations on your device." />
-    <meta property="og:title" content="Chat · GPT4Free" />
-    <meta property="og:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
+    <title>צ'אט · GPT4Free</title>
+    <meta name="description" content="צ'אט AI חינמי עם מודלים וספקים רבים במקום אחד: החלפת מודלים, צירוף קבצים ותמונות, שימוש בקול, ושמירת שיחות במכשיר שלך." />
+    <meta property="og:title" content="צ'אט · GPT4Free" />
+    <meta property="og:description" content="צ'אט AI חינמי עם מודלים וספקים רבים במקום אחד. שיחות נשמרות במכשיר שלך אלא אם תפעיל סינכרון." />
     <meta property="og:image" content="https://g4f.dev/dist/img/og-image.png" />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Chat · GPT4Free" />
-    <meta name="twitter:description" content="A free AI chat with many models and providers in one place. Conversations stay on your device unless you turn on sync." />
+    <meta name="twitter:title" content="צ'אט · GPT4Free" />
+    <meta name="twitter:description" content="צ'אט AI חינמי עם מודלים וספקים רבים במקום אחד. שיחות נשמרות במכשיר שלך אלא אם תפעיל סינכרון." />
     <meta name="twitter:image" content="https://g4f.dev/dist/img/og-image.png" />
 
     <!-- Canonical URL to avoid duplicate content issues -->
@@ -298,7 +298,7 @@
         <aside class="sidebar" aria-label="Primary sidebar navigation">
             <div class="sidebar-container">
                 <header class="sidebar-header">
-                    <h1 class="sidebar-logo"><a href="/" class="notranslate" aria-label="GPT4Free home">GPT4Free</a></h1>
+                    <h1 class="sidebar-logo"><a href="/" class="notranslate" aria-label="דף הבית של GPT4Free">GPT4Free</a></h1>
                     <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar menu">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
@@ -732,21 +732,21 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
             </section>
 
             <footer class="chat-footer">
-                <div class="chat-toolbar" role="region" aria-label="Chat controls">
+                <div class="chat-toolbar" role="region" aria-label="בקרות צ'אט">
                     <div id="input-count" class="">
-                        <button class="hide-input" aria-label="Hide input">
+                        <button class="hide-input" aria-label="הסתר קלט">
                             <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
                         </button>
                         <label for="agree" class="text" onclick="this.innerText='';"></label>
                     </div>
                     <div class="stop_generating stop_generating-hidden" role="region" aria-live="assertive">
-                        <button id="cancelButton" aria-label="Stop generating response">
+                        <button id="cancelButton" aria-label="הפסק יצירת תשובה">
                             <span>הפסק ייצור</span>
                             <i class="fa-solid fa-stop" aria-hidden="true"></i>
                         </button>
                     </div>
                     <div class="regenerate" role="region" aria-live="polite">
-                        <button id="regenerateButton" aria-label="Regenerate last response">
+                        <button id="regenerateButton" aria-label="צור מחדש את התשובה האחרונה">
                             <span>יצירה מחדש</span>
                             <i class="fa-solid fa-rotate" aria-hidden="true"></i>
                         </button>
@@ -757,7 +757,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <i class="fa-regular fa-x" aria-hidden="true"></i>
                 </div>
 
-                <div id="media-select" class="media-select hidden" aria-label="Media input options" role="group">
+                <div id="media-select" class="media-select hidden" aria-label="אפשרויות קלט מדיה" role="group">
                     <label class="image-select" for="image" title="בחר קובץ תמונה">
                         <input
                           type="file"
@@ -765,7 +765,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           name="image"
                           accept="image/*"
                           required
-                          aria-label="Select an image file"
+                          aria-label="בחר קובץ תמונה"
                         />
                         <i class="fa-regular fa-image" aria-hidden="true"></i>
                     </label>
@@ -777,7 +777,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                           accept="image/*"
                           capture="camera"
                           required
-                          aria-label="Capture a photo using camera"
+                          aria-label="צלם תמונה באמצעות המצלמה"
                         />
                         <i class="fa-solid fa-camera" aria-hidden="true"></i>
                     </label>
@@ -788,7 +788,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                     <button class="add-link" type="button" title="הוסף קישור" aria-label="הוסף קישור">
                         <i class="fa-solid fa-link" aria-hidden="true"></i>
                     </button>
-                    <button class="close" type="button" aria-label="Close media selector">
+                    <button class="close" type="button" aria-label="סגור בורר מדיה">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>

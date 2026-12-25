@@ -116,7 +116,7 @@
                     <div class="tier-row">
                         <div class="tier-badge">
                             <i class="fa-solid fa-user" aria-hidden="true"></i>
-                            <span id="user-tier-text" class="notranslate">Guest</span>
+                            <span id="user-tier-text" class="notranslate">Invité</span>
                         </div>
                         <a id="sidebar-login-btn" class="tier-auth-btn" href="#" onclick="event.preventDefault(); window.location.href='/members.html?redirect='+encodeURIComponent(location.href);" title="Connexion à l'Espace Membres">
                             <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
@@ -162,8 +162,8 @@
                     <br><br>
                     <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="List of conversations"></div>
                 </nav>
-                <section class="bottom_buttons" aria-label="Support and links">
-                    <button onclick="open_settings();" aria-label="Open settings">
+                <section class="bottom_buttons" aria-label="Support et liens">
+                    <button onclick="open_settings();" aria-label="Ouvrir les paramètres">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
                         <span>Ouvrir les paramètres</span>
                     </button>
@@ -190,10 +190,10 @@
         </aside>
 
         <!-- Settings panel -->
-        <section class="settings hidden" aria-label="Application Settings" tabindex="-1">
+        <section class="settings hidden" aria-label="Paramètres de l'application" tabindex="-1">
             <div class="paper">
                 <header class="settings-top-bar">
-                    <button class="settings-back-button" onclick="open_settings();" aria-label="Back to main interface">
+                    <button class="settings-back-button" onclick="open_settings();" aria-label="Retour à l'interface principale">
                         <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
                     </button>
                      <h2>Paramètres</h2>
@@ -318,7 +318,7 @@
                     <i class="fa-solid fa-bars" aria-hidden="true"></i>
                 </button>
                 <h2 class="convo-title" id="conversationTitle">Conversation nouvelle</h2>
-                <button class="new_convo_icon" onclick="new_conversation()" aria-label="Start new conversation">
+                <button class="new_convo_icon" onclick="new_conversation()" aria-label="Démarrer une nouvelle conversation">
                     <i class="fa-regular fa-plus" aria-hidden="true"></i>
                 </button>
             </header>
@@ -330,7 +330,7 @@
                 <i class="fa-solid fa-angles-up" aria-hidden="true"></i>
             </button>
 
-            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Conversation content"></section>
+            <section class="chat-body" id="chatBody" tabindex="0" aria-live="polite" aria-label="Contenu de la conversation"></section>
 
             <footer class="chat-footer">
                 <div class="media-player" aria-hidden="true">

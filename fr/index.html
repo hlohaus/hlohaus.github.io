@@ -207,7 +207,7 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   <div class="wrap">
     <a class="brand" href="/" aria-label="Accueil GPT4Free"><img src="/dist/img/g4f.svg" alt="" width="24" height="24"><span>GPT4Free</span></a>
     <nav class="nav" id="site-nav" aria-label="Principal">
-      <a href="/chat/">Discussion</a>
+      <a href="/chat/">Chat</a>
       <a href="/docs/">Documentation</a>
       <a href="/docs/ready_to_use.html">API</a>
       <a href="/home.html">Outils</a>
@@ -227,8 +227,8 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <h1 class="display">One API for<br><span>many models.</span></h1>
-      <p class="lede">Use GPT4Free in your browser or switch providers in your app with one OpenAI-compatible client.</p>
+      <h1 class="display">Une API pour<br><span>de nombreux modèles.</span></h1>
+      <p class="lede">Utilisez GPT4Free dans votre navigateur ou changez de fournisseur dans votre application avec un client compatible OpenAI.</p>
       <div class="hero-actions cluster">
         <a class="btn btn-primary btn-lg" href="/chat/">Ouvrir le chat</a>
         <a class="btn btn-lg" href="/docs/">Lire la documentation</a>
@@ -254,18 +254,18 @@ body { --ui-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
         <div class="live-output" id="live-output" aria-live="polite">
           <p class="live-hint">
             <img src="/dist/img/signal.svg" alt="" width="680" height="200" fetchpriority="high">
-            <span>Try a prompt with Pollinations</span>
+            <span>Essayez un prompt avec Pollinations</span>
           </p>
           <div class="live-chips">
-            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">Latency haiku</button>
-            <button type="button" class="chip" data-prompt="Explain CORS to a junior developer in three sentences.">Explain CORS</button>
-            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">Date regex</button>
+            <button type="button" class="chip" data-prompt="Write a haiku about network latency.">Haïku de latence</button>
+            <button type="button" class="chip" data-prompt="Explain CORS to a junior developer in three sentences.">Expliquez CORS</button>
+            <button type="button" class="chip" data-prompt="Write a regular expression that matches ISO 8601 dates and explain it briefly.">Regex de date</button>
           </div>
         </div>
         <form class="live-form" id="live-form" autocomplete="off">
           <label class="sr-only" for="live-input">Invite</label>
-          <input id="live-input" name="prompt" type="text" maxlength="2000" placeholder="Ask anything" required>
-          <button class="btn btn-primary btn-sm" type="submit" id="live-submit">Run</button>
+          <input id="live-input" name="prompt" type="text" maxlength="2000" placeholder="Posez n'importe quelle question" required>
+          <button class="btn btn-primary btn-sm" type="submit" id="live-submit">Exécuter</button>
         </form>
         <div class="live-status" id="live-status"><span id="live-status-text" role="status">Ready</span><span class="endpoint">g4f.space</span></div>
       </div>
@@ -305,7 +305,7 @@ reply = client.chat.completions.create(
 </section>
 
 <div class="wrap">
-  <nav class="jumps" aria-label="Quick links">
+  <nav class="jumps" aria-label="Liens rapides">
     <a href="#download"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Télécharger</a>
     <a href="/playground/">Terrain de jeu</a>
     <a href="/docs/providers/">Fournisseurs</a>
@@ -313,15 +313,15 @@ reply = client.chat.completions.create(
   </nav>
   <div class="directory">
     <section aria-labelledby="ways-title">
-      <h2 id="ways-title">Start building</h2>
+      <h2 id="ways-title">Commencer à construire</h2>
       <ul role="list">
-        <li><a href="/docs/ready_to_use.html">Hosted API<span>Choose a base URL for your SDK.</span></a></li>
-        <li><a href="/docs/client.html">Client Python<span>Install g4f and make a request.</span></a></li>
-        <li><a href="/docs/client_js.html">Client JavaScript<span>Use a browser import or npm.</span></a></li>
-        <li><a href="/docs/docker.html">Self-hosting<span>Run the API and chat with Docker.</span></a></li>
+        <li><a href="/docs/ready_to_use.html">API hébergée<span>Choisissez une URL de base pour votre SDK.</span></a></li>
+        <li><a href="/docs/client.html">Client Python<span>Installez g4f et effectuez une requête.</span></a></li>
+        <li><a href="/docs/client_js.html">Client JavaScript<span>Utilisez une importation dans le navigateur ou npm.</span></a></li>
+        <li><a href="/docs/docker.html">Auto-hébergement<span>Exécutez l'API et discutez avec Docker.</span></a></li>
       </ul>
       <h3 id="showcase-title">Chat web</h3>
-      <p>Attach files, use voice input or run a model on your device with WebGPU. Conversations stay in your browser unless you enable sync.</p>
+      <p>Jointez des fichiers, utilisez la saisie vocale ou exécutez un modèle sur votre appareil avec WebGPU. Les conversations restent dans votre navigateur, sauf si vous activez la synchronisation.</p>
       <div class="cluster"><a class="link" href="/chat/">Ouvrir le chat</a></div>
     </section>
     <section aria-labelledby="providers-title">
@@ -347,9 +347,9 @@ reply = client.chat.completions.create(
       <a class="link" href="/docs/providers/">All providers and models</a>
       <h3 id="a11y-title">Accessibilité</h3>
       <nav class="cluster" aria-labelledby="a11y-title">
-        <a href="/chat/sr.html">Screen reader chat</a>
-        <a href="/apps/mute.html">Speech assistant</a>
-        <a href="/apps/voice_assistant.html">Voice assistant</a>
+        <a href="/chat/sr.html">Chat avec lecteur d'écran</a>
+        <a href="/apps/mute.html">Assistant de parole</a>
+        <a href="/apps/voice_assistant.html">Assistant vocal</a>
       </nav>
       <h3 id="oss-title">Open source</h3>
       <div class="cluster">
@@ -394,7 +394,7 @@ reply = client.chat.completions.create(
       <div>
         <h2>Produit</h2>
         <ul>
-          <li><a href="/chat/">Discussion</a></li>
+          <li><a href="/chat/">Chat</a></li>
           <li><a href="/playground/">Terrain de jeu</a></li>
           <li><a href="/search.html">Recherche</a></li>
           <li><a href="/home.html">Outils</a></li>
@@ -414,20 +414,20 @@ reply = client.chat.completions.create(
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>Projet</h2>
         <ul>
           <li><a href="/manifesto.html">Manifeste</a></li>
           <li><a href="/community.html">Communauté</a></li>
           <li><a href="/members.html">Membres</a></li>
-          <li><a href="/transparency.html">Transparency</a></li>
+          <li><a href="/transparency.html">Transparence</a></li>
           <li><a href="https://github.com/xtekky/gpt4free" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener">Discord</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>&copy; <span data-year>2026</span> GPT4Free contributors</span>
-      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Site source</a></span>
+      <span>&copy; <span data-year>2026</span> Contributeurs GPT4Free</span>
+      <span class="cluster" style="--gap:18px"><a href="/privacy.html">Confidentialité</a><a href="/terms.html">Conditions</a><a href="https://github.com/gpt4free/g4f.dev" target="_blank" rel="noopener">Source du site</a></span>
     </div>
   </div>
 </footer>
