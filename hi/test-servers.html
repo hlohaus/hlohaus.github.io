@@ -381,50 +381,50 @@
         <a href="/" class="logo">G4F</a>
         <div class="nav-links">
             <a href="/stats.html">आँकड़े</a>
-            <a href="/test-servers.html">Server Tester</a>
+            <a href="/test-servers.html">सर्वर टेस्टर</a>
             <a href="/chat/">चैट</a>
             <a href="/docs/">दस्तावेज़</a>
         </div>
     </nav>
 
     <div class="main-container">
-        <h1>Server Tester</h1>
+        <h1>सर्वर टेस्टर</h1>
         <p class="subtitle">सभी सार्वजनिक g4f.space कस्टम सर्वर का परीक्षण करें और कार्यशील प्रदाताओं की पहचान करें।</p>
 
         <div class="controls">
             <input type="password" id="apiKey" placeholder="G4F_SPACE_API_KEY (optional)" />
-            <label>Concurrency
+            <label>समवर्तीता
                 <input type="number" id="concurrency" value="5" min="1" max="20" />
             </label>
-            <label>Timeout (s)
+            <label>टाइमआउट (s)
                 <input type="number" id="timeout" value="30" min="5" max="120" />
             </label>
-            <button class="primary" id="runBtn">Run Tests</button>
-            <button class="secondary" id="exportBtn" disabled>Export JSON</button>
-            <button class="secondary" id="copyHiddenBtn" disabled>Copy Hidden List</button>
+            <button class="primary" id="runBtn">टेस्ट चलाएँ</button>
+            <button class="secondary" id="exportBtn" disabled>JSON निर्यात करें</button>
+            <button class="secondary" id="copyHiddenBtn" disabled>छिपी हुई सूची कॉपी करें</button>
         </div>
 
         <div class="progress-bar"><div id="progress"></div></div>
 
         <div class="summary">
-            <div class="stat-card total"><div class="value" id="statTotal">0</div><div class="label">Total</div></div>
+            <div class="stat-card total"><div class="value" id="statTotal">0</div><div class="label">कुल</div></div>
             <div class="stat-card ok"><div class="value" id="statOk">0</div><div class="label">काम कर रहा है</div></div>
-            <div class="stat-card fail"><div class="value" id="statFail">0</div><div class="label">Not Working</div></div>
-            <div class="stat-card pending"><div class="value" id="statPending">0</div><div class="label">Pending</div></div>
+            <div class="stat-card fail"><div class="value" id="statFail">0</div><div class="label">काम नहीं कर रहा</div></div>
+            <div class="stat-card pending"><div class="value" id="statPending">0</div><div class="label">लंबित</div></div>
         </div>
 
         <div class="filter-row">
             <button class="secondary active" data-filter="all">All</button>
             <button class="secondary" data-filter="ok">काम कर रहा है</button>
-            <button class="secondary" data-filter="fail">Not Working</button>
-            <button class="secondary" data-filter="pending">Pending</button>
+            <button class="secondary" data-filter="fail">काम नहीं कर रहा</button>
+            <button class="secondary" data-filter="pending">लंबित</button>
         </div>
 
         <table id="resultsTable">
             <thead>
                 <tr>
                     <th>#</th>
-                    <th>Status</th>
+                    <th>स्थिति</th>
                     <th>Labal</th>
                     <th>Server ID</th>
                     <th>बेस यूआरएल</th>
