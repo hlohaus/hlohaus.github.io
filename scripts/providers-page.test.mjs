@@ -19,4 +19,10 @@ test("providers page matches g4f.space/providers, old docs removed",()=>{
  assert.ok(v.redirects.some(r=>r.source==="/docs/providers/:path*"&&r.destination==="/providers/"));
  assert.ok(v.rewrites.some(r=>r.source==="/providers/:name"&&r.destination==="/providers/?provider=:name"));
  assert.match(fs.readFileSync("index.html","utf8"),/\/providers\//);
+ // No stale links to the removed docs/providers pages (check:links).
+ for(const f of fs.readdirSync("docs",{recursive:true})){
+   if(!String(f).endsWith(".html")) continue;
+   assert.doesNotMatch(fs.readFileSync("docs/"+f,"utf8"),/href="\/docs\/providers\/|href="providers\/[a-z]/,String(f));
+ }
+ assert.match(fs.readFileSync("docs/ready_to_use.html","utf8"),/\/providers\/\?provider=Pollinations/);
 });
