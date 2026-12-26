@@ -162,16 +162,16 @@
 
   <div id="app" class="app">
     <!-- Drawer with conversations -->
-    <aside id="drawer" class="drawer" aria-label="Conversations">
+    <aside id="drawer" class="drawer" aria-label="Conversas">
       <div class="drawer-head">
         <div class="brand"><img class="logo" src="/chat/g4f.svg" alt="" aria-hidden="true" /><span data-translate="true">Chats</span></div>
-        <button class="icon-btn" id="new-chat" title="New chat" aria-label="New chat">
+        <button class="icon-btn" id="new-chat" title="Nova conversa" aria-label="Nova conversa">
           <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
       </div>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="chat-search" type="search" placeholder="Search chats" data-translate="true" autocomplete="off" />
+        <input id="chat-search" type="search" placeholder="Pesquisar conversas" data-translate="true" autocomplete="off" />
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="User tier and usage info">
         <div class="tier-row">
@@ -194,7 +194,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Verify</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕶 Conversa Privada</button>
+      <button class="drawer-settings" id="new-private-chat" title="Conversa privada (não salva)">🕶 Conversa Privada</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon features and options">
         <div class="addon-panel-head"><span data-translate="true">Complementos</span>
@@ -216,10 +216,10 @@
 
     <main class="main">
       <header class="topbar">
-        <button class="icon-btn" id="toggle-drawer" aria-label="Open chats">
+        <button class="icon-btn" id="toggle-drawer" aria-label="Conversas abertas">
           <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h16"/></svg>
         </button>
-        <button class="model-chip" id="model-chip" aria-label="Choose model">
+        <button class="model-chip" id="model-chip" aria-label="Escolher modelo">
           <span class="dot" id="status-dot"></span>
           <span id="model-label">auto</span>
           <svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
@@ -358,13 +358,13 @@
       <div class="field">
         <label data-translate="true">Tema</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">Sistema</button><button data-theme="dark" data-translate="true">Escuro</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">Sistema</button><button data-theme="dark" data-translate="true">Escuro</button><button data-theme="light" data-translate="true">Claro</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Categorias de configurações" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
-        <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>
+        <button class="btn ghost" id="test-server" data-translate="true">Testar conexão</button>
         <button class="btn primary" id="save-settings" data-translate="true">Salvar</button>
       </div>
       <p class="muted small" id="server-status"></p>
