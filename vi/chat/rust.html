@@ -257,16 +257,16 @@
       </button>
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
-        <strong data-translate="true">Công cụ trò chuyện</strong><span class="muted small" data-translate="true">Tools apply to your next messages.</span>
+        <strong data-translate="true">Công cụ trò chuyện</strong><span class="muted small" data-translate="true">Công cụ áp dụng cho các tin nhắn tiếp theo của bạn.</span>
         <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Tìm kiếm web <small data-translate="true">Dựa câu trả lời trên kết quả mới</small><span class="tool-state">Tắt</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Chế độ lập trình <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">Tắt</span></button>
-        <label class="tool-row">Reasoning effort
-          <select id="chat-tools-reasoning-effort" aria-label="Reasoning effort">
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Chế độ lập trình <small data-translate="true">Trả lời ưu tiên mã, đầy đủ tệp, kiểm thử</small><span class="tool-state">Tắt</span></button>
+        <label class="tool-row">Nỗ lực suy luận
+          <select id="chat-tools-reasoning-effort" aria-label="Nỗ lực suy luận">
             <option value="" data-translate="true">Mặc định</option><option value="none" data-translate="true">Không có</option><option value="low" data-translate="true">Thấp</option>
             <option value="medium" data-translate="true">Trung bình</option><option value="high" data-translate="true">Cao</option><option value="xhigh" data-translate="true">Cực cao</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 Công cụ MCP <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">Không có</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 Công cụ MCP <small data-translate="true">Chọn công cụ mà mô hình có thể gọi</small><span id="chat-tools-mcp-state" class="tool-state">Không có</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
         <button type="button" id="media-image" data-translate="true">🖼 Hình ảnh</button>
@@ -333,10 +333,10 @@
       <div class="field">
         <label for="server-url" data-translate="true">Máy chủ</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Máy chủ gpt4free bất kỳ: chạy <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Máy chủ gpt4free bất kỳ: chạy <code>g4f api</code> cục bộ, hoặc dùng một instance từ xa.</small>
         <div class="detected-provider" id="detected-provider" hidden>
-          <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
-          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>
+          <span class="small">Nhà cung cấp: <strong id="detected-provider-name"></strong></span>
+          <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Đăng nhập bằng G4F</button>
         </div>
       </div>
       <div class="field">
@@ -345,20 +345,20 @@
       </div>
       <div class="field">
         <label for="provider" data-translate="true">Nhà cung cấp</label>
-        <select id="provider"><option value="" data-translate="true">Auto (AnyProvider)</option></select>
+        <select id="provider"><option value="" data-translate="true">Tự động (AnyProvider)</option></select>
       </div>
       <div class="field row">
-        <label for="show-reasoning" data-translate="true">Show reasoning</label>
+        <label for="show-reasoning" data-translate="true">Hiển thị suy luận</label>
         <input id="show-reasoning" type="checkbox" class="switch" checked />
       </div>
       <div class="field row">
-        <label for="tts" data-translate="true">Read replies aloud</label>
+        <label for="tts" data-translate="true">Đọc phản hồi thành tiếng</label>
         <input id="tts" type="checkbox" class="switch" />
       </div>
       <div class="field">
-        <label data-translate="true">Theme</label>
+        <label data-translate="true">Chủ đề</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">Hệ thống</button><button data-theme="dark" data-translate="true">Dark</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">Hệ thống</button><button data-theme="dark" data-translate="true">Tối</button><button data-theme="light" data-translate="true">Light</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="Danh mục cài đặt" id="settings-tabs"></nav>
