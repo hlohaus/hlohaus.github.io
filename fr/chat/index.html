@@ -342,18 +342,18 @@
                         </button>
                     </div>
                 </div>
-                <nav class="top" aria-label="Conversation actions">
-                    <button class="new_convo" aria-label="Start a new conversation">
+                <nav class="top" aria-label="Actions de conversation">
+                    <button class="new_convo" aria-label="Démarrer une nouvelle conversation">
                         <i class="fa-regular fa-plus" aria-hidden="true"></i>
                         <span>Conversation nouvelle</span>
                     </button>
-                    <button class="new_convo private_conversation" aria-label="Start a private conversation">
+                    <button class="new_convo private_conversation" aria-label="Démarrer une conversation privée">
                         <i class="fa-solid fa-user-secret" aria-hidden="true"></i>
                         <span>Conversation privée</span>
                     </button>
-                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="List of conversations"></div>
+                    <div id="box_conversations" class="conversations" role="region" aria-live="polite" aria-label="Liste des conversations"></div>
                 </nav>
-                <section class="addon-panel" aria-label="Addon features and options">
+                <section class="addon-panel" aria-label="Fonctionnalités et options des modules complémentaires">
                     <div class="addon-panel-header">
                         <h2 class="addon-panel-title" data-translate="true">Extensions</h2>
                         <button type="button" class="addon-panel-toggle" id="addon-panel-toggle"
@@ -801,14 +801,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                         <textarea
                           id="userInput"
                           class="box"
-                          placeholder="Type a message…"
+                          placeholder="Saisissez un message…"
                           cols="30"
                           rows="1"
                           style="white-space: pre-wrap;resize: none;overflow-y: hidden;"
                           autocomplete="off"
                         ></textarea>
 
-                        <button type="button" class="file-label image-label" aria-controls="media-select" aria-expanded="false" aria-label="Add media or a link">
+                        <button type="button" class="file-label image-label" aria-controls="media-select" aria-expanded="false" aria-label="Ajouter des médias ou un lien">
                             <i class="fa-solid fa-upload" aria-hidden="true"></i>
                         </button>
 
@@ -820,14 +820,14 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                               accept="*/*"
                               multiple
                               required
-                              aria-label="Attach files"
+                              aria-label="Joindre des fichiers"
                               aria-describedby="fileHelp"
                             />
                             <i class="fa-solid fa-paperclip" aria-hidden="true"></i>
                         </label>
                         <small id="fileHelp" class="sr-only">Télécharger des fichiers à envoyer avec votre message.</small>
 
-                        <button type="button" class="micro-label" aria-label="Toggle microphone">
+                        <button type="button" class="micro-label" aria-label="Activer/désactiver le microphone">
                             <small class="sr-only">Activer le microphone pour la saisie audio.</small>
                             <i class="fa-solid fa-microphone-slash" aria-hidden="true"></i>
                         </button>
@@ -1031,7 +1031,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
                 </div>
             </div>
 
-            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="Filter by tags"></div>
+            <div class="picker-tags-row" id="picker_tags" role="group" aria-label="Filtrer par balises"></div>
 
             <div class="picker-body">
                 <section class="picker-providers" aria-label="Fournisseurs">
@@ -1351,6 +1351,7 @@ Render audio URLs as HTML: &lt;audio controls src=&quot;http://example/audio.mp3
     })();
     </script>
     <script src="/chat/g4f-browsing.js?v=1" defer></script>
+    <script src="/chat/live-chat.js?v=2026.12.26" defer></script>
 
 <script data-g4f-locale-runtime="1">
 (function () {
