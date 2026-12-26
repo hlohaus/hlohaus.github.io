@@ -30,7 +30,7 @@
 
 ### Individual clients available for:
 
-See the full [Providers Documentation](/docs/providers/) for detailed usage guides.
+See the full [Providers Documentation](/providers/) for detailed usage guides.
 
 - [Pollinations AI](providers/pollinations.md)
 - [Puter AI](providers/puter.md)
