@@ -190,7 +190,7 @@
         <p id="discord-upgrade-text" data-translate="true">Connect Discord and join the G4F support server to upgrade instantly.</p>
         <div class="discord-actions">
           <a id="discord-connect-link" href="#" rel="noopener" data-translate="true">Connect</a>
-          <a id="discord-join-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">Join</a>
+          <a id="discord-join-link" href="https://discord.gg/qXA4Wf4Fsm" target="_blank" rel="noopener noreferrer">Katıl</a>
           <button id="discord-verify-btn" type="button" data-translate="true">Verify</button>
         </div>
       </div>
@@ -257,22 +257,22 @@
       </button>
 
       <div id="chat-tools-menu" class="chat-tools-menu" role="menu" hidden>
-        <strong data-translate="true">Chat tools</strong><span class="muted small" data-translate="true">Tools apply to your next messages.</span>
-        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web arama <small data-translate="true">Ground answers in fresh results</small><span class="tool-state">Off</span></button>
-        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Coding mode <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">Off</span></button>
+        <strong data-translate="true">Sohbet araçları</strong><span class="muted small" data-translate="true">Tools apply to your next messages.</span>
+        <button id="tool-search" type="button" role="menuitemcheckbox" aria-checked="false">🌐 Web arama <small data-translate="true">Cevapları güncel sonuçlara dayandır</small><span class="tool-state">Kapalı</span></button>
+        <button id="tool-coding" type="button" role="menuitemcheckbox" aria-checked="false">💻 Kodlama modu <small data-translate="true">Code-first answers, full files, tests</small><span class="tool-state">Kapalı</span></button>
         <label class="tool-row">Reasoning effort
           <select id="chat-tools-reasoning-effort" aria-label="Reasoning effort">
             <option value="" data-translate="true">Varsayılan</option><option value="none" data-translate="true">Yok</option><option value="low" data-translate="true">Düşük</option>
             <option value="medium" data-translate="true">Orta</option><option value="high" data-translate="true">Yüksek</option><option value="xhigh" data-translate="true">Extra high</option>
           </select>
         </label>
-        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP tools <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">Yok</span></button>
+        <button id="chat-tools-manage" type="button" role="menuitem">🧩 MCP araçları <small data-translate="true">Choose tools the model may call</small><span id="chat-tools-mcp-state" class="tool-state">Yok</span></button>
       </div>
       <div id="media-select" class="media-select" hidden>
-        <button type="button" id="media-image" data-translate="true">🖼 Image</button>
-        <button type="button" id="media-camera" data-translate="true">📷 Camera</button>
-        <button type="button" id="media-audio" data-translate="true">🎙 Record audio</button>
-        <button type="button" id="media-link" data-translate="true">🔗 Add link</button>
+        <button type="button" id="media-image" data-translate="true">🖼 Görsel</button>
+        <button type="button" id="media-camera" data-translate="true">📷 Kamera</button>
+        <button type="button" id="media-audio" data-translate="true">🎙 Ses kaydet</button>
+        <button type="button" id="media-link" data-translate="true">🔗 Bağlantı ekle</button>
         <button type="button" id="media-close" aria-label="Medya seçiciyi kapat">×</button>
       </div>
       <input id="camera-input" type="file" accept="image/*" capture="camera" hidden />
@@ -283,7 +283,7 @@
           <button type="button" class="icon-btn attach" id="attach" aria-label="Attach file">
             <svg viewBox="0 0 24 24"><path d="m21.44 11.05-8.49 8.49a5 5 0 1 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.49a2 2 0 1 1-2.83-2.83l7.78-7.78"/></svg>
           </button>
-          <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Chat tools" aria-haspopup="true" aria-expanded="false" title="Chat tools">⚙<span id="chat-tools-badge" hidden>0</span></button>
+          <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Sohbet araçları" aria-haspopup="true" aria-expanded="false" title="Sohbet araçları">⚙<span id="chat-tools-badge" hidden>0</span></button>
           <button type="button" class="icon-btn attach" id="code-insert" aria-label="Kod bloğu ekle" title="Kod bloğu ekle">&lt;/&gt;</button>
           <button type="button" class="icon-btn attach" id="add-message" aria-label="Add message without sending" title="Mesaj ekle">⊞</button>
           <button type="button" class="icon-btn attach" id="regenerate" aria-label="Son yanıtı yeniden oluştur" title="Yeniden Oluştur">↻</button>
@@ -331,9 +331,9 @@
       <div class="grabber"></div>
       <h2 data-translate="true">Ayarlar</h2>
       <div class="field">
-        <label for="server-url" data-translate="true">Server</label>
+        <label for="server-url" data-translate="true">Sunucu</label>
         <input id="server-url" type="url" inputmode="url" placeholder="http://127.0.0.1:1337" />
-        <small class="muted">Any gpt4free server: run <code>g4f api</code> locally, or use a remote instance.</small>
+        <small class="muted">Herhangi bir gpt4free sunucusu: çalıştır <code>g4f api</code> locally, or use a remote instance.</small>
         <div class="detected-provider" id="detected-provider" hidden>
           <span class="small">Provider: <strong id="detected-provider-name"></strong></span>
           <button type="button" class="btn ghost oauth-login" id="oauth-login" hidden data-translate="true">Sign in with G4F</button>

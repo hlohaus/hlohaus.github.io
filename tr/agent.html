@@ -791,7 +791,7 @@
             <span class="brand-badge">g4f MCP Ajanı</span>
         </div>
         <div class="nav-links">
-            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Toggle Sidebar Panel"><i class="fa-solid fa-bars-staggered"></i> Paneli aç/kapat</button>
+            <button id="sidebar-toggle-btn" class="nav-btn" onclick="toggleSidebar()" title="Kenar çubuğu panelini aç/kapat"><i class="fa-solid fa-bars-staggered"></i> Paneli aç/kapat</button>
             <a href="/playground/#agent" class="nav-btn"><i class="fa-solid fa-code"></i> Kod IDE</a>
             <a href="/chat/" class="nav-btn"><i class="fa-solid fa-comments"></i> Klasik Sohbet</a>
             <a href="/docs/mcp-integration.html" class="nav-btn"><i class="fa-solid fa-book"></i> MCP Dokümanları</a>
@@ -822,7 +822,7 @@
 
                 <div class="form-group">
                     <label class="form-label">Model Kimliği (Sağlayıcı:Model veya Model)</label>
-                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="e.g. Copilot:gpt-4o or gpt-4o">
+                    <input type="text" id="agent-model" class="form-input" value="auto" placeholder="örn. Copilot:gpt-4o veya gpt-4o">
                 </div>
 
                 <div class="form-group">
@@ -872,23 +872,23 @@
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-folder-open tool-icon"></i>
-                            <span>file_read / write</span>
+                            <span>Dosya okuma / yazma</span>
                         </div>
-                        <span class="tool-tag">Workspace</span>
+                        <span class="tool-tag">Çalışma Alanı</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <i class="fa-solid fa-window-maximize tool-icon"></i>
-                            <span>browser_navigate</span>
+                            <span>Tarayıcı navigasyonu</span>
                         </div>
                         <span class="tool-tag">CDP</span>
                     </div>
                     <div class="tool-item">
                         <div class="tool-info">
                             <svg class="brand-icon tool-icon" width="16" height="16" style="color:#10b981;" aria-hidden="true"><use href="/dist/img/brand-icons.svg#chrome"></use></svg>
-                            <span>WebMCP Browser Tools</span>
+                            <span>WebMCP Tarayıcı Araçları</span>
                         </div>
-                        <span class="tool-tag">Client</span>
+                        <span class="tool-tag">İstemci</span>
                     </div>
                 </div>
             </div>
@@ -902,8 +902,7 @@
                 <div class="message-row agent">
                     <div class="avatar"><i class="fa-solid fa-robot"></i></div>
                     <div class="message-bubble">
-                        Hello! I am your <strong>AgentTools</strong> autonomous assistant.
-                        I can execute Python scripts, perform web searches, manage workspace files, and run browser automation. What task would you like me to tackle today?
+                        Merhaba! Ben sizin <strong>Ajan Araçları</strong> Otonom bir asistanım. Python betikleri çalıştırabilirim, web aramaları yapabilirim, çalışma alanı dosyalarını yönetebilirim ve tarayıcı otomasyonu çalıştırabilirim. Bugün hangi görevi üstlenmemi istersiniz?
                     </div>
                 </div>
             </div>
@@ -911,21 +910,21 @@
             <!-- Prompt Suggestions -->
             <div class="prompt-chips">
                 <div class="chip" onclick="usePrompt('Search the web for the latest breakthrough in quantum computing.')">
-                    <i class="fa-solid fa-magnifying-glass"></i> Search latest AI news
+                    <i class="fa-solid fa-magnifying-glass"></i> En son AI haberlerini ara
                 </div>
                 <div class="chip" onclick="usePrompt('Calculate the 40th Fibonacci number using Python execute.')">
-                    <i class="fa-solid fa-calculator"></i> Calculate Fibonacci(40) in Python
+                    <i class="fa-solid fa-calculator"></i> Python'da Fibonacci(40) hesapla
                 </div>
                 <div class="chip" onclick="usePrompt('List the files in the workspace and write a summary.')">
-                    <i class="fa-solid fa-folder"></i> Inspect workspace files
+                    <i class="fa-solid fa-folder"></i> Çalışma alanı dosyalarını incele
                 </div>
             </div>
 
             <!-- Input Box -->
             <div class="input-box">
                 <div class="input-box-wrapper">
-                    <textarea id="user-input" class="input-textarea" placeholder="Ask AgentTools to execute a task..." rows="1"></textarea>
-                    <button id="send-btn" class="send-btn" onclick="sendMessage()" title="Send prompt">
+                    <textarea id="user-input" class="input-textarea" placeholder="AgentTools'a bir görev çalıştırmayı isteyin..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn" onclick="sendMessage()" title="Promptu gönder">
                         <i class="fa-solid fa-paper-plane"></i>
                     </button>
                 </div>
@@ -941,7 +940,7 @@
             <div class="modal-header">
                 <div style="display:flex;align-items:center;gap:0.6rem;">
                     <i class="fa-solid fa-file-code" style="color:var(--primary);"></i>
-                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">filename.txt</span>
+                    <span id="modal-filepath" style="font-weight:600;font-family:var(--font-code);">dosyaadi.txt</span>
                 </div>
                 <div style="display:flex;gap:0.5rem;align-items:center;">
                     <button class="tool-copy-btn" onclick="copyModalCode()"><i class="fa-solid fa-copy"></i> Kopyala</button>
@@ -951,7 +950,7 @@
             <textarea id="modal-code-body" class="modal-code-area" spellcheck="false"></textarea>
             <div class="modal-footer">
                 <button class="nav-btn" onclick="closeFileModal()">Kapat</button>
-                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Code IDE</a>
+                <a id="modal-editor-link" href="/playground/#agent" target="_blank" class="nav-btn" style="background:var(--primary-gradient);color:#fff;border:none;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Code IDE'de aç</a>
             </div>
         </div>
     </div>
