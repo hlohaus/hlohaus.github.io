@@ -149,7 +149,7 @@
         <div class="docs-nav-group">
           <h2>Dobavljači</h2>
           <ul>
-            <li><a href="/docs/providers/">All providers</a></li>
+            <li><a href="/providers/">All providers</a></li>
             <li><a href="/docs/providers-and-models.html">Providers and models</a></li>
             <li><a href="/docs/guides/create_provider.html">Create a provider</a></li>
             <li><a href="/docs/qwen-sessions.html">Qwen sessions</a></li>
@@ -1315,6 +1315,36 @@ time by the domain router (see sandbox section).</p>
 <td><code>bin/install-desktop.sh</code></td>
 </tr>
 <tr>
+<td><code>G4F_DESKTOP_LOCK_FILE</code></td>
+<td>Provisioning flock serializing desktop/base installs</td>
+<td><code>/var/lock/g4f-provision.lock</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_ETC_DIR</code></td>
+<td>Account database directory (tests)</td>
+<td><code>/etc</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_VAR_DIR</code></td>
+<td>dpkg/apt state root (tests)</td>
+<td><code>/var</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_RETRY_SLEEP</code></td>
+<td>Seconds between desktop install retries</td>
+<td><code>5</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
+<td><code>G4F_DESKTOP_ACCOUNT_LOCK_WAIT</code></td>
+<td>Seconds to wait for a live account-lock holder before clearing it as stale</td>
+<td><code>5</code></td>
+<td><code>bin/install-desktop.sh</code></td>
+</tr>
+<tr>
 <td><code>G4F_SANDBOX_DISPLAY</code></td>
 <td>X display of the Polli sandbox bootstrap</td>
 <td><code>:1</code></td>
@@ -2105,7 +2135,7 @@ through the dynamic <code>&lt;PROVIDER&gt;_API_KEY</code> lookup described above
           <li><a href="/docs/">Dokumentacija</a></li>
           <li><a href="/docs/ready_to_use.html">Hosted endpoints</a></li>
           <li><a href="/api-docs.html">API reference</a></li>
-          <li><a href="/docs/providers/">Dobavljači</a></li>
+          <li><a href="/providers/">Dobavljači</a></li>
           <li><a href="/status.html">Status</a></li>
           <li><a href="/stats.html">Usage stats</a></li>
         </ul>
