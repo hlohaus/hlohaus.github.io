@@ -45,6 +45,11 @@
       "html_sha256": "302652c21770fcd83898ec3d7146ab06fa219e9ce9d3f73c9e3b05b0fabd7167",
       "markdown_sha256": "6fbe43647040e8de44f93168b0eaa525d7b80a2d01a8fbc0b65b897849402c90"
     },
+    "doctor.md": {
+      "html": "doctor.html",
+      "html_sha256": "5ae2850d15de83b90f657a7831791b907157a0a877173dfdad3b082014b571cd",
+      "markdown_sha256": "567d77a7d9ee4d2a48fdebb73cb4864322b0671b496a2f2f7d49e68021f26f2a"
+    },
     "environment-variables.md": {
       "html": "environment-variables.html",
       "html_sha256": "dc6966ff4b65adfc05507179cfca816f59cbb96be2155753b5db5a34b58507ed",
