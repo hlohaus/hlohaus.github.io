@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "74579f067884e6db32a369b6184d6a0485387db9f3b11d6de92dbf010dc97df3",
-      "markdown_sha256": "77f45a95b4b774d7baa1da40461baa45a38b461abd93d44fb52d7d958efcc8cd"
+      "html_sha256": "dc6966ff4b65adfc05507179cfca816f59cbb96be2155753b5db5a34b58507ed",
+      "markdown_sha256": "4ebf05ee8e0ad2d6a78df31560da8d6e7fefb7d5230903891a09bc4a81530a9c"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -55,6 +55,11 @@
       "html_sha256": "519ec8639bf40f3a3e14d07e936a56d3bc21cd79c82f94e40efd4742933409bb",
       "markdown_sha256": "6b9e61f593fdf6c62bc10ef699ca411e5a25bc8cf44c9ab1a0eaab50ef4d3a35"
     },
+    "hoerspiel.md": {
+      "html": "hoerspiel.html",
+      "html_sha256": "46b5b3a264986e70748a0c21f7a0171961c973f1bd46d4c95d4526c3f6943feb",
+      "markdown_sha256": "27ca031ddc95ccb57589af169bac10f087bec713ef7bf83e747497791d9aea75"
+    },
     "issue-3547-providers.md": {
       "html": "issue-3547-providers.html",
       "html_sha256": "92fad9573a917de6a0c47bdb060171755df4365c0cab3e10194a4f2567b4840c",
@@ -62,8 +67,13 @@
     },
     "media-provider.md": {
       "html": "media-provider.html",
-      "html_sha256": "8fb0afb807433b7b1573a408ead761c93e070e97f35f760a6bcf5243d73466a6",
-      "markdown_sha256": "044df75ff2e303b3d135352c8992e3b0a5f9c378b76c3df0a918eda33412615b"
+      "html_sha256": "5feb773d1dc9cacb732126a893c7a1275a9f18c6aa5df571775d73416526b051",
+      "markdown_sha256": "a9ee535a74dbe8fdc8c84903585c338b8a57cbf1f66a82dca96c48a6f8d70609"
+    },
+    "provider-health.md": {
+      "html": "provider-health.html",
+      "html_sha256": "5dd72b126ae771fd38890b9ff24d8d0d853ef48392d7997593c98584b0eb920b",
+      "markdown_sha256": "e5b830992774daa9066695429144d42f35f3d17e13091681f6578d694b073cfd"
     },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",
