@@ -52,8 +52,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "dc6966ff4b65adfc05507179cfca816f59cbb96be2155753b5db5a34b58507ed",
-      "markdown_sha256": "4ebf05ee8e0ad2d6a78df31560da8d6e7fefb7d5230903891a09bc4a81530a9c"
+      "html_sha256": "3928519d5bd1c7a6342d4a8f337ab7ee8a65a5d0a7fa1896e84ed5bce396eeb5",
+      "markdown_sha256": "259ee31bf136d408038d8b491c1f03cc9dedbd57af9701e565bb9e74aa3a0e05"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -67,8 +67,8 @@
     },
     "hoerspiel.md": {
       "html": "hoerspiel.html",
-      "html_sha256": "46b5b3a264986e70748a0c21f7a0171961c973f1bd46d4c95d4526c3f6943feb",
-      "markdown_sha256": "27ca031ddc95ccb57589af169bac10f087bec713ef7bf83e747497791d9aea75"
+      "html_sha256": "106c6ec83e8f360f100620b1e955d33a01afd3918b06783d91bacc3774282b11",
+      "markdown_sha256": "ec7843f61ccd95f7a84506ded593466075d9071026b0e2d5749d620a74aa8522"
     },
     "issue-3547-providers.md": {
       "html": "issue-3547-providers.html",
@@ -87,8 +87,8 @@
     },
     "provider-health.md": {
       "html": "provider-health.html",
-      "html_sha256": "5dd72b126ae771fd38890b9ff24d8d0d853ef48392d7997593c98584b0eb920b",
-      "markdown_sha256": "e5b830992774daa9066695429144d42f35f3d17e13091681f6578d694b073cfd"
+      "html_sha256": "b3851a135bb18f65655cc4f5213e37ffe2b333be4e8ef75d32c2b3c752d522b3",
+      "markdown_sha256": "c6cb8135cbd13a667989806131b13f975432a873dfb806d02a25a2ffc857cbf9"
     },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",

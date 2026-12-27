@@ -365,6 +365,12 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>g4f/providers/provider_health.py</code></td>
 </tr>
 <tr>
+<td><code>G4F_HEALTH_HALF_LIFE</code></td>
+<td>Seconds after which a bad provider health score is halfway back to neutral, so the provider is tried again; <code>0</code> turns this off</td>
+<td><code>1800</code></td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+<tr>
 <td><code>G4F_RETRY_FAILED_REQUESTS</code></td>
 <td><code>1</code>/<code>true</code>/<code>yes</code>: turn <strong>off</strong> the fail-fast memory of recently failed identical requests (Retry-After handling)</td>
 <td>memory on</td>

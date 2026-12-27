@@ -182,7 +182,8 @@ The circuit breaker still handles hard cooldowns after repeated
 failures.</p>
 <p>Tuning (see <a href="/docs/environment-variables.html">environment variables</a>):</p>
 <ul><li><p><code>G4F_HEALTH_ALPHA</code> — EWMA smoothing factor, clamped to 0.01–1
-(default <code>0.3</code>); higher reacts faster to recent results.</p></li><li><p><code>G4F_DISABLE_HEALTH_SCORING</code> — disable scoring (every provider
+(default <code>0.3</code>); higher reacts faster to recent results.</p></li><li><p><code>G4F_HEALTH_HALF_LIFE</code> — seconds after which a bad score is halfway back
+to neutral, so the provider is tried again (default 1800, <code>0</code> turns it off)</p></li><li><p><code>G4F_DISABLE_HEALTH_SCORING</code> — disable scoring (every provider
 scores neutral).</p></li></ul>
 <h2>API endpoints</h2>
 <p>Both endpoints are read-only and offline: they report in-memory state
