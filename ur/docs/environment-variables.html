@@ -382,6 +382,18 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>g4f/providers/retry_provider.py</code></td>
 </tr>
 <tr>
+<td><code>G4F_HEALTH_ALPHA</code></td>
+<td>EWMA smoothing factor (0.01–1) for provider health scoring; higher reacts faster to recent successes/failures</td>
+<td><code>0.3</code></td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DISABLE_HEALTH_SCORING</code></td>
+<td><code>1</code>/<code>true</code>: disable provider health scoring (every provider scores neutral)</td>
+<td>off</td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+<tr>
 <td><code>G4F_RETRY_FAILED_REQUESTS</code></td>
 <td><code>1</code>/<code>true</code>/<code>yes</code>: turn <strong>off</strong> the fail-fast memory of recently failed identical requests (Retry-After handling)</td>
 <td>memory on</td>
@@ -560,7 +572,7 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>G4F_CONTAINER</code></td>
 <td><code>1</code>: running inside the Android app's container (set by the app)</td>
 <td>—</td>
-<td><code>g4f/requests/cdp.py</code></td>
+<td><code>g4f/requests/cdp.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_WEBVIEW_DEVTOOLS_SOCKET</code></td>
@@ -1147,15 +1159,15 @@ time by the domain router (see sandbox section).</p>
 </tr>
 <tr>
 <td><code>G4F_CMD_PROVIDER</code></td>
-<td>فراہم کنندہ <code>g4f cmd</code> asks for the command (<code>--provider</code> wins)</td>
+<td>فراہم کنندہ <code>g4f cmd</code> / <code>g4f agent</code> asks (<code>--provider</code> wins)</td>
 <td><code>مقامی</code></td>
-<td><code>g4f/cli/cmd.py</code></td>
+<td><code>g4f/cli/cmd.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_CMD_MODEL</code></td>
-<td>ماڈل <code>g4f cmd</code> asks (<code>--model</code> wins)</td>
+<td>ماڈل <code>g4f cmd</code> / <code>g4f agent</code> asks (<code>--model</code> wins)</td>
 <td>Llama 3.2 3B for <code>مقامی</code>, else the provider default</td>
-<td><code>g4f/cli/cmd.py</code></td>
+<td><code>g4f/cli/cmd.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 </tbody>
 </table>
@@ -1192,19 +1204,19 @@ time by the domain router (see sandbox section).</p>
 <td><code>G4F_VNC_PORT</code></td>
 <td>VNC server TCP port; setting it enables the <code>/desktop</code> noVNC relay</td>
 <td>— (relay off)</td>
-<td><code>g4f/api/vnc_relay.py</code></td>
+<td><code>g4f/api/vnc_relay.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_VNC_HOST</code></td>
 <td>VNC server host</td>
 <td><code>127.0.0.1</code></td>
-<td><code>g4f/api/vnc_relay.py</code></td>
+<td><code>g4f/api/vnc_relay.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_NOVNC_DIR</code></td>
 <td>Directory with the noVNC web client</td>
 <td><code>/usr/share/novnc</code></td>
-<td><code>g4f/api/vnc_relay.py</code></td>
+<td><code>g4f/api/vnc_relay.py</code>, <code>g4f/cli/agent.py</code></td>
 </tr>
 <tr>
 <td><code>DISPLAY</code></td>
@@ -2100,6 +2112,61 @@ processes it launches (<code>ANTHROPIC_BASE_URL</code>, <code>ANTHROPIC_MODEL</c
 <code>--help</code> text but never read (only the <code>--max-allocations</code> flag works).
 Every variable in <code>example.env</code> is live: the provider keys resolve
 through the dynamic <code>&lt;PROVIDER&gt;_API_KEY</code> lookup described above.</p></li></ul>
+<h2>Sandbox executor and provider health</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Meaning</th>
+<th>پہلے سے طے شدہ</th>
+<th>Read in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G4F_SANDBOX_ALLOW_NETWORK</code></td>
+<td><code>0</code> forbids network access in the sandbox executor (proxy blackhole, plus <code>unshare -rn</code> network namespace where available)</td>
+<td>allowed</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_CPU_SECONDS</code></td>
+<td>CPU-time limit (<code>RLIMIT_CPU</code>) per sandbox command, clamped to 1–300</td>
+<td><code>35</code></td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_MAX_OUTPUT_BYTES</code></td>
+<td>Cap on captured stdout/stderr per sandbox command, clamped to 256–1000000</td>
+<td><code>40000</code></td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_MEMORY_MB</code></td>
+<td>Address-space limit (<code>RLIMIT_AS</code>) per sandbox command in MiB, clamped to 32–8192</td>
+<td><code>512</code></td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_UNSHARE</code></td>
+<td><code>0</code> disables the <code>unshare -rn</code> network-namespace isolation probe/use</td>
+<td>enabled</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_DISABLE_HEALTH_SCORING</code></td>
+<td>Truthy (<code>1</code>/<code>true</code>/<code>yes</code>/<code>on</code>): disable provider health scoring (neutral score for all)</td>
+<td>scoring enabled</td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HEALTH_ALPHA</code></td>
+<td>EWMA smoothing factor for provider health scores, clamped to 0.01–1.0</td>
+<td><code>0.3</code></td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+</tbody>
+</table>
     </article>
     <footer class="docs-foot">
       <a class="arrow-link" href="https://github.com/xtekky/gpt4free/tree/main/docs" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg> Edit on GitHub</a>

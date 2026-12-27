@@ -395,6 +395,18 @@ installed container can be upgraded with just:</p>
 <pre><code class="language-sh">bash /g4f-scripts/provision-desktop.sh</code></pre>
 <p>from any terminal tab. It writes <code>.provisioned-desktop</code> in the app-visible
 scripts directory, which is how the UI knows the desktop is ready.</p>
+<h2>Coding agent in the container</h2>
+<p><code>g4f agent</code> works in a container terminal tab: it proposes a
+multi-step plan for a coding task and confirms every command
+separately (Enter skips, <code>q</code> stops; there is no <code>--yes</code>, and
+<code>g4f cmd --agent --yes</code> is refused). <code>g4f agent --status</code> prints what
+it detected -- <code>G4F_CONTAINER=1</code>, <code>DISPLAY</code> and its X socket,
+<code>G4F_VNC_PORT</code> reachability, the noVNC directory, Xvnc/XFCE tools and
+GPU device nodes -- without asking a model. That status also goes
+into the model's prompt, so plans do not assume a GUI or GPU that is
+not there. Detection is not proof of usability: PRoot has no GPU
+passthrough, so a detected GPU node does not mean GPU compute works
+inside the container.</p>
 <h2>Limitations</h2>
 <ul><li><p>PRoot needs ptrace; some hardened OEM firmwares block it. In that case the
 setup terminal shows a permission/ptrace error from PRoot.</p></li><li><p>Only <code>arm64-v8a</code> और <code>x86_64</code> are shipped, matching the Chaquopy ABIs.</p></li><li><p>The terminal renderer implements the ANSI subset that shells and package

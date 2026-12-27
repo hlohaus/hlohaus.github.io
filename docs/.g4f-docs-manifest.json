@@ -7,8 +7,8 @@
     },
     "android-container.md": {
       "html": "android-container.html",
-      "html_sha256": "058573014edb16e1f4ebff7b414b86b7fb9d374d7eecafc10d8258d24a3f426c",
-      "markdown_sha256": "e5c5ff8a12575c63ee596873cca60e695d806a4441e6eb8798811bd94fc3a443"
+      "html_sha256": "11a185dfa64938b229c3eda9fa961c82b50438ee18b70b57ae15f7f758f9601e",
+      "markdown_sha256": "134506c4122ae6f5c22324eb91440d1f2cdb10a2e5a92f3f60c85a319de496d0"
     },
     "anondrop.md": {
       "html": "anondrop.html",
@@ -42,8 +42,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "4545b68b5aa70ef5edd83152eed70282802abfddb99fea1ec05056eb148759e1",
-      "markdown_sha256": "ad5be2ea9b1c5efef004524516a3f1a5897c40f33c48fcca4956fc71fa83cc6d"
+      "html_sha256": "8e8c7d2328a487ae27afceb8f3eb98b2a31775476177f62306bfd511921cbdef",
+      "markdown_sha256": "0f1c3da4f2cc0409eb548406953418e6adcb325ddc157180e5a5bff5728903e0"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -59,6 +59,11 @@
       "html": "issue-3547-providers.html",
       "html_sha256": "92fad9573a917de6a0c47bdb060171755df4365c0cab3e10194a4f2567b4840c",
       "markdown_sha256": "efda4e32c7a237d6c7b9dc545dd18e75d3d5e7570752764ca4428bd7b67f7898"
+    },
+    "media-provider.md": {
+      "html": "media-provider.html",
+      "html_sha256": "8fb0afb807433b7b1573a408ead761c93e070e97f35f760a6bcf5243d73466a6",
+      "markdown_sha256": "044df75ff2e303b3d135352c8992e3b0a5f9c378b76c3df0a918eda33412615b"
     },
     "qwen-sessions.md": {
       "html": "qwen-sessions.html",
