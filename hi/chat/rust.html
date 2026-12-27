@@ -162,16 +162,16 @@
 
   <div id="app" class="app">
     <!-- Drawer with conversations -->
-    <aside id="drawer" class="drawer" aria-label="Conversations">
+    <aside id="drawer" class="drawer" aria-label="बातचीत">
       <div class="drawer-head">
         <div class="brand"><img class="logo" src="/chat/g4f.svg" alt="" aria-hidden="true" /><span data-translate="true">चैट्स</span></div>
-        <button class="icon-btn" id="new-chat" title="New chat" aria-label="New chat">
+        <button class="icon-btn" id="new-chat" title="नई चैट" aria-label="नई चैट">
           <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
         </button>
       </div>
       <label class="search">
         <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="chat-search" type="search" placeholder="Search chats" data-translate="true" autocomplete="off" />
+        <input id="chat-search" type="search" placeholder="चैट खोजें" data-translate="true" autocomplete="off" />
       </label>
       <div id="user-tier-info" class="tier-info" role="status" aria-label="User tier and usage info">
         <div class="tier-row">
@@ -194,7 +194,7 @@
           <button id="discord-verify-btn" type="button" data-translate="true">Verify</button>
         </div>
       </div>
-      <button class="drawer-settings" id="new-private-chat" title="Private conversation (not saved)">🕖 निजी बातचीत</button>
+      <button class="drawer-settings" id="new-private-chat" title="निजी बातचीत (सहेजी नहीं गई)">🕖 निजी बातचीत</button>
       <nav id="chat-list" class="chat-list"></nav>
       <section class="addon-panel" aria-label="Addon features and options">
         <div class="addon-panel-head"><span data-translate="true">एड-ऑन्स</span>
@@ -358,19 +358,19 @@
       <div class="field">
         <label data-translate="true">थीम</label>
         <div class="segmented" id="theme">
-          <button data-theme="system" data-translate="true">सिस्टम</button><button data-theme="dark" data-translate="true">गहरा</button><button data-theme="light" data-translate="true">Light</button>
+          <button data-theme="system" data-translate="true">सिस्टम</button><button data-theme="dark" data-translate="true">गहरा</button><button data-theme="light" data-translate="true">लाइट</button>
         </div>
       </div>
       <nav class="settings-tabs" role="tablist" aria-label="सेटिंग्स की श्रेणियाँ" id="settings-tabs"></nav>
       <div id="settings-tab-panels"></div>
       <div class="sheet-actions">
-        <button class="btn ghost" id="test-server" data-translate="true">Test connection</button>
+        <button class="btn ghost" id="test-server" data-translate="true">कनेक्शन टेस्ट करें</button>
         <button class="btn primary" id="save-settings" data-translate="true">सहेजें</button>
       </div>
       <p class="muted small" id="server-status"></p>
       <div class="field">
-        <button type="button" class="btn ghost health-btn" id="provider-health-btn" data-translate="true">Provider health &amp; fallback</button>
-        <small class="muted" data-translate="true">Why this provider is tried first for the selected model, and how healthy each fallback is on this server.</small>
+        <button type="button" class="btn ghost health-btn" id="provider-health-btn" data-translate="true">प्रोवाइडर स्वास्थ्य और फ़ॉलबैक</button>
+        <small class="muted" data-translate="true">यह प्रोवाइडर चयनित मॉडल के लिए पहले क्यों आज़माया जाता है, और इस सर्वर पर प्रत्येक फ़ॉलबैक कितना स्वस्थ है।</small>
         <div class="health-panel" id="provider-health-panel" aria-live="polite" hidden></div>
       </div>
     </div>

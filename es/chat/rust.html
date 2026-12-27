@@ -233,7 +233,7 @@
       </header>
 
       <div id="system-prompt-bar" class="system-prompt-bar">
-        <textarea id="chatPrompt" rows="2" placeholder="System prompt (this conversation)"></textarea>
+        <textarea id="chatPrompt" rows="2" placeholder="Prompt del sistema (esta conversación)"></textarea>
         <button id="hide-system-prompt" type="button" aria-label="Ocultar prompt del sistema" aria-expanded="true">⌃</button>
       </div>
       <div id="pin_container" aria-live="polite"></div>
@@ -280,17 +280,17 @@
         <div id="attachments" class="attachments" aria-live="polite"></div>
         <div class="composer-inner">
           <input id="file-input" type="file" multiple accept="image/*,text/*,.txt,.md,.json,.js,.ts,.py,.html,.css,.csv,.xml,.yml,.yaml,.pdf" hidden />
-          <button type="button" class="icon-btn attach" id="attach" aria-label="Attach file">
+          <button type="button" class="icon-btn attach" id="attach" aria-label="Adjuntar archivo">
             <svg viewBox="0 0 24 24"><path d="m21.44 11.05-8.49 8.49a5 5 0 1 1-7.07-7.07l8.49-8.49a3.5 3.5 0 0 1 4.95 4.95l-8.49 8.49a2 2 0 1 1-2.83-2.83l7.78-7.78"/></svg>
           </button>
           <button type="button" class="icon-btn attach" id="chat-tools-button" aria-label="Herramientas de chat" aria-haspopup="true" aria-expanded="false" title="Herramientas de chat">⚙<span id="chat-tools-badge" hidden>0</span></button>
           <button type="button" class="icon-btn attach" id="code-insert" aria-label="Incluir bloque de código" title="Incluir bloque de código">&lt;/&gt;</button>
-          <button type="button" class="icon-btn attach" id="add-message" aria-label="Add message without sending" title="Añadir mensaje">⊞</button>
+          <button type="button" class="icon-btn attach" id="add-message" aria-label="Agregar mensaje sin enviar" title="Añadir mensaje">⊞</button>
           <button type="button" class="icon-btn attach" id="regenerate" aria-label="Regenerar la última respuesta" title="regenerar">↻</button>
-          <button type="button" class="icon-btn attach" id="mic" aria-label="Voice input">
+          <button type="button" class="icon-btn attach" id="mic" aria-label="Entrada de voz">
             <svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v4m-4 0h8"/></svg>
           </button>
-          <textarea id="input" rows="1" placeholder="Message G4F..." data-translate="true" enterkeyhint="send"></textarea>
+          <textarea id="input" rows="1" placeholder="Mensaje para G4F..." data-translate="true" enterkeyhint="send"></textarea>
           <button type="submit" id="send" class="send" aria-label="Enviar">
             <svg class="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
             <svg class="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
@@ -369,8 +369,8 @@
       </div>
       <p class="muted small" id="server-status"></p>
       <div class="field">
-        <button type="button" class="btn ghost health-btn" id="provider-health-btn" data-translate="true">Provider health &amp; fallback</button>
-        <small class="muted" data-translate="true">Why this provider is tried first for the selected model, and how healthy each fallback is on this server.</small>
+        <button type="button" class="btn ghost health-btn" id="provider-health-btn" data-translate="true">Salud del proveedor y respaldo</button>
+        <small class="muted" data-translate="true">Por qué este proveedor se intenta primero para el modelo seleccionado y qué tan saludable está cada alternativa en este servidor.</small>
         <div class="health-panel" id="provider-health-panel" aria-live="polite" hidden></div>
       </div>
     </div>
@@ -390,7 +390,7 @@
     </div>
   </div>
   <div id="media-lightbox" class="media-lightbox" hidden><button id="lightbox-close" aria-label="Cerrar">×</button><img alt="" /></div>
-  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Language selection"></iframe></div>
+  <div id="language-frame-wrap" class="language-frame-wrap" hidden><iframe id="language-frame" title="Selección de idioma"></iframe></div>
   <a id="download" hidden aria-hidden="true"></a>
   <div id="toast" class="toast" role="status"></div>
   <script src="./markdown.js?v=2026.12.26.1"></script>

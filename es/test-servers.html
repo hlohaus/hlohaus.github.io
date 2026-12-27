@@ -381,18 +381,18 @@
         <a href="/" class="logo">G4F</a>
         <div class="nav-links">
             <a href="/stats.html">Estadísticas</a>
-            <a href="/test-servers.html">Probador de servidor</a>
+            <a href="/test-servers.html">Probador de servidores</a>
             <a href="/chat/">Chat</a>
             <a href="/docs/">Docs</a>
         </div>
     </nav>
 
     <div class="main-container">
-        <h1>Probador de servidor</h1>
+        <h1>Probador de servidores</h1>
         <p class="subtitle">Probar todos los servidores personalizados públicos de g4f.space e identificar proveedores funcionales.</p>
 
         <div class="controls">
-            <input type="password" id="apiKey" placeholder="G4F_SPACE_API_KEY (optional)" />
+            <input type="password" id="apiKey" placeholder="G4F_SPACE_API_KEY (opcional)" />
             <label>Concurrencia
                 <input type="number" id="concurrency" value="5" min="1" max="20" />
             </label>
@@ -414,7 +414,7 @@
         </div>
 
         <div class="filter-row">
-            <button class="secondary active" data-filter="all">All</button>
+            <button class="secondary active" data-filter="all">Todo</button>
             <button class="secondary" data-filter="ok">Funcionando</button>
             <button class="secondary" data-filter="fail">No funciona</button>
             <button class="secondary" data-filter="pending">Pendiente</button>
@@ -426,17 +426,17 @@
                     <th>#</th>
                     <th>Estado</th>
                     <th>Etiqueta</th>
-                    <th>Server ID</th>
+                    <th>ID del servidor</th>
                     <th>URL base</th>
                     <th>Modelos</th>
-                    <th>Model Used</th>
-                    <th>Elapsed</th>
-                    <th>Response / Error</th>
+                    <th>Modelo utilizado</th>
+                    <th>Tiempo transcurrido</th>
+                    <th>Respuesta / Error</th>
                 </tr>
             </thead>
             <tbody id="resultsBody">
                 <tr><td colspan="9">
-                <tr><td colspan="9" class="empty">Click "Run Tests" to start.</td></tr>
+                <tr><td colspan="9" class="empty">Haz clic en "Run Tests" para comenzar.</td></tr>
             </tbody>
         </table>
     </div>

@@ -40,6 +40,11 @@
       "html_sha256": "c810b533573ccb74375b0ff387ee4429feab3cf2e3017283e928c471929b2e9a",
       "markdown_sha256": "6499ab815ee8dec8f607b6586440d321092d0b4f58524326db2b6a2a85689674"
     },
+    "conversation-export.md": {
+      "html": "conversation-export.html",
+      "html_sha256": "302652c21770fcd83898ec3d7146ab06fa219e9ce9d3f73c9e3b05b0fabd7167",
+      "markdown_sha256": "6fbe43647040e8de44f93168b0eaa525d7b80a2d01a8fbc0b65b897849402c90"
+    },
     "environment-variables.md": {
       "html": "environment-variables.html",
       "html_sha256": "dc6966ff4b65adfc05507179cfca816f59cbb96be2155753b5db5a34b58507ed",
@@ -69,6 +74,11 @@
       "html": "media-provider.html",
       "html_sha256": "5feb773d1dc9cacb732126a893c7a1275a9f18c6aa5df571775d73416526b051",
       "markdown_sha256": "a9ee535a74dbe8fdc8c84903585c338b8a57cbf1f66a82dca96c48a6f8d70609"
+    },
+    "prompt-templates.md": {
+      "html": "prompt-templates.html",
+      "html_sha256": "1e96bf4ca2a4de773a97a80d8f3e52ac6ab64ce1149759fd10675661fb13a693",
+      "markdown_sha256": "cf43bc3c3c87f21e90309e6727d9d1c322cc66e0580630d760bb47eddac3196f"
     },
     "provider-health.md": {
       "html": "provider-health.html",
