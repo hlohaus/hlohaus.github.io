@@ -382,15 +382,27 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>g4f/providers/retry_provider.py</code></td>
 </tr>
 <tr>
-<td><code>G4F_HEALTH_ALPHA</code></td>
-<td>EWMA smoothing factor (0.01–1) for provider health scoring; higher reacts faster to recent successes/failures</td>
-<td><code>0.3</code></td>
-<td><code>g4f/providers/provider_health.py</code></td>
+<td><code>G4F_DISABLE_TRACING</code></td>
+<td><code>1</code>/<code>true</code>: disable the in-process trace buffer (provider and sandbox spans are not recorded; <code>/health/traces</code> stays empty)</td>
+<td>off</td>
+<td><code>g4f/observability.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_TRACE_BUFFER</code></td>
+<td>Maximum number of trace spans kept in the in-process ring buffer exposed via <code>/health/traces</code>, clamped to <code>10</code>-<code>10000</code>; invalid values fall back to the default</td>
+<td><code>500</code></td>
+<td><code>g4f/observability.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_DISABLE_HEALTH_SCORING</code></td>
-<td><code>1</code>/<code>true</code>: disable provider health scoring (every provider scores neutral)</td>
+<td><code>1</code>/<code>true</code>: disable provider health scoring (providers keep the neutral score and are not reordered by health)</td>
 <td>off</td>
+<td><code>g4f/providers/provider_health.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_HEALTH_ALPHA</code></td>
+<td>EWMA smoothing factor for provider health scores, clamped to <code>0.01</code>-<code>1.0</code>; invalid values fall back to the default</td>
+<td><code>0.3</code></td>
 <td><code>g4f/providers/provider_health.py</code></td>
 </tr>
 <tr>
