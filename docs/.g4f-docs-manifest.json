@@ -57,8 +57,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "301eb5b458edbc27e9ff4352fd2c6a9d1988908dd94aa5b88191a29c1f33eaa3",
-      "markdown_sha256": "505a9ff4ce00004b5313f67080066254ef0404331aef119ca713fa9868635f26"
+      "html_sha256": "5ab8901a4067e1d2b08591364eebb8d09874efe9c7ca62af05ba731495b760c1",
+      "markdown_sha256": "ee939ea0b87b25aeaea0b548ec19422f038bb473df4e5ec0613a7fa3ef410ac0"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",

@@ -328,6 +328,18 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>g4f/tools/request_store.py</code></td>
 </tr>
 <tr>
+<td><code>G4F_LITELLM</code></td>
+<td>Mount the LiteLLM proxy (<code>g4f[litellm]</code>) on the API port, at <code>/litellm</code> oraz <code>/v1</code>; <code>0</code>/<code>false</code>/<code>no</code>/<code>off</code> keeps it off even when a config file exists</td>
+<td>on if a config file is set or found, else off</td>
+<td><code>g4f/api/litellm_proxy.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_LITELLM_CONFIG</code></td>
+<td>Path of the LiteLLM proxy YAML config; checked before <code>LITELLM_CONFIG</code></td>
+<td><code>&lt;config dir&gt;/litellm.yaml</code> if it exists</td>
+<td><code>g4f/api/litellm_proxy.py</code></td>
+</tr>
+<tr>
 <td><code>G4F_MODEL_ALIASES</code></td>
 <td>JSON object mapping incoming model names to <code>model</code>, <code>Provider:model</code> or <code>{&quot;provider&quot;: …, &quot;model&quot;: …}</code></td>
 <td>—</td>
@@ -646,6 +658,24 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td>Explicit opt-in to the MCP <code>shell_execute</code> tool (<code>1</code> registers it; container detection alone never does). Over HTTP, privileged exec/write tools also require a valid <code>G4F_API_KEY</code> or a loopback connection — set <code>G4F_API_KEY</code> before exposing the server on a network</td>
 <td>off</td>
 <td><code>g4f/mcp/sandbox.py</code>, <code>g4f/mcp/server.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_SANDBOX_BACKEND</code></td>
+<td>Shell sandbox backend: <code>boxlite</code> runs <code>shell_execute</code> in a BoxLite micro-VM (optional <code>g4f[boxlite]</code> extra, KVM/Hypervisor.framework, workspace mounted at <code>/workspace</code>); any other value — including the Rust launcher's container-engine names — or any BoxLite failure falls back to the local hardened subprocess executor (<code>backend_fallback</code> in the result)</td>
+<td>local executor</td>
+<td><code>g4f/mcp/sandbox.py</code>, Rust launcher</td>
+</tr>
+<tr>
+<td><code>G4F_BOXLITE_IMAGE</code></td>
+<td>OCI image for the BoxLite sandbox box</td>
+<td><code>python:slim</code></td>
+<td><code>g4f/mcp/sandbox.py</code></td>
+</tr>
+<tr>
+<td><code>BOXLITE_TELEMETRY</code></td>
+<td>BoxLite usage reporting; g4f defaults it to <code>off</code> before importing <code>boxlite</code> unless already set</td>
+<td><code>off</code> (set by g4f)</td>
+<td><code>g4f/mcp/sandbox.py</code></td>
 </tr>
 <tr>
 <td><code>G4F_MCP_BROWSER_IDLE_TIMEOUT</code></td>

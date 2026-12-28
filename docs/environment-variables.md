@@ -53,6 +53,8 @@ default-on feature. The tables note which is which.
 | `G4F_HAR_LOG_DIR` | Directory for HAR request logs (debug mode) | `<cache>/request_logs` | `g4f/api/__init__.py` |
 | `G4F_HAR_LOG_MIN_STATUS` | Minimum response status saved as HAR; overrides the debug default | `400`, or `0` (all) in debug mode | `g4f/api/__init__.py` |
 | `G4F_STORE_REQUESTS` | `1`/`true`/`yes`/`on`: store every finished request+response as JSONL under `<cookies>/.requests/` (credentials are never written) | off | `g4f/tools/request_store.py` |
+| `G4F_LITELLM` | Mount the LiteLLM proxy (`g4f[litellm]`) on the API port, at `/litellm` and `/v1`; `0`/`false`/`no`/`off` keeps it off even when a config file exists | on if a config file is set or found, else off | `g4f/api/litellm_proxy.py` |
+| `G4F_LITELLM_CONFIG` | Path of the LiteLLM proxy YAML config; checked before `LITELLM_CONFIG` | `<config dir>/litellm.yaml` if it exists | `g4f/api/litellm_proxy.py` |
 | `G4F_MODEL_ALIASES` | JSON object mapping incoming model names to `model`, `Provider:model` or `{"provider": …, "model": …}` | — | `g4f/api/model_routing.py` |
 | `G4F_CLAUDE_FABLE_MODEL`, `G4F_CLAUDE_OPUS_MODEL`, `G4F_CLAUDE_SONNET_MODEL`, `G4F_CLAUDE_HAIKU_MODEL` | Model a Claude-Code tier name (fable/opus/sonnet/haiku) is routed to | — (config.yaml `claude_code:`) | `g4f/api/model_routing.py` |
 | `G4F_CLAUDE_FABLE_PROVIDER`, `G4F_CLAUDE_OPUS_PROVIDER`, `G4F_CLAUDE_SONNET_PROVIDER`, `G4F_CLAUDE_HAIKU_PROVIDER` | Provider for the matching tier model above | — | `g4f/api/model_routing.py` |
@@ -112,6 +114,9 @@ default-on feature. The tables note which is which.
 | `G4F_SANDBOX` | `1`/`0` (also `true`/`yes`/`on`, `false`/`no`/`off`): force the sandbox/container detection result | auto-detected | `g4f/mcp/sandbox.py` |
 | `G4F_MCP_SAFE_MODE` | Force MCP safe mode on/off with the same boolean values; `1` also disables `shell_execute` | on (everywhere; container detection never disables it) | `g4f/mcp/sandbox.py` |
 | `G4F_MCP_SHELL` | Explicit opt-in to the MCP `shell_execute` tool (`1` registers it; container detection alone never does). Over HTTP, privileged exec/write tools also require a valid `G4F_API_KEY` or a loopback connection — set `G4F_API_KEY` before exposing the server on a network | off | `g4f/mcp/sandbox.py`, `g4f/mcp/server.py` |
+| `G4F_SANDBOX_BACKEND` | Shell sandbox backend: `boxlite` runs `shell_execute` in a BoxLite micro-VM (optional `g4f[boxlite]` extra, KVM/Hypervisor.framework, workspace mounted at `/workspace`); any other value — including the Rust launcher's container-engine names — or any BoxLite failure falls back to the local hardened subprocess executor (`backend_fallback` in the result) | local executor | `g4f/mcp/sandbox.py`, Rust launcher |
+| `G4F_BOXLITE_IMAGE` | OCI image for the BoxLite sandbox box | `python:slim` | `g4f/mcp/sandbox.py` |
+| `BOXLITE_TELEMETRY` | BoxLite usage reporting; g4f defaults it to `off` before importing `boxlite` unless already set | `off` (set by g4f) | `g4f/mcp/sandbox.py` |
 | `G4F_MCP_BROWSER_IDLE_TIMEOUT` | Seconds the MCP browser tools keep their shared CDP tab open (`0` disables auto-close; invalid/negative/`nan`/`inf` fall back to the default) | `300` | `g4f/mcp/tools.py` |
 | `G4F_MOBILE_MCP` | `1`/`true`/`yes`/`on`: bridge the Android app's native MobileActions MCP server (set by the app) | off | `g4f/mcp/mobile.py`, `g4f/gui/server/mobile_bootstrap.py` |
 | `G4F_MOBILE_MCP_URL` | Endpoint of that native MCP server | `http://127.0.0.1:1338/mcp` | `g4f/mcp/mobile.py`, `g4f/gui/server/mobile_bootstrap.py` |
