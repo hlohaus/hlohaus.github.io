@@ -231,7 +231,10 @@ and installs the bundled source. Neither path runs <code>python3 -m venv</code>.
 editable install marks the runtime as builtin, so later <code>g4f-go api</code> runs do
 not replace the APK's source with PyPI's latest release. <code>writeLaunchers()</code>
 refreshes <code>g4f-go</code> from the APK on reconnect, so an app update repairs an
-existing container without reinstalling it. The rootfs has no system trust
+existing container without reinstalling it. The first start after an update
+also refreshes the scripts, the <code>/g4f-bin</code> helpers and PRoot's libraries. An
+update never deletes the Debian system: files and tools in it stay, and only
+<strong>Install</strong> (after a confirmation) replaces it. The rootfs has no system trust
 store, so <code>prepare_ca_bundle.py</code> ships certifi's Mozilla bundle in the APK and
 <code>ContainerManager</code> installs it into <code>etc/ssl/certs</code> before any session starts.
 Launchers and the shell profile export <code>SSL_CERT_FILE</code>, <code>REQUESTS_CA_BUNDLE</code>,

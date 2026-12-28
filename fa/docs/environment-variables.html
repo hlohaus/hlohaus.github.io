@@ -761,12 +761,6 @@ whole configuration).</p></li><li><p>The Discord bot (<code>projects/discord-bot
 <td><code>http://localhost:1337</code></td>
 <td><code>g4f/harness.py</code></td>
 </tr>
-<tr>
-<td><code>G4F_HARNESS_TOOLS</code></td>
-<td>پیش‌فرض <code>--tools</code> mode for <code>g4f harness</code> (<code>g4f</code>, <code>sandbox</code> or <code>native</code>)</td>
-<td><code>g4f</code></td>
-<td><code>g4f/harness.py</code></td>
-</tr>
 </tbody>
 </table>
 <p>Sandbox detection also treats the <em>presence</em> of <code>container</code>,
@@ -1553,12 +1547,6 @@ Settings file, which wins over the shared <code>G4F_MODEL</code>/<code>G4F_PROVI
 <td><code>bin/sandbox-cli</code>, <code>bin/sandbox-settings</code></td>
 </tr>
 <tr>
-<td><code>G4F_OPENCODE_TOOLS</code></td>
-<td>OpenCode tool mode: <code>g4f</code> (server MCP), <code>sandbox</code> (server <code>/mcp</code>) or <code>native</code> (OpenCode's own tools)</td>
-<td><code>g4f</code></td>
-<td><code>bin/sandbox-cli</code></td>
-</tr>
-<tr>
 <td><code>G4F_BIN_DIR</code></td>
 <td>Directory whose commands make up the container command inventory</td>
 <td><code>/g4f-bin</code></td>
@@ -1769,6 +1757,24 @@ loaded from the working directory). <code>G4F_MODEL</code>, <code>G4F_PROXY</cod
 </thead>
 <tbody>
 <tr>
+<td><code>G4F_SPEECH_ENGINE</code></td>
+<td>Speech recognition for audio files and videos: <code>whisper</code> (local, needs <code>faster-whisper</code>), <code>google</code> (sends the audio to Google) or <code>none</code></td>
+<td><code>whisper</code> if installed, else <code>google</code></td>
+<td><code>g4f/tools/markitdown/speech.py</code></td>
+</tr>
+<tr>
+<td><code>G4F_WHISPER_MODEL</code></td>
+<td>Model for <code>faster-whisper</code></td>
+<td><code>base</code></td>
+<td><code>g4f/tools/markitdown/speech.py</code></td>
+</tr>
+<tr>
+<td><code>GOOGLE_SPEECH_API_KEY</code></td>
+<td>Own key for the Google speech service</td>
+<td>public Chromium key</td>
+<td><code>g4f/tools/markitdown/speech.py</code></td>
+</tr>
+<tr>
 <td><code>ANONDROP_URL</code></td>
 <td>AnonDrop base URL</td>
 <td><code>https://anondrop.io</code></td>
@@ -1826,7 +1832,7 @@ loaded from the working directory). <code>G4F_MODEL</code>, <code>G4F_PROXY</cod
 <td><code>EDITOR</code></td>
 <td>Editor for the commit helper</td>
 <td><code>vim</code></td>
-<td><code>etc/tool/commit.py</code></td>
+<td><code>tools/commit.py</code></td>
 </tr>
 <tr>
 <td><code>GITHUB_REPOSITORY</code></td>

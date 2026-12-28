@@ -12,8 +12,8 @@
     },
     "android-container.md": {
       "html": "android-container.html",
-      "html_sha256": "11a185dfa64938b229c3eda9fa961c82b50438ee18b70b57ae15f7f758f9601e",
-      "markdown_sha256": "134506c4122ae6f5c22324eb91440d1f2cdb10a2e5a92f3f60c85a319de496d0"
+      "html_sha256": "7b3d0a7b849440e10ac3b45ff50101de374d5d4ef9029ebe6b29061b1edeb510",
+      "markdown_sha256": "ba1635667b09949b07bb4f01023d07457c9368c42b841eaf27b04f4df87872d7"
     },
     "anondrop.md": {
       "html": "anondrop.html",
@@ -57,8 +57,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "a6ec25d59b460da0c8091cf00658b0ce20ddc3992838f99b8412c09cd1d4d044",
-      "markdown_sha256": "1dfe33a19ec5536859b6faf8aeac44c17afe2c35d73b76b6bc7c0e5f6e772fd6"
+      "html_sha256": "301eb5b458edbc27e9ff4352fd2c6a9d1988908dd94aa5b88191a29c1f33eaa3",
+      "markdown_sha256": "505a9ff4ce00004b5313f67080066254ef0404331aef119ca713fa9868635f26"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
@@ -67,8 +67,8 @@
     },
     "harnesses.md": {
       "html": "harnesses.html",
-      "html_sha256": "519ec8639bf40f3a3e14d07e936a56d3bc21cd79c82f94e40efd4742933409bb",
-      "markdown_sha256": "6b9e61f593fdf6c62bc10ef699ca411e5a25bc8cf44c9ab1a0eaab50ef4d3a35"
+      "html_sha256": "c7e05992c7f392741ff7467b17af4832ad00eb9958897c7b507ebbea107830c7",
+      "markdown_sha256": "7aaa719325fef5529d7353c3b12b46b7ef779b4d6fb9470dc0978e022db02f0f"
     },
     "hoerspiel.md": {
       "html": "hoerspiel.html",
@@ -79,6 +79,16 @@
       "html": "issue-3547-providers.html",
       "html_sha256": "92fad9573a917de6a0c47bdb060171755df4365c0cab3e10194a4f2567b4840c",
       "markdown_sha256": "efda4e32c7a237d6c7b9dc545dd18e75d3d5e7570752764ca4428bd7b67f7898"
+    },
+    "litellm-proxy.md": {
+      "html": "litellm-proxy.html",
+      "html_sha256": "d11386b9e3657d71aec90897e1465863132e32f9f8eea91659bf07e683387435",
+      "markdown_sha256": "88705fbdffd7cbc60c37a34324c7693a1b384d7fe3a8b9f743bbfcc5d4b248fb"
+    },
+    "markitdown-lite.md": {
+      "html": "markitdown-lite.html",
+      "html_sha256": "8dd05383eabdfe5fe5b9401831abaf29fe6c7abb57999b359f8e32bf3176e1d9",
+      "markdown_sha256": "6fdb6972a85c6339a385d4e95b3f5cc6720d6d0dbe9286ecf1906d74a94972ae"
     },
     "media-provider.md": {
       "html": "media-provider.html",
@@ -112,8 +122,8 @@
     },
     "sandbox-desktop.md": {
       "html": "sandbox-desktop.html",
-      "html_sha256": "4cbec84fc46173888c0c8cb90ec694a84fc3e90db6904146b512ca6a6259f0e7",
-      "markdown_sha256": "672e2ed6996f14e417fda212e77fcbf1277ab61f497d66bfba0c053186652069"
+      "html_sha256": "ec7a9ef9f9c254803d75ceaf3d1865a85f67720c66330cf91bb9de39983547e7",
+      "markdown_sha256": "194bd78beb80776df4b7c79d9a67ef58dd69b503f24f942c9f7455db6777a258"
     }
   },
   "schema": 1,
