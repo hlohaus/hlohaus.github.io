@@ -82,8 +82,8 @@
     },
     "litellm-proxy.md": {
       "html": "litellm-proxy.html",
-      "html_sha256": "d11386b9e3657d71aec90897e1465863132e32f9f8eea91659bf07e683387435",
-      "markdown_sha256": "88705fbdffd7cbc60c37a34324c7693a1b384d7fe3a8b9f743bbfcc5d4b248fb"
+      "html_sha256": "3e95615d07b1939d96d84e0e9081cc3c604ff443c88d48699d515ea3c17ff094",
+      "markdown_sha256": "130e36c50ca3f57ce75d1e2acc44e62f7b1c9674ea7986a9f7509b8fc1ef42e5"
     },
     "markitdown-lite.md": {
       "html": "markitdown-lite.html",
