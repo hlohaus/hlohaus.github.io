@@ -5,6 +5,11 @@
       "html_sha256": "5bcad79301ba506448b88ca18da8dcfe641b56e65274700904ee6eeaf835fbcf",
       "markdown_sha256": "8b43d40bb4b2b38ebc7c6aca59d934519bd7384f0b9aa5fa3837c4a016a51bb7"
     },
+    "ainestra-cloud.md": {
+      "html": "ainestra-cloud.html",
+      "html_sha256": "6c3577a28e5593eac828ca841bce19664d8ab7db46fd38fc1ce8e1cdf76172b9",
+      "markdown_sha256": "ea3937e9effd09d63f44e725ed170cdb08254ab093f6ee436b77b1643074e5db"
+    },
     "android-container.md": {
       "html": "android-container.html",
       "html_sha256": "11a185dfa64938b229c3eda9fa961c82b50438ee18b70b57ae15f7f758f9601e",
@@ -52,8 +57,8 @@
     },
     "environment-variables.md": {
       "html": "environment-variables.html",
-      "html_sha256": "982fc3a555717851b9a3f78b7a214ba081dfba342dd989bede811f4a15739c42",
-      "markdown_sha256": "27329e39b265d784804878abcd36f77cdd113c49da2dc424dc936b8cabfb4e57"
+      "html_sha256": "a6ec25d59b460da0c8091cf00658b0ce20ddc3992838f99b8412c09cd1d4d044",
+      "markdown_sha256": "1dfe33a19ec5536859b6faf8aeac44c17afe2c35d73b76b6bc7c0e5f6e772fd6"
     },
     "gui-locales.md": {
       "html": "gui-locales.html",
